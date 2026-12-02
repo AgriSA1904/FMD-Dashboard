@@ -738,7 +738,7 @@
       </div>
       <div class="card" id="mpoReinfectionCard">
         <h3>Post-vaccination reinfections.</h3>
-        <p style="font-size:13px;color:var(--charcoal);margin:0 0 var(--sp-4)">Farms that reported FMD reinfection after receiving vaccine. Clinical signs in reinfected herds have been significantly less severe than pre-vaccination outbreaks — consistent with vaccine protection moderating disease severity.</p>
+        <p style="font-size:13px;color:var(--charcoal);margin:0 0 var(--sp-4)">Farms that reported FMD reinfection after receiving vaccine. Clinical signs in reinfected herds have been significantly less severe than pre-vaccination outbreaks, consistent with vaccine protection moderating disease severity.</p>
         <div id="mpoReinfectionBody"></div>
       </div>
     </div>
@@ -851,7 +851,7 @@
   <section class="tab-section" data-tab="sappo" id="sappoSection">
     <div class="kicker">Pork industry view</div>
     <h2>SAPPO: Pig sector vaccine dispatches.</h2>
-    <p style="color:var(--charcoal);font-size:14px;margin-top:calc(-1 * var(--sp-6));margin-bottom:var(--sp-6)">Submitted by the South African Pork Producers' Organisation (SAPPO). Covers Aftodoll (Dollvet) vaccine dispatched by SAPPO representatives to pig producers across South Africa. Some bottles were also used for cattle on the same farms to reduce cross-species FMD risk — the cattle/pig split is not available at dispatch level. Source: email from Dr Thandi Chiappero, SAPPO Head: Consumer Assurance, 3 June 2026.</p>
+    <p style="color:var(--charcoal);font-size:14px;margin-top:calc(-1 * var(--sp-6));margin-bottom:var(--sp-6)">Submitted by the South African Pork Producers' Organisation (SAPPO). Covers Aftodoll (Dollvet) vaccine dispatched by SAPPO representatives to pig producers across South Africa. Some bottles were also used for cattle on the same farms to reduce cross-species FMD risk; the cattle and pig split is not available at dispatch level. Source: email from Dr Thandi Chiappero, SAPPO Head: Consumer Assurance, 3 June 2026.</p>
 
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--sp-4);margin-bottom:var(--sp-6)" id="sappoKpiRow"></div>
 
@@ -895,7 +895,7 @@
   <section class="tab-section" data-tab="ministerial">
     <div class="kicker">Data validation</div>
     <h2>Ministerial briefing vs JOC provincial returns.</h2>
-    <p style="color:var(--charcoal);font-size:14px;margin-top:calc(-1 * var(--sp-6));margin-bottom:var(--sp-6)">Comparing DAFF ministerial figures (__MINISTERIAL_DATE_LONG__) against AgriSA JOC provincial returns (latest available). A positive difference means JOC reports more vaccinations than the ministerial figure — expected given the later date. A negative difference flags a data quality issue for investigation.</p>
+    <p style="color:var(--charcoal);font-size:14px;margin-top:calc(-1 * var(--sp-6));margin-bottom:var(--sp-6)">Comparing DAFF ministerial figures (__MINISTERIAL_DATE_LONG__) against AgriSA JOC provincial returns (latest available). A positive difference means JOC reports more vaccinations than the ministerial figure, as expected given the later date. A negative difference flags a data quality issue for investigation.</p>
     <div class="grid-2">
       <div class="card">
         <h3>Animals vaccinated: ministerial vs JOC per province.</h3>
@@ -915,7 +915,7 @@
           </thead>
           <tbody id="minJocTable"></tbody>
         </table>
-        <p style="font-size:12px;color:var(--charcoal);margin-top:var(--sp-4);font-style:italic">Ministerial figures cover all cloven-hoofed animals. JOC returns may be cattle-only in some provinces — explaining part of the gap.</p>
+        <p style="font-size:12px;color:var(--charcoal);margin-top:var(--sp-4);font-style:italic">Ministerial figures cover all cloven-hoofed animals. JOC returns may be cattle-only in some provinces, which explains part of the gap.</p>
       </div>
     </div>
   </section>
@@ -1185,7 +1185,7 @@
       <h4>External live sources</h4>
       <p>Government and third-party portals publishing FMD data independently of the JOC pipeline. Use these to verify or supplement provincial submissions.</p>
       <ul>
-        <li><a href="https://gis.westerncape.gov.za/portal/apps/experiencebuilder/experience/?id=46f73682c6fc4b3a9fdc03bfa62223b4#data_s=id%3AdataSource_3-19cc1ddc5bc-layer-6-19cc1ddc61b-layer-7%3A300" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.9)">Western Cape GIS Portal</a> — WC Government interactive FMD map (ArcGIS). Cases and vaccination by district. Check when WC JOC submission is delayed.</li>
+        <li><a href="https://gis.westerncape.gov.za/portal/apps/experiencebuilder/experience/?id=46f73682c6fc4b3a9fdc03bfa62223b4#data_s=id%3AdataSource_3-19cc1ddc5bc-layer-6-19cc1ddc61b-layer-7%3A300" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.9)">Western Cape GIS Portal</a>: Western Cape Government interactive FMD map (ArcGIS). Cases and vaccination by district. Check when WC JOC submission is delayed.</li>
       </ul>
     </div>
   </div>
@@ -1252,19 +1252,22 @@ try {
 try {
   const dosesPerAnimal = 2;
   const fullCoverageNeed = N.herd_cattle * dosesPerAnimal;
+  const MN = data.ministerial || {};
   const procured = N.procured || N.received;
   const distributed = N.distributed || N.received;
-  const shortfall = fullCoverageNeed - procured;
+  const stateMin = (MN.doses_procured_state_min && MN.doses_procured_state_min > procured) ? MN.doses_procured_state_min : 0;
+  const supplyBase = stateMin || procured;
+  const shortfall = fullCoverageNeed - supplyBase;
   const shortfallM = (shortfall / 1e6).toFixed(1);
   safeEl('alertBanner').innerHTML = `
     <div>
       <div class="alert-figure">${shortfallM}M</div>
-      <div class="alert-figure-label">Doses still required</div>
+      <div class="alert-figure-label">${stateMin ? 'Doses still required, at most' : 'Doses still required'}</div>
     </div>
     <div>
       <p class="alert-headline">
-        Government has procured <span class="accent">${fmt(procured)} doses</span> (ministerial figure as at ${fmtDate(data.ministerial && data.ministerial.doses_procured_asof) || 'latest briefing'}).
-        Provinces have reported receiving <span class="accent">${fmt(distributed)} doses</span> via JOC returns — the balance is in national stockpile or in transit.
+        The Department's procurement table shows <span class="accent">${fmt(procured)} doses</span> bought since February (as reported ${fmtDate(MN.doses_procured_asof) || 'at the latest briefing'}).${MN.doses_procured_state_min ? ` Its conclusion puts State procurement at more than <span class="accent">${(MN.doses_procured_state_min/1e6).toFixed(0)} million</span>${MN.doses_procured_all_channels ? ` of more than <span class="accent">${(MN.doses_procured_all_channels/1e6).toFixed(0)} million</span> doses procured by the State and the private sector together` : ''}.` : ''}${MN.doses_imported_2026 ? ` Its import record shows ${fmt(MN.doses_imported_2026)} doses brought in during 2026${MN.doses_imported_2026_asof ? ' (reported ' + fmtDate(MN.doses_imported_2026_asof) + ')' : ''}.` : ''}
+        Provinces have reported receiving <span class="accent">${fmt(distributed)} doses</span> through their Joint Operations Committees; the balance is in the national stockpile or in transit.${stateMin ? ` The figure on the left uses the State figure of more than ${(stateMin/1e6).toFixed(0)} million, so the true shortfall is no larger than this.` : ` The figure on the left counts the ${fmt(procured)} doses in the procurement table.`}
         We measure against a national herd of ${fmt(N.herd_cattle)} cattle.
         Full coverage at two doses per animal requires roughly ${(fullCoverageNeed/1e6).toFixed(1)} million doses.
       </p>
@@ -1278,7 +1281,7 @@ try {
   const fullCoverageNeed = N.herd_cattle * 2;
   const kpis = [
     { label:'Confirmed outbreaks', value: fmt(N.positive),
-      sub:N.delta_positive===0?'No change from prior consolidated period — awaiting updated provincial JOC submissions':`Δ ${N.delta_positive>=0?'+':''}${N.delta_positive} since prior week` },
+      sub:N.delta_positive===0?'No change from the prior consolidated period; awaiting updated provincial JOC submissions':`Δ ${N.delta_positive>=0?'+':''}${N.delta_positive} since prior week` },
     { label:'Suspected and pending', value: fmt(N.suspected + N.pending),
       sub:`${fmt(N.suspected)} suspected, ${fmt(N.pending)} pending` },
     { label:'Doses received in South Africa', value: fmt(N.procured || N.received),
@@ -1639,7 +1642,7 @@ try {
                 font-family:inherit;font-size:13px;font-weight:600;color:var(--pine);
                 transition:background 0.15s,color 0.15s"
          onclick="window._showProvDetail && window._showProvDetail('${p.code}')">
-         ${p.code} — ${p.name}
+         ${p.code}: ${p.name}
        </button>`
     ).join('');
   }
@@ -2237,7 +2240,7 @@ if (data.ministerial) try {
   const policyEl = safeEl('policyEventsList');
   if (policyEl && m.policy_events && m.policy_events.length) {
     policyEl.innerHTML = m.policy_events.map(ev =>
-      `<li><strong>${ev.date} — ${ev.title}</strong> ${ev.detail||''}</li>`).join('');
+      `<li><strong>${ev.date}: ${ev.title}</strong> ${ev.detail||''}</li>`).join('');
   }
   const supplyEl = safeEl('incomingSupplyBody');
   if (supplyEl && m.incoming_supply && m.incoming_supply.length) {

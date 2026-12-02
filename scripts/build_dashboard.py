@@ -934,7 +934,7 @@ def build_quality_flags(rows, snapshot, min_comparison):
                 "title": f"{item['name']}: JOC figure lower than ministerial briefing",
                 "detail": (f"Ministerial ({item['ministerial_date']}) reported "
                             f"{item['ministerial']:,} cattle vaccinated; current JOC/AgriSA "
-                            f"figure is {item['joc']:,} — gap of {abs(item['diff']):,}. "
+                            f"figure is {item['joc']:,}; gap of {abs(item['diff']):,}. "
                             f"Impossible if both are cumulative."),
                 "action": ("Reconcile AgriSA provincial return against ministerial figure. "
                             "Determine whether ministerial count includes additional species "
@@ -1207,7 +1207,7 @@ def build_provincial_detail(rows):
 def build_dashboard():
     rows = load_master()
     if not rows:
-        print("No master data — nothing to build.")
+        print("No master data; nothing to build.")
         return
     dates = latest_dates(rows)
     snapshot = dates[-1]
@@ -1358,6 +1358,13 @@ def build_dashboard():
     payload["ministerial"] = {
         "doses_procured":          int(min_recv[0]) if min_recv else None,
         "doses_procured_asof":     min_recv[1] if min_recv else None,
+        # Session 127f: wider procurement context for the national banner
+        "doses_procured_state_min":      (lambda m: int(m[0]) if m else None)(min_nat("doses_procured_state_minimum", "all", "all")),
+        "doses_procured_state_min_asof": (lambda m: m[1] if m else None)(min_nat("doses_procured_state_minimum", "all", "all")),
+        "doses_procured_all_channels":      (lambda m: int(m[0]) if m else None)(min_nat("doses_purchased_distributed_all_channels", "all", "all")),
+        "doses_procured_all_channels_asof": (lambda m: m[1] if m else None)(min_nat("doses_purchased_distributed_all_channels", "all", "all")),
+        "doses_imported_2026":      (lambda m: int(m[0]) if m else None)(min_nat("doses_received_cumulative_imported", "all", "all")),
+        "doses_imported_2026_asof": (lambda m: m[1] if m else None)(min_nat("doses_received_cumulative_imported", "all", "all")),
         "doses_distributed":       int(min_dist[0]) if min_dist else None,
         "animals_vaccinated":      int(min_adm[0]) if min_adm else None,
         "animals_vaccinated_asof": min_adm[1] if min_adm else None,
@@ -1378,12 +1385,12 @@ def build_dashboard():
     # 5 new rows vs 3 June email: LP +345 (13 May), KZN +20 (18 May) +6 (3 Jun),
     # FS +56 (4 Jun), and 62 bottles on 25 May with no province listed.
     payload["sappo"] = {
-        "source": "Email — Dr Thandi Chiappero, SAPPO Head: Consumer Assurance, 5 June 2026",
+        "source": "Email from Dr Thandi Chiappero, SAPPO Head: Consumer Assurance, 5 June 2026",
         "vaccine": "Aftodoll (Dollvet)",
         "note": ("Some bottles were used for cattle on the same farms to reduce FMD risk to pigs. "
                  "The cattle/pig split is not available at dispatch level. "
                  "KZN volume is elevated because KZN state veterinary services were not allocating vaccine to pig producers. "
-                 "62 bottles dispatched on 25 May 2026 have no province recorded — excluded from provincial totals."),
+                 "62 bottles dispatched on 25 May 2026 have no province recorded and are excluded from provincial totals."),
         "total_bottles": 2075,
         "dispatches": [
             {"date": "2026-04-30", "rep": "ML", "bottles": 600, "province": "LP",  "province_name": "Limpopo"},

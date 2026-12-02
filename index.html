@@ -738,7 +738,7 @@
       </div>
       <div class="card" id="mpoReinfectionCard">
         <h3>Post-vaccination reinfections.</h3>
-        <p style="font-size:13px;color:var(--charcoal);margin:0 0 var(--sp-4)">Farms that reported FMD reinfection after receiving vaccine. Clinical signs in reinfected herds have been significantly less severe than pre-vaccination outbreaks — consistent with vaccine protection moderating disease severity.</p>
+        <p style="font-size:13px;color:var(--charcoal);margin:0 0 var(--sp-4)">Farms that reported FMD reinfection after receiving vaccine. Clinical signs in reinfected herds have been significantly less severe than pre-vaccination outbreaks, consistent with vaccine protection moderating disease severity.</p>
         <div id="mpoReinfectionBody"></div>
       </div>
     </div>
@@ -851,7 +851,7 @@
   <section class="tab-section" data-tab="sappo" id="sappoSection">
     <div class="kicker">Pork industry view</div>
     <h2>SAPPO: Pig sector vaccine dispatches.</h2>
-    <p style="color:var(--charcoal);font-size:14px;margin-top:calc(-1 * var(--sp-6));margin-bottom:var(--sp-6)">Submitted by the South African Pork Producers' Organisation (SAPPO). Covers Aftodoll (Dollvet) vaccine dispatched by SAPPO representatives to pig producers across South Africa. Some bottles were also used for cattle on the same farms to reduce cross-species FMD risk — the cattle/pig split is not available at dispatch level. Source: email from Dr Thandi Chiappero, SAPPO Head: Consumer Assurance, 3 June 2026.</p>
+    <p style="color:var(--charcoal);font-size:14px;margin-top:calc(-1 * var(--sp-6));margin-bottom:var(--sp-6)">Submitted by the South African Pork Producers' Organisation (SAPPO). Covers Aftodoll (Dollvet) vaccine dispatched by SAPPO representatives to pig producers across South Africa. Some bottles were also used for cattle on the same farms to reduce cross-species FMD risk; the cattle and pig split is not available at dispatch level. Source: email from Dr Thandi Chiappero, SAPPO Head: Consumer Assurance, 3 June 2026.</p>
 
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--sp-4);margin-bottom:var(--sp-6)" id="sappoKpiRow"></div>
 
@@ -895,7 +895,7 @@
   <section class="tab-section" data-tab="ministerial">
     <div class="kicker">Data validation</div>
     <h2>Ministerial briefing vs JOC provincial returns.</h2>
-    <p style="color:var(--charcoal);font-size:14px;margin-top:calc(-1 * var(--sp-6));margin-bottom:var(--sp-6)">Comparing DAFF ministerial figures (4 June 2026) against AgriSA JOC provincial returns (latest available). A positive difference means JOC reports more vaccinations than the ministerial figure — expected given the later date. A negative difference flags a data quality issue for investigation.</p>
+    <p style="color:var(--charcoal);font-size:14px;margin-top:calc(-1 * var(--sp-6));margin-bottom:var(--sp-6)">Comparing DAFF ministerial figures (4 June 2026) against AgriSA JOC provincial returns (latest available). A positive difference means JOC reports more vaccinations than the ministerial figure, as expected given the later date. A negative difference flags a data quality issue for investigation.</p>
     <div class="grid-2">
       <div class="card">
         <h3>Animals vaccinated: ministerial vs JOC per province.</h3>
@@ -915,7 +915,7 @@
           </thead>
           <tbody id="minJocTable"></tbody>
         </table>
-        <p style="font-size:12px;color:var(--charcoal);margin-top:var(--sp-4);font-style:italic">Ministerial figures cover all cloven-hoofed animals. JOC returns may be cattle-only in some provinces — explaining part of the gap.</p>
+        <p style="font-size:12px;color:var(--charcoal);margin-top:var(--sp-4);font-style:italic">Ministerial figures cover all cloven-hoofed animals. JOC returns may be cattle-only in some provinces, which explains part of the gap.</p>
       </div>
     </div>
   </section>
@@ -1185,7 +1185,7 @@
       <h4>External live sources</h4>
       <p>Government and third-party portals publishing FMD data independently of the JOC pipeline. Use these to verify or supplement provincial submissions.</p>
       <ul>
-        <li><a href="https://gis.westerncape.gov.za/portal/apps/experiencebuilder/experience/?id=46f73682c6fc4b3a9fdc03bfa62223b4#data_s=id%3AdataSource_3-19cc1ddc5bc-layer-6-19cc1ddc61b-layer-7%3A300" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.9)">Western Cape GIS Portal</a> — WC Government interactive FMD map (ArcGIS). Cases and vaccination by district. Check when WC JOC submission is delayed.</li>
+        <li><a href="https://gis.westerncape.gov.za/portal/apps/experiencebuilder/experience/?id=46f73682c6fc4b3a9fdc03bfa62223b4#data_s=id%3AdataSource_3-19cc1ddc5bc-layer-6-19cc1ddc61b-layer-7%3A300" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.9)">Western Cape GIS Portal</a>: Western Cape Government interactive FMD map (ArcGIS). Cases and vaccination by district. Check when WC JOC submission is delayed.</li>
       </ul>
     </div>
   </div>
@@ -13854,7 +13854,13 @@ const DASHBOARD_DATA = {
   },
   "ministerial": {
     "doses_procured": 16000000,
-    "doses_procured_asof": "2026-09-14",
+    "doses_procured_asof": "2026-12-01",
+    "doses_procured_state_min": 17000000,
+    "doses_procured_state_min_asof": "2026-12-01",
+    "doses_procured_all_channels": 23000000,
+    "doses_procured_all_channels_asof": "2026-12-01",
+    "doses_imported_2026": 20092440,
+    "doses_imported_2026_asof": "2026-12-01",
     "doses_distributed": 9000000,
     "animals_vaccinated": 8024843,
     "animals_vaccinated_asof": "2026-07-17",
@@ -14017,7 +14023,7 @@ const DASHBOARD_DATA = {
       }
     ],
     "source_date": "2026-07-17",
-    "source_label": "Latest ministerial figures: doses procured as at 14 September 2026, distributed as at 17 July 2026, vaccinated as at 17 July 2026."
+    "source_label": "Latest ministerial figures: doses procured as at 1 December 2026, distributed as at 17 July 2026, vaccinated as at 17 July 2026."
   },
   "ministerial_comparison": [
     {
@@ -16634,9 +16640,9 @@ const DASHBOARD_DATA = {
     }
   },
   "sappo": {
-    "source": "Email \u2014 Dr Thandi Chiappero, SAPPO Head: Consumer Assurance, 5 June 2026",
+    "source": "Email from Dr Thandi Chiappero, SAPPO Head: Consumer Assurance, 5 June 2026",
     "vaccine": "Aftodoll (Dollvet)",
-    "note": "Some bottles were used for cattle on the same farms to reduce FMD risk to pigs. The cattle/pig split is not available at dispatch level. KZN volume is elevated because KZN state veterinary services were not allocating vaccine to pig producers. 62 bottles dispatched on 25 May 2026 have no province recorded \u2014 excluded from provincial totals.",
+    "note": "Some bottles were used for cattle on the same farms to reduce FMD risk to pigs. The cattle/pig split is not available at dispatch level. KZN volume is elevated because KZN state veterinary services were not allocating vaccine to pig producers. 62 bottles dispatched on 25 May 2026 have no province recorded and are excluded from provincial totals.",
     "total_bottles": 2075,
     "dispatches": [
       {
@@ -18190,6 +18196,7 @@ const DASHBOARD_DATA = {
     "africanfarming.com kzn-fmd-vaccination-drive-reaches-1-7-million-cattle (21 Aug 2026)",
     "archive/2026-04-28/04-10-2026_FMD ICC Update.pdf",
     "archive/2026-05-14/FMD PCM MEETING PACK 20260514 REV0.pdf",
+    "archive/2026-12-01/Presentation to the PC on Agriculture  - Update on FMD Outbreak Disaster Control 1 Dec 2026 final.pdf (Department of Agriculture, Portfolio Committee on Agriculture, 1 Dec 2026)",
     "email: AgriSA: FMD Weekly Engagement (19 Oct 2026), attachment 16 October 2026.pdf (ICC Industry Update 16 Oct 2026); not yet saved to inbox",
     "email: FMD STATS (2026-10-20) -> FS FMD Vaccine Data - 16.10.2026.xlsx (attachment read via Microsoft 365 connector; not yet saved to inbox)",
     "https://rmis.shinyapps.io/rmis-industry-allocated-fmd-vaccine-distribution/",
@@ -18358,19 +18365,22 @@ try {
 try {
   const dosesPerAnimal = 2;
   const fullCoverageNeed = N.herd_cattle * dosesPerAnimal;
+  const MN = data.ministerial || {};
   const procured = N.procured || N.received;
   const distributed = N.distributed || N.received;
-  const shortfall = fullCoverageNeed - procured;
+  const stateMin = (MN.doses_procured_state_min && MN.doses_procured_state_min > procured) ? MN.doses_procured_state_min : 0;
+  const supplyBase = stateMin || procured;
+  const shortfall = fullCoverageNeed - supplyBase;
   const shortfallM = (shortfall / 1e6).toFixed(1);
   safeEl('alertBanner').innerHTML = `
     <div>
       <div class="alert-figure">${shortfallM}M</div>
-      <div class="alert-figure-label">Doses still required</div>
+      <div class="alert-figure-label">${stateMin ? 'Doses still required, at most' : 'Doses still required'}</div>
     </div>
     <div>
       <p class="alert-headline">
-        Government has procured <span class="accent">${fmt(procured)} doses</span> (ministerial figure as at ${fmtDate(data.ministerial && data.ministerial.doses_procured_asof) || 'latest briefing'}).
-        Provinces have reported receiving <span class="accent">${fmt(distributed)} doses</span> via JOC returns — the balance is in national stockpile or in transit.
+        The Department's procurement table shows <span class="accent">${fmt(procured)} doses</span> bought since February (as reported ${fmtDate(MN.doses_procured_asof) || 'at the latest briefing'}).${MN.doses_procured_state_min ? ` Its conclusion puts State procurement at more than <span class="accent">${(MN.doses_procured_state_min/1e6).toFixed(0)} million</span>${MN.doses_procured_all_channels ? ` of more than <span class="accent">${(MN.doses_procured_all_channels/1e6).toFixed(0)} million</span> doses procured by the State and the private sector together` : ''}.` : ''}${MN.doses_imported_2026 ? ` Its import record shows ${fmt(MN.doses_imported_2026)} doses brought in during 2026${MN.doses_imported_2026_asof ? ' (reported ' + fmtDate(MN.doses_imported_2026_asof) + ')' : ''}.` : ''}
+        Provinces have reported receiving <span class="accent">${fmt(distributed)} doses</span> through their Joint Operations Committees; the balance is in the national stockpile or in transit.${stateMin ? ` The figure on the left uses the State figure of more than ${(stateMin/1e6).toFixed(0)} million, so the true shortfall is no larger than this.` : ` The figure on the left counts the ${fmt(procured)} doses in the procurement table.`}
         We measure against a national herd of ${fmt(N.herd_cattle)} cattle.
         Full coverage at two doses per animal requires roughly ${(fullCoverageNeed/1e6).toFixed(1)} million doses.
       </p>
@@ -18384,7 +18394,7 @@ try {
   const fullCoverageNeed = N.herd_cattle * 2;
   const kpis = [
     { label:'Confirmed outbreaks', value: fmt(N.positive),
-      sub:N.delta_positive===0?'No change from prior consolidated period — awaiting updated provincial JOC submissions':`Δ ${N.delta_positive>=0?'+':''}${N.delta_positive} since prior week` },
+      sub:N.delta_positive===0?'No change from the prior consolidated period; awaiting updated provincial JOC submissions':`Δ ${N.delta_positive>=0?'+':''}${N.delta_positive} since prior week` },
     { label:'Suspected and pending', value: fmt(N.suspected + N.pending),
       sub:`${fmt(N.suspected)} suspected, ${fmt(N.pending)} pending` },
     { label:'Doses received in South Africa', value: fmt(N.procured || N.received),
@@ -18745,7 +18755,7 @@ try {
                 font-family:inherit;font-size:13px;font-weight:600;color:var(--pine);
                 transition:background 0.15s,color 0.15s"
          onclick="window._showProvDetail && window._showProvDetail('${p.code}')">
-         ${p.code} — ${p.name}
+         ${p.code}: ${p.name}
        </button>`
     ).join('');
   }
@@ -19343,7 +19353,7 @@ if (data.ministerial) try {
   const policyEl = safeEl('policyEventsList');
   if (policyEl && m.policy_events && m.policy_events.length) {
     policyEl.innerHTML = m.policy_events.map(ev =>
-      `<li><strong>${ev.date} — ${ev.title}</strong> ${ev.detail||''}</li>`).join('');
+      `<li><strong>${ev.date}: ${ev.title}</strong> ${ev.detail||''}</li>`).join('');
   }
   const supplyEl = safeEl('incomingSupplyBody');
   if (supplyEl && m.incoming_supply && m.incoming_supply.length) {

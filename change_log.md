@@ -9079,3 +9079,29 @@ The scheduled 08:00 run (session 127c) ran between session 127 and this session 
 
 - Jay: double-click `Publish FMD dashboard.cmd` to publish sessions 123 to 127e.
 - Jay: approve the RMIS edits to the daily task (see `AgriSA FMD Updates/scheduled-task-prompt-RMIS-update-20261202.md`).
+
+### Publish confirmed (2 Dec, about 08:45)
+
+Jay ran `Publish FMD dashboard.cmd`: commit 620f537 (16 files) on main; "Build and Deploy FMD Dashboard" and "pages build and deployment" both concluded success. Live page checked with a cache-busting query: snapshot 2 Dec; national positive 2,878, suspected 831, administered 10,683,529; EC and WC as at 2 Dec, FS 27 Nov, MP 18 Nov; RMIS release 19 Nov, 4,025,243 distributed, Dollvet 19,938 left, 971 log lines; all four RMIS charts drawn. Sessions 123 to 127e are now public. The live copy of this change log ends before this note; it goes out with the next publish.
+
+
+## Session 127f. 2 December 2026. National banner procurement figures from the 1 Dec Portfolio Committee pack, at Jay's request.
+
+Jay noticed the national banner still cited "ministerial figure as at 14 September 2026". The 1 Dec Department pack was in the inbox and was processed in session 126b, but only for the outbreak table, wildlife, one consignment and a policy event; its procurement and import slides were not ingested.
+
+- Master (4 Ministry rows at 1 Dec; script `archive/2026-12-02/ingest_session127f_pc1dec.py`, backup `master_data.csv.bak_session127f`; master now 4,887 rows): doses_procured 16,000,000 (slide 12, same table as 14 Sep and 10 Nov: Biogenesis 7,500,000, Dollvet 8,500,000, last row 11 Aug); new metric doses_procured_state_minimum 17,000,000 (slide 16, "in excess of"); doses_purchased_distributed_all_channels 23,000,000 (slide 16, "more than", State and private; up from 22 million on 13 Nov); doses_received_cumulative_imported 20,092,440 (slide 13, 2026 imports to 13 Nov: BioAftogen 7,569,040, AftoDoll 12,520,000, ARC-OVR 3,400; full record including 2025 ArtioPreva 20,993,640). Asserted: procurement rows sum to 16 million; import consignments sum to the totals.
+- Flags: the procurement table looks stale (5,000,000 Dollvet imported on 17 Sep, 6 Oct and 13 Nov are not in it, and the conclusion says more than 17 million); the 11 Aug Dollvet row reads 1,000 thousand in the procurement table but 20,000 doses in the import record. Herd used by the banner is 15,450,142; the pack's cattle statistics total 15,413,264.
+- Build (`build_dashboard.py`, backup `.bak_session127f`): the ministerial payload now carries the State minimum, all-channel total and 2026 imports with their dates.
+- Template (backup `.bak_session127f`): the banner now dates the procurement figure from the data (1 Dec), adds the conclusion and import figures, says the shortfall counts only the 16 million in the table, and drops an em dash. "Doses still required" stays at 14.9 million (30.9 million less 16 million).
+- Rebuilt via importlib, validation passed (2,324,902 bytes); banner checked in a headless browser, no errors.
+- Not yet published: run `Publish FMD dashboard.cmd`.
+- Open: em dashes remain in five other visible strings in the template (MPO reinfection note, SAPPO intro, Ministerial comparison intro and footnote, positive-case card subtitle and the provincial detail heading).
+
+
+## Session 127g. 2 December 2026. Banner shortfall basis and brand clean-up, at Jay's request.
+
+- National banner: "Doses still required" now uses the State procurement figure from the Department's 1 Dec conclusion (more than 17 million) when it exceeds the procurement table, and is labelled "at most", because that figure is a lower bound: 30.9 million less 17 million gives 13.9 million (was 14.9 million against the 16 million table). The banner text says so.
+- Em dashes removed from all visible text: eight template strings (MPO reinfection note, SAPPO intro, Ministerial comparison intro and footnote, Western Cape portal link, positive-case card subtitle, provincial detail heading, policy event list) and four build-script strings (quality-flag text, SAPPO source line, SAPPO note, build message). Remaining single dashes are "no figure" marks in empty table cells and one console message.
+- Backups `scripts/*.bak_session127g`. Rebuilt via importlib, validation passed (2,325,297 bytes). Headless browser: no errors on any tab.
+- Questions for the Department (drafted for Jay): whether the procurement table has been updated since 11 Aug, given 5,000,000 Dollvet doses imported on 17 Sep, 6 Oct and 13 Nov; and why the 11 Aug Dollvet row reads 1,000 thousand against 20,000 in the import record.
+- Not yet published: run `Publish FMD dashboard.cmd`.
