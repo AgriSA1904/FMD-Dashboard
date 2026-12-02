@@ -1,5 +1,5 @@
 {
-  "last_reviewed": "2026-10-12",
+  "last_reviewed": "2026-12-01",
   "note": "Policy milestones shown on the Ministerial and ICC tab. Add an event only when confirmed by a primary Ministry or Department source.",
   "events": [
     {
@@ -11,6 +11,21 @@
       "date": "2026-05-05",
       "title": "KwaZulu-Natal DMA formally lifted",
       "detail": "The KZN Disease Management Area restrictions have been rescinded. Movement controls will transition to a unified province-wide protocol replacing the localised DMA rules."
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Department reports national vaccine funds exhausted",
+      "detail": "In its update to the Portfolio Committee on Agriculture, the Department said funds at national level have run out, provinces and the State cannot sustain current procurement, the R1.3 billion request to National Treasury for the 2026/27 adjustments is under consideration, and declaring FMD a national disaster is being considered as a priority. Source: https://static.pmg.org.za/261110_UPDATE_ON_THE_FOOT_AND_MOUTH_DISEASE_SITUATION_AND_MASS_VACCINATION_STRATEGY.pdf"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "More than 90 percent of the national cattle herd vaccinated",
+      "detail": "Minister Aucamp announced that vaccination has passed the 80 percent target set for end-December 2026 and that all provinces are in the booster phase. The Department reports more than 22 million doses purchased and distributed (state and private). Source: SAnews, 15 November 2026, https://www.sanews.gov.za/south-africa/over-90-cattle-vaccinated-against-fmd"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Department updates Parliament on outbreaks, wildlife and laboratories",
+      "detail": "In its update to the Portfolio Committee on Agriculture, the Department reported 2,944 outbreaks to date (1,662 closed, 1,282 open, 8 new), 27 wildlife outbreaks in roan, sable, buffalo and kudu (as at 30 October), Allerton laboratory ready in April and the Western Cape laboratory in June, and more than 17 million of the more than 23 million doses procured to date bought by the State. Funding remains a challenge, talks with National Treasury continue and declaring FMD a national disaster remains a priority."
     }
   ]
 }

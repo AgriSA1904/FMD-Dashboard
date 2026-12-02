@@ -1,0 +1,9141 @@
+{
+ "note": "Snapshot of the RMIS Industry Allocated FMD Vaccine Distribution Dashboard. Covers industry-allocated vaccine distributed through the RMIS portal to feedlots, stud breeders and commercial farms only; excludes state vaccinations. Reported cases are WOAH figures shown by RMIS. Site-level GLN locations are not held. Refresh when RMIS releases a new update.",
+ "source": "Red Meat Industry Services (RMIS)",
+ "url": "https://rmis.co.za/fmd-vaccination-dashboard/",
+ "released": "2026-11-19",
+ "vaccine_as_at": "2026-11-18",
+ "cases_as_at": "2026-10-29",
+ "read_on": "2026-12-02",
+ "kpis": {
+  "allocated": 4900000,
+  "distributed": 4025243,
+  "distributed_tables": 4024730,
+  "vet_practices": 158,
+  "vaccination_sites": 2461,
+  "by_sector": {
+   "feedlot": 2696526,
+   "commercial": 1061525,
+   "stud": 241692,
+   "dairy": 25500
+  },
+  "reported_cases": 2261,
+  "by_serotype": {
+   "SAT 1": 857,
+   "SAT 2": 1402,
+   "SAT 3": 2
+  }
+ },
+ "allocation_log": [
+  {
+   "arrival": "September 2026",
+   "manufacturer": "Biogenesis (Argentina)",
+   "sector": "All industries",
+   "doses": 2000000
+  },
+  {
+   "arrival": "July 2026",
+   "manufacturer": "Dollvet (Turkey)",
+   "sector": "Commercial",
+   "doses": 350000
+  },
+  {
+   "arrival": "July 2026",
+   "manufacturer": "Dollvet (Turkey)",
+   "sector": "Stud",
+   "doses": 50000
+  },
+  {
+   "arrival": "July 2026",
+   "manufacturer": "Dollvet (Turkey)",
+   "sector": "Feedlot",
+   "doses": 0
+  },
+  {
+   "arrival": "June 2026",
+   "manufacturer": "Biogenesis (Argentina)",
+   "sector": "Commercial",
+   "doses": 500000
+  },
+  {
+   "arrival": "June 2026",
+   "manufacturer": "Biogenesis (Argentina)",
+   "sector": "Stud",
+   "doses": 100000
+  },
+  {
+   "arrival": "June 2026",
+   "manufacturer": "Biogenesis (Argentina)",
+   "sector": "Feedlot",
+   "doses": 1500000
+  },
+  {
+   "arrival": "May 2026",
+   "manufacturer": "Dollvet (Turkey)",
+   "sector": "Stud",
+   "doses": 50000
+  },
+  {
+   "arrival": "May 2026",
+   "manufacturer": "Dollvet (Turkey)",
+   "sector": "Feedlot",
+   "doses": 150000
+  },
+  {
+   "arrival": "April 2026",
+   "manufacturer": "Dollvet (Turkey)",
+   "sector": "Stud",
+   "doses": 50000
+  },
+  {
+   "arrival": "April 2026",
+   "manufacturer": "Dollvet (Turkey)",
+   "sector": "Feedlot",
+   "doses": 150000
+  }
+ ],
+ "by_province": [
+  {
+   "province": "GP",
+   "total": 1209723,
+   "biogenesis": 1108093,
+   "dollvet": 101630
+  },
+  {
+   "province": "FS",
+   "total": 1093029,
+   "biogenesis": 882292,
+   "dollvet": 210737
+  },
+  {
+   "province": "NW",
+   "total": 606715,
+   "biogenesis": 497155,
+   "dollvet": 109560
+  },
+  {
+   "province": "MP",
+   "total": 312955,
+   "biogenesis": 242932,
+   "dollvet": 70023
+  },
+  {
+   "province": "KZN",
+   "total": 282341,
+   "biogenesis": 147069,
+   "dollvet": 135272
+  },
+  {
+   "province": "EC",
+   "total": 246251,
+   "biogenesis": 148926,
+   "dollvet": 97325
+  },
+  {
+   "province": "NC",
+   "total": 138034,
+   "biogenesis": 108975,
+   "dollvet": 29059
+  },
+  {
+   "province": "LP",
+   "total": 130454,
+   "biogenesis": 104198,
+   "dollvet": 26256
+  },
+  {
+   "province": "WC",
+   "total": 5228,
+   "biogenesis": 5028,
+   "dollvet": 200
+  }
+ ],
+ "districts": [
+  {
+   "province": "GP",
+   "district": "City of Tshwane",
+   "sector": "commercial",
+   "doses": 270
+  },
+  {
+   "province": "GP",
+   "district": "City of Tshwane",
+   "sector": "feedlot",
+   "doses": 87000
+  },
+  {
+   "province": "GP",
+   "district": "City of Tshwane",
+   "sector": "stud",
+   "doses": 455
+  },
+  {
+   "province": "GP",
+   "district": "Ekurhuleni",
+   "sector": "feedlot",
+   "doses": 71650
+  },
+  {
+   "province": "GP",
+   "district": "Sedibeng",
+   "sector": "feedlot",
+   "doses": 1044090
+  },
+  {
+   "province": "GP",
+   "district": "Sedibeng",
+   "sector": "stud",
+   "doses": 228
+  },
+  {
+   "province": "GP",
+   "district": "West Rand",
+   "sector": "commercial",
+   "doses": 1980
+  },
+  {
+   "province": "GP",
+   "district": "West Rand",
+   "sector": "feedlot",
+   "doses": 3300
+  },
+  {
+   "province": "GP",
+   "district": "West Rand",
+   "sector": "stud",
+   "doses": 150
+  },
+  {
+   "province": "GP",
+   "district": "Not stated",
+   "sector": "feedlot",
+   "doses": 600
+  },
+  {
+   "province": "FS",
+   "district": "Fezile Dabi",
+   "sector": "commercial",
+   "doses": 22291
+  },
+  {
+   "province": "FS",
+   "district": "Fezile Dabi",
+   "sector": "dairy",
+   "doses": 1190
+  },
+  {
+   "province": "FS",
+   "district": "Fezile Dabi",
+   "sector": "feedlot",
+   "doses": 144521
+  },
+  {
+   "province": "FS",
+   "district": "Fezile Dabi",
+   "sector": "stud",
+   "doses": 7647
+  },
+  {
+   "province": "FS",
+   "district": "Fezile Dabi",
+   "sector": "unspecified",
+   "doses": 250
+  },
+  {
+   "province": "FS",
+   "district": "Lejweleputswa",
+   "sector": "commercial",
+   "doses": 66940
+  },
+  {
+   "province": "FS",
+   "district": "Lejweleputswa",
+   "sector": "dairy",
+   "doses": 700
+  },
+  {
+   "province": "FS",
+   "district": "Lejweleputswa",
+   "sector": "feedlot",
+   "doses": 22120
+  },
+  {
+   "province": "FS",
+   "district": "Lejweleputswa",
+   "sector": "stud",
+   "doses": 36646
+  },
+  {
+   "province": "FS",
+   "district": "Lejweleputswa",
+   "sector": "unspecified",
+   "doses": 200
+  },
+  {
+   "province": "FS",
+   "district": "Mangaung",
+   "sector": "commercial",
+   "doses": 52806
+  },
+  {
+   "province": "FS",
+   "district": "Mangaung",
+   "sector": "dairy",
+   "doses": 1345
+  },
+  {
+   "province": "FS",
+   "district": "Mangaung",
+   "sector": "feedlot",
+   "doses": 200
+  },
+  {
+   "province": "FS",
+   "district": "Mangaung",
+   "sector": "stud",
+   "doses": 7414
+  },
+  {
+   "province": "FS",
+   "district": "Thabo Mofutsanyane",
+   "sector": "commercial",
+   "doses": 101387
+  },
+  {
+   "province": "FS",
+   "district": "Thabo Mofutsanyane",
+   "sector": "dairy",
+   "doses": 500
+  },
+  {
+   "province": "FS",
+   "district": "Thabo Mofutsanyane",
+   "sector": "feedlot",
+   "doses": 479277
+  },
+  {
+   "province": "FS",
+   "district": "Thabo Mofutsanyane",
+   "sector": "stud",
+   "doses": 33941
+  },
+  {
+   "province": "FS",
+   "district": "Thabo Mofutsanyane",
+   "sector": "unspecified",
+   "doses": 250
+  },
+  {
+   "province": "FS",
+   "district": "Xhariep",
+   "sector": "commercial",
+   "doses": 90849
+  },
+  {
+   "province": "FS",
+   "district": "Xhariep",
+   "sector": "feedlot",
+   "doses": 3920
+  },
+  {
+   "province": "FS",
+   "district": "Xhariep",
+   "sector": "stud",
+   "doses": 17985
+  },
+  {
+   "province": "FS",
+   "district": "Xhariep",
+   "sector": "unspecified",
+   "doses": 650
+  },
+  {
+   "province": "NW",
+   "district": "Bojanala",
+   "sector": "commercial",
+   "doses": 3620
+  },
+  {
+   "province": "NW",
+   "district": "Bojanala",
+   "sector": "feedlot",
+   "doses": 52840
+  },
+  {
+   "province": "NW",
+   "district": "Bojanala",
+   "sector": "stud",
+   "doses": 1877
+  },
+  {
+   "province": "NW",
+   "district": "Doctor Kenneth Kaunda",
+   "sector": "commercial",
+   "doses": 10875
+  },
+  {
+   "province": "NW",
+   "district": "Doctor Kenneth Kaunda",
+   "sector": "feedlot",
+   "doses": 134430
+  },
+  {
+   "province": "NW",
+   "district": "Doctor Kenneth Kaunda",
+   "sector": "stud",
+   "doses": 6874
+  },
+  {
+   "province": "NW",
+   "district": "Doctor Ruth Segomotsi Mompati",
+   "sector": "commercial",
+   "doses": 128844
+  },
+  {
+   "province": "NW",
+   "district": "Doctor Ruth Segomotsi Mompati",
+   "sector": "feedlot",
+   "doses": 155690
+  },
+  {
+   "province": "NW",
+   "district": "Doctor Ruth Segomotsi Mompati",
+   "sector": "pigs",
+   "doses": 700
+  },
+  {
+   "province": "NW",
+   "district": "Doctor Ruth Segomotsi Mompati",
+   "sector": "stud",
+   "doses": 16964
+  },
+  {
+   "province": "NW",
+   "district": "Ngaka Modiri Molema",
+   "sector": "commercial",
+   "doses": 36241
+  },
+  {
+   "province": "NW",
+   "district": "Ngaka Modiri Molema",
+   "sector": "feedlot",
+   "doses": 55350
+  },
+  {
+   "province": "NW",
+   "district": "Ngaka Modiri Molema",
+   "sector": "stud",
+   "doses": 2230
+  },
+  {
+   "province": "NW",
+   "district": "ZF Mgcawu",
+   "sector": "commercial",
+   "doses": 180
+  },
+  {
+   "province": "MP",
+   "district": "Gert Sibande",
+   "sector": "commercial",
+   "doses": 62534
+  },
+  {
+   "province": "MP",
+   "district": "Gert Sibande",
+   "sector": "feedlot",
+   "doses": 94220
+  },
+  {
+   "province": "MP",
+   "district": "Gert Sibande",
+   "sector": "stud",
+   "doses": 12069
+  },
+  {
+   "province": "MP",
+   "district": "Nkangala",
+   "sector": "commercial",
+   "doses": 3552
+  },
+  {
+   "province": "MP",
+   "district": "Nkangala",
+   "sector": "feedlot",
+   "doses": 138650
+  },
+  {
+   "province": "MP",
+   "district": "Nkangala",
+   "sector": "stud",
+   "doses": 1930
+  },
+  {
+   "province": "KZN",
+   "district": "Amajuba",
+   "sector": "commercial",
+   "doses": 66616
+  },
+  {
+   "province": "KZN",
+   "district": "Amajuba",
+   "sector": "feedlot",
+   "doses": 9260
+  },
+  {
+   "province": "KZN",
+   "district": "Amajuba",
+   "sector": "stud",
+   "doses": 2900
+  },
+  {
+   "province": "KZN",
+   "district": "Amajuba",
+   "sector": "wool",
+   "doses": 125
+  },
+  {
+   "province": "KZN",
+   "district": "Harry Gwala",
+   "sector": "commercial",
+   "doses": 3100
+  },
+  {
+   "province": "KZN",
+   "district": "Harry Gwala",
+   "sector": "stud",
+   "doses": 1340
+  },
+  {
+   "province": "KZN",
+   "district": "Umgungundlovu",
+   "sector": "commercial",
+   "doses": 5876
+  },
+  {
+   "province": "KZN",
+   "district": "Umgungundlovu",
+   "sector": "dairy",
+   "doses": 5852
+  },
+  {
+   "province": "KZN",
+   "district": "Umgungundlovu",
+   "sector": "feedlot",
+   "doses": 14020
+  },
+  {
+   "province": "KZN",
+   "district": "Umgungundlovu",
+   "sector": "stud",
+   "doses": 1380
+  },
+  {
+   "province": "KZN",
+   "district": "Umzinyathi",
+   "sector": "commercial",
+   "doses": 34519
+  },
+  {
+   "province": "KZN",
+   "district": "Umzinyathi",
+   "sector": "feedlot",
+   "doses": 8620
+  },
+  {
+   "province": "KZN",
+   "district": "Umzinyathi",
+   "sector": "stud",
+   "doses": 200
+  },
+  {
+   "province": "KZN",
+   "district": "Uthukela",
+   "sector": "commercial",
+   "doses": 78903
+  },
+  {
+   "province": "KZN",
+   "district": "Uthukela",
+   "sector": "dairy",
+   "doses": 500
+  },
+  {
+   "province": "KZN",
+   "district": "Uthukela",
+   "sector": "feedlot",
+   "doses": 37370
+  },
+  {
+   "province": "KZN",
+   "district": "Uthukela",
+   "sector": "stud",
+   "doses": 1000
+  },
+  {
+   "province": "KZN",
+   "district": "Zululand",
+   "sector": "commercial",
+   "doses": 8380
+  },
+  {
+   "province": "KZN",
+   "district": "Zululand",
+   "sector": "stud",
+   "doses": 2380
+  },
+  {
+   "province": "EC",
+   "district": "Alfred Nzo",
+   "sector": "commercial",
+   "doses": 15086
+  },
+  {
+   "province": "EC",
+   "district": "Alfred Nzo",
+   "sector": "stud",
+   "doses": 2355
+  },
+  {
+   "province": "EC",
+   "district": "Amathole",
+   "sector": "commercial",
+   "doses": 31038
+  },
+  {
+   "province": "EC",
+   "district": "Amathole",
+   "sector": "stud",
+   "doses": 7718
+  },
+  {
+   "province": "EC",
+   "district": "Buffalo City Metropolitan Municipality",
+   "sector": "commercial",
+   "doses": 1043
+  },
+  {
+   "province": "EC",
+   "district": "Buffalo City Metropolitan Municipality",
+   "sector": "feedlot",
+   "doses": 2000
+  },
+  {
+   "province": "EC",
+   "district": "Buffalo City Metropolitan Municipality",
+   "sector": "stud",
+   "doses": 1065
+  },
+  {
+   "province": "EC",
+   "district": "Chris Hani",
+   "sector": "commercial",
+   "doses": 31433
+  },
+  {
+   "province": "EC",
+   "district": "Chris Hani",
+   "sector": "dairy",
+   "doses": 5328
+  },
+  {
+   "province": "EC",
+   "district": "Chris Hani",
+   "sector": "feedlot",
+   "doses": 1320
+  },
+  {
+   "province": "EC",
+   "district": "Chris Hani",
+   "sector": "stud",
+   "doses": 7607
+  },
+  {
+   "province": "EC",
+   "district": "Joe Gqabi",
+   "sector": "commercial",
+   "doses": 27063
+  },
+  {
+   "province": "EC",
+   "district": "Joe Gqabi",
+   "sector": "feedlot",
+   "doses": 178
+  },
+  {
+   "province": "EC",
+   "district": "Joe Gqabi",
+   "sector": "stud",
+   "doses": 18935
+  },
+  {
+   "province": "EC",
+   "district": "Sarah Baartman",
+   "sector": "commercial",
+   "doses": 65014
+  },
+  {
+   "province": "EC",
+   "district": "Sarah Baartman",
+   "sector": "feedlot",
+   "doses": 9630
+  },
+  {
+   "province": "EC",
+   "district": "Sarah Baartman",
+   "sector": "stud",
+   "doses": 16597
+  },
+  {
+   "province": "EC",
+   "district": "Not stated",
+   "sector": "commercial",
+   "doses": 2151
+  },
+  {
+   "province": "EC",
+   "district": "Not stated",
+   "sector": "feedlot",
+   "doses": 300
+  },
+  {
+   "province": "EC",
+   "district": "Not stated",
+   "sector": "stud",
+   "doses": 390
+  },
+  {
+   "province": "NC",
+   "district": "Frances Baard",
+   "sector": "commercial",
+   "doses": 9330
+  },
+  {
+   "province": "NC",
+   "district": "Frances Baard",
+   "sector": "dairy",
+   "doses": 100
+  },
+  {
+   "province": "NC",
+   "district": "Frances Baard",
+   "sector": "feedlot",
+   "doses": 1980
+  },
+  {
+   "province": "NC",
+   "district": "Frances Baard",
+   "sector": "pigs",
+   "doses": 1000
+  },
+  {
+   "province": "NC",
+   "district": "Frances Baard",
+   "sector": "stud",
+   "doses": 4335
+  },
+  {
+   "province": "NC",
+   "district": "John Taolo Gaetsewe",
+   "sector": "commercial",
+   "doses": 13875
+  },
+  {
+   "province": "NC",
+   "district": "John Taolo Gaetsewe",
+   "sector": "feedlot",
+   "doses": 1480
+  },
+  {
+   "province": "NC",
+   "district": "John Taolo Gaetsewe",
+   "sector": "stud",
+   "doses": 1921
+  },
+  {
+   "province": "NC",
+   "district": "John Taolo Gaetsewe",
+   "sector": "unspecified",
+   "doses": 85
+  },
+  {
+   "province": "NC",
+   "district": "Namakwa",
+   "sector": "commercial",
+   "doses": 2760
+  },
+  {
+   "province": "NC",
+   "district": "Pixley ka Seme",
+   "sector": "commercial",
+   "doses": 18039
+  },
+  {
+   "province": "NC",
+   "district": "Pixley ka Seme",
+   "sector": "feedlot",
+   "doses": 8690
+  },
+  {
+   "province": "NC",
+   "district": "Pixley ka Seme",
+   "sector": "stud",
+   "doses": 8885
+  },
+  {
+   "province": "NC",
+   "district": "ZF Mgcawu",
+   "sector": "commercial",
+   "doses": 44519
+  },
+  {
+   "province": "NC",
+   "district": "ZF Mgcawu",
+   "sector": "feedlot",
+   "doses": 13890
+  },
+  {
+   "province": "NC",
+   "district": "ZF Mgcawu",
+   "sector": "stud",
+   "doses": 7145
+  },
+  {
+   "province": "LP",
+   "district": "Capricorn",
+   "sector": "commercial",
+   "doses": 9188
+  },
+  {
+   "province": "LP",
+   "district": "Capricorn",
+   "sector": "feedlot",
+   "doses": 33320
+  },
+  {
+   "province": "LP",
+   "district": "Capricorn",
+   "sector": "stud",
+   "doses": 1404
+  },
+  {
+   "province": "LP",
+   "district": "Mopani",
+   "sector": "feedlot",
+   "doses": 2180
+  },
+  {
+   "province": "LP",
+   "district": "Sekhukhune",
+   "sector": "commercial",
+   "doses": 2330
+  },
+  {
+   "province": "LP",
+   "district": "Vhembe",
+   "sector": "commercial",
+   "doses": 2056
+  },
+  {
+   "province": "LP",
+   "district": "Vhembe",
+   "sector": "feedlot",
+   "doses": 15430
+  },
+  {
+   "province": "LP",
+   "district": "Vhembe",
+   "sector": "stud",
+   "doses": 372
+  },
+  {
+   "province": "LP",
+   "district": "Waterberg",
+   "sector": "commercial",
+   "doses": 6781
+  },
+  {
+   "province": "LP",
+   "district": "Waterberg",
+   "sector": "feedlot",
+   "doses": 46820
+  },
+  {
+   "province": "LP",
+   "district": "Waterberg",
+   "sector": "pigs",
+   "doses": 3500
+  },
+  {
+   "province": "LP",
+   "district": "Waterberg",
+   "sector": "stud",
+   "doses": 7073
+  },
+  {
+   "province": "WC",
+   "district": "Garden Route",
+   "sector": "feedlot",
+   "doses": 680
+  },
+  {
+   "province": "WC",
+   "district": "Overberg",
+   "sector": "commercial",
+   "doses": 56
+  },
+  {
+   "province": "WC",
+   "district": "Overberg",
+   "sector": "dairy",
+   "doses": 2712
+  },
+  {
+   "province": "WC",
+   "district": "Overberg",
+   "sector": "stud",
+   "doses": 280
+  },
+  {
+   "province": "WC",
+   "district": "West Coast",
+   "sector": "feedlot",
+   "doses": 1500
+  }
+ ],
+ "sites_by_manufacturer": [
+  {
+   "manufacturer": "Dollvet (Turkey)",
+   "sites": 1033,
+   "deliveries": 1106
+  },
+  {
+   "manufacturer": "Biogenesis (Argentina)",
+   "sites": 1608,
+   "deliveries": 1836
+  }
+ ],
+ "cumulative_doses": [
+  {
+   "date": "2026-05-06",
+   "doses": 300
+  },
+  {
+   "date": "2026-05-07",
+   "doses": 106450
+  },
+  {
+   "date": "2026-05-08",
+   "doses": 149700
+  },
+  {
+   "date": "2026-05-14",
+   "doses": 150050
+  },
+  {
+   "date": "2026-05-16",
+   "doses": 150135
+  },
+  {
+   "date": "2026-05-29",
+   "doses": 150435
+  },
+  {
+   "date": "2026-05-31",
+   "doses": 155236
+  },
+  {
+   "date": "2026-06-01",
+   "doses": 296295
+  },
+  {
+   "date": "2026-06-02",
+   "doses": 302570
+  },
+  {
+   "date": "2026-06-03",
+   "doses": 308340
+  },
+  {
+   "date": "2026-06-04",
+   "doses": 310740
+  },
+  {
+   "date": "2026-06-05",
+   "doses": 311940
+  },
+  {
+   "date": "2026-06-07",
+   "doses": 324378
+  },
+  {
+   "date": "2026-06-09",
+   "doses": 337086
+  },
+  {
+   "date": "2026-06-11",
+   "doses": 339386
+  },
+  {
+   "date": "2026-06-13",
+   "doses": 435735
+  },
+  {
+   "date": "2026-06-16",
+   "doses": 436385
+  },
+  {
+   "date": "2026-06-18",
+   "doses": 442424
+  },
+  {
+   "date": "2026-06-19",
+   "doses": 966341
+  },
+  {
+   "date": "2026-06-21",
+   "doses": 981082
+  },
+  {
+   "date": "2026-06-22",
+   "doses": 986012
+  },
+  {
+   "date": "2026-06-23",
+   "doses": 1003264
+  },
+  {
+   "date": "2026-06-24",
+   "doses": 1012584
+  },
+  {
+   "date": "2026-06-25",
+   "doses": 1024965
+  },
+  {
+   "date": "2026-06-26",
+   "doses": 1087475
+  },
+  {
+   "date": "2026-06-30",
+   "doses": 1109889
+  },
+  {
+   "date": "2026-07-01",
+   "doses": 1113319
+  },
+  {
+   "date": "2026-07-02",
+   "doses": 1157945
+  },
+  {
+   "date": "2026-07-03",
+   "doses": 2090945
+  },
+  {
+   "date": "2026-07-04",
+   "doses": 2105105
+  },
+  {
+   "date": "2026-07-09",
+   "doses": 2117915
+  },
+  {
+   "date": "2026-07-14",
+   "doses": 2140576
+  },
+  {
+   "date": "2026-07-21",
+   "doses": 2150548
+  },
+  {
+   "date": "2026-07-23",
+   "doses": 2307947
+  },
+  {
+   "date": "2026-07-27",
+   "doses": 2385625
+  },
+  {
+   "date": "2026-07-28",
+   "doses": 2425107
+  },
+  {
+   "date": "2026-07-29",
+   "doses": 2431117
+  },
+  {
+   "date": "2026-07-30",
+   "doses": 2471784
+  },
+  {
+   "date": "2026-08-03",
+   "doses": 2532642
+  },
+  {
+   "date": "2026-08-04",
+   "doses": 2564701
+  },
+  {
+   "date": "2026-08-05",
+   "doses": 2575362
+  },
+  {
+   "date": "2026-08-06",
+   "doses": 2577557
+  },
+  {
+   "date": "2026-08-11",
+   "doses": 2599606
+  },
+  {
+   "date": "2026-08-12",
+   "doses": 2643136
+  },
+  {
+   "date": "2026-08-13",
+   "doses": 2666457
+  },
+  {
+   "date": "2026-08-17",
+   "doses": 2706079
+  },
+  {
+   "date": "2026-08-18",
+   "doses": 2711867
+  },
+  {
+   "date": "2026-08-19",
+   "doses": 2739033
+  },
+  {
+   "date": "2026-08-20",
+   "doses": 2743067
+  },
+  {
+   "date": "2026-08-24",
+   "doses": 2749272
+  },
+  {
+   "date": "2026-08-25",
+   "doses": 2761420
+  },
+  {
+   "date": "2026-08-26",
+   "doses": 2761611
+  },
+  {
+   "date": "2026-08-27",
+   "doses": 2762256
+  },
+  {
+   "date": "2026-08-31",
+   "doses": 2768113
+  },
+  {
+   "date": "2026-09-02",
+   "doses": 2813526
+  },
+  {
+   "date": "2026-09-03",
+   "doses": 2814006
+  },
+  {
+   "date": "2026-09-07",
+   "doses": 2835525
+  },
+  {
+   "date": "2026-09-08",
+   "doses": 2836175
+  },
+  {
+   "date": "2026-09-09",
+   "doses": 3336175
+  },
+  {
+   "date": "2026-09-10",
+   "doses": 3357171
+  },
+  {
+   "date": "2026-09-11",
+   "doses": 3557171
+  },
+  {
+   "date": "2026-09-14",
+   "doses": 3580331
+  },
+  {
+   "date": "2026-09-15",
+   "doses": 3587699
+  },
+  {
+   "date": "2026-09-16",
+   "doses": 3590019
+  },
+  {
+   "date": "2026-09-17",
+   "doses": 3621870
+  },
+  {
+   "date": "2026-09-21",
+   "doses": 3633432
+  },
+  {
+   "date": "2026-09-22",
+   "doses": 3635460
+  },
+  {
+   "date": "2026-09-28",
+   "doses": 3640123
+  },
+  {
+   "date": "2026-09-29",
+   "doses": 3648692
+  },
+  {
+   "date": "2026-09-30",
+   "doses": 3652307
+  },
+  {
+   "date": "2026-10-01",
+   "doses": 3661529
+  },
+  {
+   "date": "2026-10-05",
+   "doses": 3663395
+  },
+  {
+   "date": "2026-10-06",
+   "doses": 3666965
+  },
+  {
+   "date": "2026-10-07",
+   "doses": 3679005
+  },
+  {
+   "date": "2026-10-12",
+   "doses": 3680005
+  },
+  {
+   "date": "2026-10-13",
+   "doses": 3695171
+  },
+  {
+   "date": "2026-10-14",
+   "doses": 3697501
+  },
+  {
+   "date": "2026-10-15",
+   "doses": 3715793
+  },
+  {
+   "date": "2026-10-16",
+   "doses": 3865793
+  },
+  {
+   "date": "2026-10-19",
+   "doses": 3868547
+  },
+  {
+   "date": "2026-10-20",
+   "doses": 3876463
+  },
+  {
+   "date": "2026-10-21",
+   "doses": 3878903
+  },
+  {
+   "date": "2026-10-22",
+   "doses": 3902001
+  },
+  {
+   "date": "2026-10-26",
+   "doses": 3910163
+  },
+  {
+   "date": "2026-10-27",
+   "doses": 3930633
+  },
+  {
+   "date": "2026-10-28",
+   "doses": 3933511
+  },
+  {
+   "date": "2026-10-29",
+   "doses": 3941651
+  },
+  {
+   "date": "2026-11-02",
+   "doses": 3951320
+  },
+  {
+   "date": "2026-11-03",
+   "doses": 3951390
+  },
+  {
+   "date": "2026-11-05",
+   "doses": 3953886
+  },
+  {
+   "date": "2026-11-09",
+   "doses": 3970342
+  },
+  {
+   "date": "2026-11-10",
+   "doses": 3983462
+  },
+  {
+   "date": "2026-11-11",
+   "doses": 3989443
+  },
+  {
+   "date": "2026-11-12",
+   "doses": 3998526
+  },
+  {
+   "date": "2026-11-16",
+   "doses": 4001294
+  },
+  {
+   "date": "2026-11-17",
+   "doses": 4024180
+  },
+  {
+   "date": "2026-11-18",
+   "doses": 4024730
+  }
+ ],
+ "cases_by_province": [
+  {
+   "province": "FS",
+   "total": 593,
+   "SAT 1": 210,
+   "SAT 2": 383,
+   "SAT 3": 0
+  },
+  {
+   "province": "NW",
+   "total": 441,
+   "SAT 1": 158,
+   "SAT 2": 283,
+   "SAT 3": 0
+  },
+  {
+   "province": "EC",
+   "total": 342,
+   "SAT 1": 222,
+   "SAT 2": 118,
+   "SAT 3": 2
+  },
+  {
+   "province": "GP",
+   "total": 269,
+   "SAT 1": 40,
+   "SAT 2": 229,
+   "SAT 3": 0
+  },
+  {
+   "province": "MP",
+   "total": 214,
+   "SAT 1": 76,
+   "SAT 2": 138,
+   "SAT 3": 0
+  },
+  {
+   "province": "KZN",
+   "total": 189,
+   "SAT 1": 34,
+   "SAT 2": 155,
+   "SAT 3": 0
+  },
+  {
+   "province": "LP",
+   "total": 119,
+   "SAT 1": 53,
+   "SAT 2": 66,
+   "SAT 3": 0
+  },
+  {
+   "province": "NC",
+   "total": 47,
+   "SAT 1": 39,
+   "SAT 2": 8,
+   "SAT 3": 0
+  },
+  {
+   "province": "WC",
+   "total": 47,
+   "SAT 1": 25,
+   "SAT 2": 22,
+   "SAT 3": 0
+  }
+ ],
+ "case_log": [
+  {
+   "date": "2026-10-29",
+   "province": "LP",
+   "municipality": "Makhado",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2259
+  },
+  {
+   "date": "2026-10-29",
+   "province": "NC",
+   "municipality": "Dawid Kruiper",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2260
+  },
+  {
+   "date": "2026-10-29",
+   "province": "WC",
+   "municipality": "Saldanha Bay",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2261
+  },
+  {
+   "date": "2026-10-22",
+   "province": "EC",
+   "municipality": "Nelson Mandela Bay",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2254
+  },
+  {
+   "date": "2026-10-22",
+   "province": "EC",
+   "municipality": "Sundays River Valley",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2255
+  },
+  {
+   "date": "2026-10-22",
+   "province": "WC",
+   "municipality": "Drakenstein",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2257
+  },
+  {
+   "date": "2026-10-22",
+   "province": "WC",
+   "municipality": "Mossel Bay",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2258
+  },
+  {
+   "date": "2026-10-19",
+   "province": "EC",
+   "municipality": "Kouga",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2234
+  },
+  {
+   "date": "2026-10-19",
+   "province": "EC",
+   "municipality": "Nelson Mandela Bay",
+   "serotype": "SAT 1",
+   "cases": 6,
+   "cumulative": 2240
+  },
+  {
+   "date": "2026-10-19",
+   "province": "EC",
+   "municipality": "Sundays River Valley",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2242
+  },
+  {
+   "date": "2026-10-19",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2243
+  },
+  {
+   "date": "2026-10-19",
+   "province": "GP",
+   "municipality": "City of Tshwane",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2244
+  },
+  {
+   "date": "2026-10-19",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2245
+  },
+  {
+   "date": "2026-10-19",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2248
+  },
+  {
+   "date": "2026-10-19",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2250
+  },
+  {
+   "date": "2026-10-19",
+   "province": "LP",
+   "municipality": "Mogalakwena",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2251
+  },
+  {
+   "date": "2026-10-19",
+   "province": "LP",
+   "municipality": "Polokwane",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2252
+  },
+  {
+   "date": "2026-10-19",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2253
+  },
+  {
+   "date": "2026-10-08",
+   "province": "FS",
+   "municipality": "Kopanong",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2222
+  },
+  {
+   "date": "2026-10-08",
+   "province": "FS",
+   "municipality": "Matjhabeng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2223
+  },
+  {
+   "date": "2026-10-08",
+   "province": "FS",
+   "municipality": "Mohokare",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2224
+  },
+  {
+   "date": "2026-10-08",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2225
+  },
+  {
+   "date": "2026-10-08",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2226
+  },
+  {
+   "date": "2026-10-08",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2227
+  },
+  {
+   "date": "2026-10-08",
+   "province": "GP",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2228
+  },
+  {
+   "date": "2026-10-08",
+   "province": "KZN",
+   "municipality": "eThekwini",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2231
+  },
+  {
+   "date": "2026-10-01",
+   "province": "EC",
+   "municipality": "Inxuba Yethemba",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2214
+  },
+  {
+   "date": "2026-10-01",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2215
+  },
+  {
+   "date": "2026-10-01",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2216
+  },
+  {
+   "date": "2026-10-01",
+   "province": "FS",
+   "municipality": "Ngwathe",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2217
+  },
+  {
+   "date": "2026-10-01",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2218
+  },
+  {
+   "date": "2026-10-01",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2221
+  },
+  {
+   "date": "2026-09-17",
+   "province": "EC",
+   "municipality": "Intsika Yethu",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2200
+  },
+  {
+   "date": "2026-09-17",
+   "province": "EC",
+   "municipality": "Kouga",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2201
+  },
+  {
+   "date": "2026-09-17",
+   "province": "EC",
+   "municipality": "Matatiele",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2203
+  },
+  {
+   "date": "2026-09-17",
+   "province": "EC",
+   "municipality": "Nelson Mandela Bay",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2206
+  },
+  {
+   "date": "2026-09-17",
+   "province": "EC",
+   "municipality": "Sundays River Valley",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2207
+  },
+  {
+   "date": "2026-09-17",
+   "province": "FS",
+   "municipality": "Tswelopele",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2208
+  },
+  {
+   "date": "2026-09-17",
+   "province": "LP",
+   "municipality": "Mogalakwena",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2209
+  },
+  {
+   "date": "2026-09-17",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2210
+  },
+  {
+   "date": "2026-09-17",
+   "province": "NC",
+   "municipality": "Dawid Kruiper",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2212
+  },
+  {
+   "date": "2026-09-17",
+   "province": "WC",
+   "municipality": "Saldanha Bay",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2213
+  },
+  {
+   "date": "2026-08-28",
+   "province": "FS",
+   "municipality": "Dihlabeng",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2157
+  },
+  {
+   "date": "2026-08-28",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2160
+  },
+  {
+   "date": "2026-08-28",
+   "province": "FS",
+   "municipality": "Masilonyana",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2163
+  },
+  {
+   "date": "2026-08-28",
+   "province": "FS",
+   "municipality": "Mohokare",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2165
+  },
+  {
+   "date": "2026-08-28",
+   "province": "FS",
+   "municipality": "Nala",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2166
+  },
+  {
+   "date": "2026-08-28",
+   "province": "FS",
+   "municipality": "Phumelela",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2167
+  },
+  {
+   "date": "2026-08-28",
+   "province": "FS",
+   "municipality": "Tswelopele",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2169
+  },
+  {
+   "date": "2026-08-28",
+   "province": "KZN",
+   "municipality": "Alfred Duma",
+   "serotype": "SAT 1",
+   "cases": 5,
+   "cumulative": 2174
+  },
+  {
+   "date": "2026-08-28",
+   "province": "KZN",
+   "municipality": "Inkosi Langalibalele",
+   "serotype": "SAT 1",
+   "cases": 7,
+   "cumulative": 2181
+  },
+  {
+   "date": "2026-08-28",
+   "province": "KZN",
+   "municipality": "Okhahlamba",
+   "serotype": "SAT 1",
+   "cases": 7,
+   "cumulative": 2188
+  },
+  {
+   "date": "2026-08-28",
+   "province": "MP",
+   "municipality": "Dipaleseng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2189
+  },
+  {
+   "date": "2026-08-28",
+   "province": "MP",
+   "municipality": "Emakhazeni",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2190
+  },
+  {
+   "date": "2026-08-28",
+   "province": "MP",
+   "municipality": "Lekwa",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2191
+  },
+  {
+   "date": "2026-08-28",
+   "province": "WC",
+   "municipality": "City of Cape Town",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2194
+  },
+  {
+   "date": "2026-08-28",
+   "province": "WC",
+   "municipality": "Drakenstein",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2196
+  },
+  {
+   "date": "2026-08-28",
+   "province": "WC",
+   "municipality": "Prince Albert",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2197
+  },
+  {
+   "date": "2026-08-28",
+   "province": "WC",
+   "municipality": "Swartland",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2199
+  },
+  {
+   "date": "2026-08-20",
+   "province": "EC",
+   "municipality": "Emalahleni",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2131
+  },
+  {
+   "date": "2026-08-20",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2132
+  },
+  {
+   "date": "2026-08-20",
+   "province": "FS",
+   "municipality": "Masilonyana",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2134
+  },
+  {
+   "date": "2026-08-20",
+   "province": "FS",
+   "municipality": "Matjhabeng",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2137
+  },
+  {
+   "date": "2026-08-20",
+   "province": "FS",
+   "municipality": "Nala",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2138
+  },
+  {
+   "date": "2026-08-20",
+   "province": "FS",
+   "municipality": "Ngwathe",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2139
+  },
+  {
+   "date": "2026-08-20",
+   "province": "LP",
+   "municipality": "Greater Tzaneen",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2140
+  },
+  {
+   "date": "2026-08-20",
+   "province": "MP",
+   "municipality": "Dipaleseng",
+   "serotype": "SAT 1",
+   "cases": 5,
+   "cumulative": 2145
+  },
+  {
+   "date": "2026-08-20",
+   "province": "MP",
+   "municipality": "Lekwa",
+   "serotype": "SAT 1",
+   "cases": 6,
+   "cumulative": 2151
+  },
+  {
+   "date": "2026-08-20",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2153
+  },
+  {
+   "date": "2026-08-20",
+   "province": "NW",
+   "municipality": "Ratlou",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2154
+  },
+  {
+   "date": "2026-08-20",
+   "province": "NW",
+   "municipality": "Tswaing",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2155
+  },
+  {
+   "date": "2026-08-13",
+   "province": "EC",
+   "municipality": "Ngqushwa",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2120
+  },
+  {
+   "date": "2026-08-13",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2121
+  },
+  {
+   "date": "2026-08-13",
+   "province": "FS",
+   "municipality": "Tokologo",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2122
+  },
+  {
+   "date": "2026-08-13",
+   "province": "LP",
+   "municipality": "Greater Tzaneen",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2123
+  },
+  {
+   "date": "2026-08-13",
+   "province": "LP",
+   "municipality": "Mogalakwena",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2124
+  },
+  {
+   "date": "2026-08-13",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2126
+  },
+  {
+   "date": "2026-08-13",
+   "province": "NW",
+   "municipality": "Ratlou",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2128
+  },
+  {
+   "date": "2026-08-13",
+   "province": "NC",
+   "municipality": "Kai !Garib",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2130
+  },
+  {
+   "date": "2026-08-06",
+   "province": "FS",
+   "municipality": "Kopanong",
+   "serotype": "SAT 1",
+   "cases": 5,
+   "cumulative": 2099
+  },
+  {
+   "date": "2026-08-06",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 1",
+   "cases": 9,
+   "cumulative": 2108
+  },
+  {
+   "date": "2026-08-06",
+   "province": "FS",
+   "municipality": "Mohokare",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2111
+  },
+  {
+   "date": "2026-08-06",
+   "province": "KZN",
+   "municipality": "Nongoma",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2112
+  },
+  {
+   "date": "2026-08-06",
+   "province": "KZN",
+   "municipality": "uMshwathi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2113
+  },
+  {
+   "date": "2026-08-06",
+   "province": "LP",
+   "municipality": "Blouberg",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2114
+  },
+  {
+   "date": "2026-08-06",
+   "province": "LP",
+   "municipality": "Elias Motsoaledi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2115
+  },
+  {
+   "date": "2026-08-06",
+   "province": "LP",
+   "municipality": "Makhado",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2116
+  },
+  {
+   "date": "2026-08-06",
+   "province": "LP",
+   "municipality": "Modimolle/Mookgophong",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2117
+  },
+  {
+   "date": "2026-08-06",
+   "province": "LP",
+   "municipality": "Polokwane",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2118
+  },
+  {
+   "date": "2026-08-06",
+   "province": "NW",
+   "municipality": "Naledi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2119
+  },
+  {
+   "date": "2026-07-30",
+   "province": "EC",
+   "municipality": "Amahlathi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2049
+  },
+  {
+   "date": "2026-07-30",
+   "province": "EC",
+   "municipality": "Buffalo City",
+   "serotype": "SAT 1",
+   "cases": 9,
+   "cumulative": 2058
+  },
+  {
+   "date": "2026-07-30",
+   "province": "EC",
+   "municipality": "Great Kei",
+   "serotype": "SAT 1",
+   "cases": 7,
+   "cumulative": 2065
+  },
+  {
+   "date": "2026-07-30",
+   "province": "EC",
+   "municipality": "Makana",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2068
+  },
+  {
+   "date": "2026-07-30",
+   "province": "EC",
+   "municipality": "Ndlambe",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2069
+  },
+  {
+   "date": "2026-07-30",
+   "province": "EC",
+   "municipality": "Ngqushwa",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2070
+  },
+  {
+   "date": "2026-07-30",
+   "province": "EC",
+   "municipality": "Sundays River Valley",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2071
+  },
+  {
+   "date": "2026-07-30",
+   "province": "FS",
+   "municipality": "Kopanong",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2073
+  },
+  {
+   "date": "2026-07-30",
+   "province": "FS",
+   "municipality": "Letsemeng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2074
+  },
+  {
+   "date": "2026-07-30",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2076
+  },
+  {
+   "date": "2026-07-30",
+   "province": "FS",
+   "municipality": "Mohokare",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2077
+  },
+  {
+   "date": "2026-07-30",
+   "province": "FS",
+   "municipality": "Tokologo",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2079
+  },
+  {
+   "date": "2026-07-30",
+   "province": "GP",
+   "municipality": "City of Tshwane",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2081
+  },
+  {
+   "date": "2026-07-30",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2082
+  },
+  {
+   "date": "2026-07-30",
+   "province": "MP",
+   "municipality": "Emalahleni",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2083
+  },
+  {
+   "date": "2026-07-30",
+   "province": "MP",
+   "municipality": "Msukaligwa",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2084
+  },
+  {
+   "date": "2026-07-30",
+   "province": "MP",
+   "municipality": "Thembisile",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2085
+  },
+  {
+   "date": "2026-07-30",
+   "province": "MP",
+   "municipality": "Victor Khanye",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2086
+  },
+  {
+   "date": "2026-07-30",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2088
+  },
+  {
+   "date": "2026-07-30",
+   "province": "NW",
+   "municipality": "Mafikeng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2089
+  },
+  {
+   "date": "2026-07-30",
+   "province": "NW",
+   "municipality": "Ventersdorp/Tlokwe",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2090
+  },
+  {
+   "date": "2026-07-30",
+   "province": "WC",
+   "municipality": "City of Cape Town",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2093
+  },
+  {
+   "date": "2026-07-30",
+   "province": "WC",
+   "municipality": "Stellenbosch",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2094
+  },
+  {
+   "date": "2026-07-24",
+   "province": "EC",
+   "municipality": "Kouga",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1983
+  },
+  {
+   "date": "2026-07-24",
+   "province": "EC",
+   "municipality": "Sakhisizwe",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1984
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Dihlabeng",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1986
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Kopanong",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1990
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Letsemeng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1991
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Mafube",
+   "serotype": "SAT 1",
+   "cases": 7,
+   "cumulative": 1998
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2001
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Masilonyana",
+   "serotype": "SAT 1",
+   "cases": 7,
+   "cumulative": 2008
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Matjhabeng",
+   "serotype": "SAT 1",
+   "cases": 5,
+   "cumulative": 2013
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Metsimaholo",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2014
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Mohokare",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2016
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 1",
+   "cases": 8,
+   "cumulative": 2024
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Ngwathe",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2026
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Nketoana",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2027
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Phumelela",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2029
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Setsoto",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2032
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Tokologo",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 2036
+  },
+  {
+   "date": "2026-07-24",
+   "province": "FS",
+   "municipality": "Tswelopele",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 2038
+  },
+  {
+   "date": "2026-07-24",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2039
+  },
+  {
+   "date": "2026-07-24",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2040
+  },
+  {
+   "date": "2026-07-24",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2043
+  },
+  {
+   "date": "2026-07-24",
+   "province": "NC",
+   "municipality": "Dawid Kruiper",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 2046
+  },
+  {
+   "date": "2026-07-24",
+   "province": "NC",
+   "municipality": "Siyathemba",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2047
+  },
+  {
+   "date": "2026-07-24",
+   "province": "WC",
+   "municipality": "Breede Valley",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 2048
+  },
+  {
+   "date": "2026-07-20",
+   "province": "EC",
+   "municipality": "Enoch Mgijima",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1936
+  },
+  {
+   "date": "2026-07-20",
+   "province": "EC",
+   "municipality": "Intsika Yethu",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1937
+  },
+  {
+   "date": "2026-07-20",
+   "province": "EC",
+   "municipality": "Raymond Mhlaba",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1939
+  },
+  {
+   "date": "2026-07-20",
+   "province": "EC",
+   "municipality": "Walter Sisulu",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1940
+  },
+  {
+   "date": "2026-07-20",
+   "province": "FS",
+   "municipality": "Dihlabeng",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1943
+  },
+  {
+   "date": "2026-07-20",
+   "province": "FS",
+   "municipality": "Tokologo",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1944
+  },
+  {
+   "date": "2026-07-20",
+   "province": "LP",
+   "municipality": "Bela-Bela",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1945
+  },
+  {
+   "date": "2026-07-20",
+   "province": "LP",
+   "municipality": "Blouberg",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1946
+  },
+  {
+   "date": "2026-07-20",
+   "province": "LP",
+   "municipality": "Elias Motsoaledi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1947
+  },
+  {
+   "date": "2026-07-20",
+   "province": "LP",
+   "municipality": "Lepele-Nkumpi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1948
+  },
+  {
+   "date": "2026-07-20",
+   "province": "LP",
+   "municipality": "Modimolle/Mookgophong",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1949
+  },
+  {
+   "date": "2026-07-20",
+   "province": "LP",
+   "municipality": "Mogalakwena",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1950
+  },
+  {
+   "date": "2026-07-20",
+   "province": "LP",
+   "municipality": "Polokwane",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1951
+  },
+  {
+   "date": "2026-07-20",
+   "province": "MP",
+   "municipality": "Dipaleseng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1952
+  },
+  {
+   "date": "2026-07-20",
+   "province": "MP",
+   "municipality": "Dr JS Moroka",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1953
+  },
+  {
+   "date": "2026-07-20",
+   "province": "NW",
+   "municipality": "City of Matlosana",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1954
+  },
+  {
+   "date": "2026-07-20",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1957
+  },
+  {
+   "date": "2026-07-20",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 7,
+   "cumulative": 1964
+  },
+  {
+   "date": "2026-07-20",
+   "province": "NW",
+   "municipality": "Madibeng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1965
+  },
+  {
+   "date": "2026-07-20",
+   "province": "NW",
+   "municipality": "Moses Kotane",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1966
+  },
+  {
+   "date": "2026-07-20",
+   "province": "NW",
+   "municipality": "Naledi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1967
+  },
+  {
+   "date": "2026-07-20",
+   "province": "NW",
+   "municipality": "Ratlou",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1968
+  },
+  {
+   "date": "2026-07-20",
+   "province": "NW",
+   "municipality": "Tswaing",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1969
+  },
+  {
+   "date": "2026-07-20",
+   "province": "NC",
+   "municipality": "Dawid Kruiper",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1971
+  },
+  {
+   "date": "2026-07-20",
+   "province": "NC",
+   "municipality": "Dikgatlong",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1972
+  },
+  {
+   "date": "2026-07-20",
+   "province": "NC",
+   "municipality": "Siyancuma",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1973
+  },
+  {
+   "date": "2026-07-20",
+   "province": "NC",
+   "municipality": "Thembelihle",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1975
+  },
+  {
+   "date": "2026-07-20",
+   "province": "NC",
+   "municipality": "Tsantsabane",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1976
+  },
+  {
+   "date": "2026-07-20",
+   "province": "NC",
+   "municipality": "iKheis",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1977
+  },
+  {
+   "date": "2026-07-20",
+   "province": "WC",
+   "municipality": "Mossel Bay",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1978
+  },
+  {
+   "date": "2026-07-20",
+   "province": "WC",
+   "municipality": "Stellenbosch",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1979
+  },
+  {
+   "date": "2026-07-20",
+   "province": "WC",
+   "municipality": "Witzenberg",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1980
+  },
+  {
+   "date": "2026-07-09",
+   "province": "EC",
+   "municipality": "Raymond Mhlaba",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1899
+  },
+  {
+   "date": "2026-07-09",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1900
+  },
+  {
+   "date": "2026-07-09",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1901
+  },
+  {
+   "date": "2026-07-09",
+   "province": "FS",
+   "municipality": "Tokologo",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1905
+  },
+  {
+   "date": "2026-07-09",
+   "province": "GP",
+   "municipality": "Merafong City",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1906
+  },
+  {
+   "date": "2026-07-09",
+   "province": "LP",
+   "municipality": "Blouberg",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1907
+  },
+  {
+   "date": "2026-07-09",
+   "province": "LP",
+   "municipality": "Lepele-Nkumpi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1908
+  },
+  {
+   "date": "2026-07-09",
+   "province": "LP",
+   "municipality": "Mogalakwena",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1909
+  },
+  {
+   "date": "2026-07-09",
+   "province": "LP",
+   "municipality": "Molemole",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1911
+  },
+  {
+   "date": "2026-07-09",
+   "province": "LP",
+   "municipality": "Polokwane",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1912
+  },
+  {
+   "date": "2026-07-09",
+   "province": "MP",
+   "municipality": "Emalahleni",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1913
+  },
+  {
+   "date": "2026-07-09",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1915
+  },
+  {
+   "date": "2026-07-09",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 6,
+   "cumulative": 1921
+  },
+  {
+   "date": "2026-07-09",
+   "province": "NW",
+   "municipality": "Lekwa-Teemane",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1922
+  },
+  {
+   "date": "2026-07-09",
+   "province": "NW",
+   "municipality": "Madibeng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1923
+  },
+  {
+   "date": "2026-07-09",
+   "province": "NW",
+   "municipality": "Mafikeng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1924
+  },
+  {
+   "date": "2026-07-09",
+   "province": "NW",
+   "municipality": "Ratlou",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1926
+  },
+  {
+   "date": "2026-07-09",
+   "province": "NC",
+   "municipality": "Dawid Kruiper",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1929
+  },
+  {
+   "date": "2026-07-09",
+   "province": "NC",
+   "municipality": "Joe Morolong",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1930
+  },
+  {
+   "date": "2026-07-09",
+   "province": "NC",
+   "municipality": "iKheis",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1932
+  },
+  {
+   "date": "2026-07-02",
+   "province": "EC",
+   "municipality": "Elundini",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1855
+  },
+  {
+   "date": "2026-07-02",
+   "province": "EC",
+   "municipality": "Emalahleni",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1856
+  },
+  {
+   "date": "2026-07-02",
+   "province": "EC",
+   "municipality": "Intsika Yethu",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1858
+  },
+  {
+   "date": "2026-07-02",
+   "province": "FS",
+   "municipality": "Dihlabeng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1859
+  },
+  {
+   "date": "2026-07-02",
+   "province": "FS",
+   "municipality": "Letsemeng",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1863
+  },
+  {
+   "date": "2026-07-02",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1866
+  },
+  {
+   "date": "2026-07-02",
+   "province": "FS",
+   "municipality": "Mohokare",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1867
+  },
+  {
+   "date": "2026-07-02",
+   "province": "FS",
+   "municipality": "Nketoana",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1869
+  },
+  {
+   "date": "2026-07-02",
+   "province": "FS",
+   "municipality": "Tokologo",
+   "serotype": "SAT 1",
+   "cases": 6,
+   "cumulative": 1875
+  },
+  {
+   "date": "2026-07-02",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1876
+  },
+  {
+   "date": "2026-07-02",
+   "province": "GP",
+   "municipality": "Emfuleni",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1877
+  },
+  {
+   "date": "2026-07-02",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1878
+  },
+  {
+   "date": "2026-07-02",
+   "province": "GP",
+   "municipality": "Mogale City",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1879
+  },
+  {
+   "date": "2026-07-02",
+   "province": "LP",
+   "municipality": "Elias Motsoaledi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1880
+  },
+  {
+   "date": "2026-07-02",
+   "province": "LP",
+   "municipality": "Greater Tubatse/Fetakgomo",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1882
+  },
+  {
+   "date": "2026-07-02",
+   "province": "LP",
+   "municipality": "Makhado",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1883
+  },
+  {
+   "date": "2026-07-02",
+   "province": "LP",
+   "municipality": "Makhuduthamaga",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1884
+  },
+  {
+   "date": "2026-07-02",
+   "province": "LP",
+   "municipality": "Mogalakwena",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1885
+  },
+  {
+   "date": "2026-07-02",
+   "province": "MP",
+   "municipality": "Emakhazeni",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1886
+  },
+  {
+   "date": "2026-07-02",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 8,
+   "cumulative": 1894
+  },
+  {
+   "date": "2026-07-02",
+   "province": "NW",
+   "municipality": "Mamusa",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1895
+  },
+  {
+   "date": "2026-07-02",
+   "province": "NW",
+   "municipality": "Naledi",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1898
+  },
+  {
+   "date": "2026-06-25",
+   "province": "EC",
+   "municipality": "Elundini",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1820
+  },
+  {
+   "date": "2026-06-25",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1821
+  },
+  {
+   "date": "2026-06-25",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1822
+  },
+  {
+   "date": "2026-06-25",
+   "province": "FS",
+   "municipality": "Nketoana",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1823
+  },
+  {
+   "date": "2026-06-25",
+   "province": "FS",
+   "municipality": "Tokologo",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1827
+  },
+  {
+   "date": "2026-06-25",
+   "province": "GP",
+   "municipality": "City of Tshwane",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1828
+  },
+  {
+   "date": "2026-06-25",
+   "province": "GP",
+   "municipality": "Mogale City",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1829
+  },
+  {
+   "date": "2026-06-25",
+   "province": "GP",
+   "municipality": "Randfontein",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1831
+  },
+  {
+   "date": "2026-06-25",
+   "province": "GP",
+   "municipality": "Westonaria",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1832
+  },
+  {
+   "date": "2026-06-25",
+   "province": "KZN",
+   "municipality": "Mkhambathini",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1833
+  },
+  {
+   "date": "2026-06-25",
+   "province": "KZN",
+   "municipality": "Ray Nkonyeni",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1837
+  },
+  {
+   "date": "2026-06-25",
+   "province": "KZN",
+   "municipality": "Umzumbe",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1838
+  },
+  {
+   "date": "2026-06-25",
+   "province": "KZN",
+   "municipality": "uMuziwabantu",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1839
+  },
+  {
+   "date": "2026-06-25",
+   "province": "LP",
+   "municipality": "Makhuduthamaga",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1841
+  },
+  {
+   "date": "2026-06-25",
+   "province": "LP",
+   "municipality": "Mogalakwena",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1843
+  },
+  {
+   "date": "2026-06-25",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1846
+  },
+  {
+   "date": "2026-06-25",
+   "province": "NW",
+   "municipality": "Naledi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1847
+  },
+  {
+   "date": "2026-06-25",
+   "province": "NW",
+   "municipality": "Ramotshere Moiloa",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1850
+  },
+  {
+   "date": "2026-06-25",
+   "province": "NW",
+   "municipality": "Ratlou",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1851
+  },
+  {
+   "date": "2026-06-25",
+   "province": "NC",
+   "municipality": "Siyancuma",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1852
+  },
+  {
+   "date": "2026-06-25",
+   "province": "NC",
+   "municipality": "iKheis",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1853
+  },
+  {
+   "date": "2026-06-25",
+   "province": "WC",
+   "municipality": "Oudtshoorn",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1854
+  },
+  {
+   "date": "2026-06-18",
+   "province": "EC",
+   "municipality": "Buffalo City",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1773
+  },
+  {
+   "date": "2026-06-18",
+   "province": "EC",
+   "municipality": "Emalahleni",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1776
+  },
+  {
+   "date": "2026-06-18",
+   "province": "EC",
+   "municipality": "King Sabata Dalindyebo",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1777
+  },
+  {
+   "date": "2026-06-18",
+   "province": "EC",
+   "municipality": "Ngquza Hill",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1778
+  },
+  {
+   "date": "2026-06-18",
+   "province": "EC",
+   "municipality": "Nyandeni",
+   "serotype": "SAT 1",
+   "cases": 5,
+   "cumulative": 1783
+  },
+  {
+   "date": "2026-06-18",
+   "province": "EC",
+   "municipality": "Port St Johns",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1785
+  },
+  {
+   "date": "2026-06-18",
+   "province": "FS",
+   "municipality": "Kopanong",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1786
+  },
+  {
+   "date": "2026-06-18",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1787
+  },
+  {
+   "date": "2026-06-18",
+   "province": "FS",
+   "municipality": "Tokologo",
+   "serotype": "SAT 1",
+   "cases": 7,
+   "cumulative": 1794
+  },
+  {
+   "date": "2026-06-18",
+   "province": "FS",
+   "municipality": "Tswelopele",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1795
+  },
+  {
+   "date": "2026-06-18",
+   "province": "LP",
+   "municipality": "Modimolle/Mookgophong",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1797
+  },
+  {
+   "date": "2026-06-18",
+   "province": "LP",
+   "municipality": "Mogalakwena",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1799
+  },
+  {
+   "date": "2026-06-18",
+   "province": "LP",
+   "municipality": "Polokwane",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1800
+  },
+  {
+   "date": "2026-06-18",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1802
+  },
+  {
+   "date": "2026-06-18",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 5,
+   "cumulative": 1807
+  },
+  {
+   "date": "2026-06-18",
+   "province": "NW",
+   "municipality": "Naledi",
+   "serotype": "SAT 1",
+   "cases": 6,
+   "cumulative": 1813
+  },
+  {
+   "date": "2026-06-18",
+   "province": "NW",
+   "municipality": "Ramotshere Moiloa",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1814
+  },
+  {
+   "date": "2026-06-18",
+   "province": "NW",
+   "municipality": "Ratlou",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1815
+  },
+  {
+   "date": "2026-06-18",
+   "province": "NC",
+   "municipality": "Magareng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1816
+  },
+  {
+   "date": "2026-06-18",
+   "province": "WC",
+   "municipality": "City of Cape Town",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1817
+  },
+  {
+   "date": "2026-06-12",
+   "province": "EC",
+   "municipality": "Amahlathi",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1679
+  },
+  {
+   "date": "2026-06-12",
+   "province": "EC",
+   "municipality": "Buffalo City",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1683
+  },
+  {
+   "date": "2026-06-12",
+   "province": "EC",
+   "municipality": "Emalahleni",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1684
+  },
+  {
+   "date": "2026-06-12",
+   "province": "EC",
+   "municipality": "Enoch Mgijima",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1685
+  },
+  {
+   "date": "2026-06-12",
+   "province": "EC",
+   "municipality": "Ngqushwa",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1687
+  },
+  {
+   "date": "2026-06-12",
+   "province": "EC",
+   "municipality": "Raymond Mhlaba",
+   "serotype": "SAT 1",
+   "cases": 8,
+   "cumulative": 1695
+  },
+  {
+   "date": "2026-06-12",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1699
+  },
+  {
+   "date": "2026-06-12",
+   "province": "FS",
+   "municipality": "Masilonyana",
+   "serotype": "SAT 1",
+   "cases": 5,
+   "cumulative": 1704
+  },
+  {
+   "date": "2026-06-12",
+   "province": "FS",
+   "municipality": "Mohokare",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1707
+  },
+  {
+   "date": "2026-06-12",
+   "province": "FS",
+   "municipality": "Nala",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1708
+  },
+  {
+   "date": "2026-06-12",
+   "province": "FS",
+   "municipality": "Tokologo",
+   "serotype": "SAT 1",
+   "cases": 8,
+   "cumulative": 1716
+  },
+  {
+   "date": "2026-06-12",
+   "province": "FS",
+   "municipality": "Tswelopele",
+   "serotype": "SAT 1",
+   "cases": 7,
+   "cumulative": 1723
+  },
+  {
+   "date": "2026-06-12",
+   "province": "GP",
+   "municipality": "City of Tshwane",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1725
+  },
+  {
+   "date": "2026-06-12",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1727
+  },
+  {
+   "date": "2026-06-12",
+   "province": "GP",
+   "municipality": "Randfontein",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1728
+  },
+  {
+   "date": "2026-06-12",
+   "province": "LP",
+   "municipality": "Blouberg",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1729
+  },
+  {
+   "date": "2026-06-12",
+   "province": "LP",
+   "municipality": "Elias Motsoaledi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1730
+  },
+  {
+   "date": "2026-06-12",
+   "province": "LP",
+   "municipality": "Makhado",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1731
+  },
+  {
+   "date": "2026-06-12",
+   "province": "LP",
+   "municipality": "Mogalakwena",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1734
+  },
+  {
+   "date": "2026-06-12",
+   "province": "MP",
+   "municipality": "Emalahleni",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1736
+  },
+  {
+   "date": "2026-06-12",
+   "province": "MP",
+   "municipality": "Nkomazi",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1739
+  },
+  {
+   "date": "2026-06-12",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1740
+  },
+  {
+   "date": "2026-06-12",
+   "province": "MP",
+   "municipality": "Victor Khanye",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1742
+  },
+  {
+   "date": "2026-06-12",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1746
+  },
+  {
+   "date": "2026-06-12",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 14,
+   "cumulative": 1760
+  },
+  {
+   "date": "2026-06-12",
+   "province": "NW",
+   "municipality": "Kgetlengrivier",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1761
+  },
+  {
+   "date": "2026-06-12",
+   "province": "NW",
+   "municipality": "Lekwa-Teemane",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1764
+  },
+  {
+   "date": "2026-06-12",
+   "province": "NW",
+   "municipality": "Tswaing",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1765
+  },
+  {
+   "date": "2026-06-12",
+   "province": "NW",
+   "municipality": "Ventersdorp/Tlokwe",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1766
+  },
+  {
+   "date": "2026-06-12",
+   "province": "NC",
+   "municipality": "!Kheis",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1767
+  },
+  {
+   "date": "2026-06-12",
+   "province": "NC",
+   "municipality": "Dawid Kruiper",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1768
+  },
+  {
+   "date": "2026-06-12",
+   "province": "NC",
+   "municipality": "Phokwane",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1769
+  },
+  {
+   "date": "2026-06-12",
+   "province": "NC",
+   "municipality": "Siyancuma",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1770
+  },
+  {
+   "date": "2026-06-12",
+   "province": "WC",
+   "municipality": "Oudtshoorn",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1771
+  },
+  {
+   "date": "2026-06-12",
+   "province": "WC",
+   "municipality": "Stellenbosch",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1772
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Buffalo City",
+   "serotype": "SAT 1",
+   "cases": 6,
+   "cumulative": 1616
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Emalahleni",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1618
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Enoch Mgijima",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1619
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Great Kei",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1622
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "King Sabata Dalindyebo",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1623
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Matatiele",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1627
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Mbizana",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1628
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Mhlontlo",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1630
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Ngqushwa",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1632
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Ngquza Hill",
+   "serotype": "SAT 1",
+   "cases": 11,
+   "cumulative": 1643
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Ntabankulu",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1644
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Nyandeni",
+   "serotype": "SAT 1",
+   "cases": 8,
+   "cumulative": 1652
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Port St Johns",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1654
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Raymond Mhlaba",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1656
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Sakhisizwe",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1657
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Senqu",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1658
+  },
+  {
+   "date": "2026-06-05",
+   "province": "EC",
+   "municipality": "Umzimvubu",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1661
+  },
+  {
+   "date": "2026-06-05",
+   "province": "FS",
+   "municipality": "Dihlabeng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1662
+  },
+  {
+   "date": "2026-06-05",
+   "province": "FS",
+   "municipality": "Nketoana",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1663
+  },
+  {
+   "date": "2026-06-05",
+   "province": "FS",
+   "municipality": "Phumelela",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1665
+  },
+  {
+   "date": "2026-06-05",
+   "province": "LP",
+   "municipality": "Molemole",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1666
+  },
+  {
+   "date": "2026-06-05",
+   "province": "MP",
+   "municipality": "Bushbuckridge",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1667
+  },
+  {
+   "date": "2026-06-05",
+   "province": "MP",
+   "municipality": "City of Mbombela",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1668
+  },
+  {
+   "date": "2026-06-05",
+   "province": "MP",
+   "municipality": "Lekwa",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1669
+  },
+  {
+   "date": "2026-06-05",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1670
+  },
+  {
+   "date": "2026-06-05",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1671
+  },
+  {
+   "date": "2026-06-05",
+   "province": "NW",
+   "municipality": "Ramotshere Moiloa",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1674
+  },
+  {
+   "date": "2026-06-05",
+   "province": "NW",
+   "municipality": "Ratlou",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1675
+  },
+  {
+   "date": "2026-06-05",
+   "province": "NW",
+   "municipality": "Tswaing",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1676
+  },
+  {
+   "date": "2026-06-05",
+   "province": "NC",
+   "municipality": "Siyancuma",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1677
+  },
+  {
+   "date": "2026-05-29",
+   "province": "EC",
+   "municipality": "Amahlathi",
+   "serotype": "SAT 1",
+   "cases": 22,
+   "cumulative": 1536
+  },
+  {
+   "date": "2026-05-29",
+   "province": "EC",
+   "municipality": "Elundini",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1540
+  },
+  {
+   "date": "2026-05-29",
+   "province": "EC",
+   "municipality": "Emalahleni",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1543
+  },
+  {
+   "date": "2026-05-29",
+   "province": "EC",
+   "municipality": "Enoch Mgijima",
+   "serotype": "SAT 1",
+   "cases": 11,
+   "cumulative": 1554
+  },
+  {
+   "date": "2026-05-29",
+   "province": "EC",
+   "municipality": "King Sabata Dalindyebo",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1555
+  },
+  {
+   "date": "2026-05-29",
+   "province": "EC",
+   "municipality": "Matatiele",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1559
+  },
+  {
+   "date": "2026-05-29",
+   "province": "EC",
+   "municipality": "Nyandeni",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1561
+  },
+  {
+   "date": "2026-05-29",
+   "province": "EC",
+   "municipality": "Port St Johns",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1562
+  },
+  {
+   "date": "2026-05-29",
+   "province": "EC",
+   "municipality": "Raymond Mhlaba",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1563
+  },
+  {
+   "date": "2026-05-29",
+   "province": "EC",
+   "municipality": "Sakhisizwe",
+   "serotype": "SAT 1",
+   "cases": 8,
+   "cumulative": 1571
+  },
+  {
+   "date": "2026-05-29",
+   "province": "EC",
+   "municipality": "Senqu",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1573
+  },
+  {
+   "date": "2026-05-29",
+   "province": "EC",
+   "municipality": "Walter Sisulu",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1574
+  },
+  {
+   "date": "2026-05-29",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1575
+  },
+  {
+   "date": "2026-05-29",
+   "province": "FS",
+   "municipality": "Phumelela",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1579
+  },
+  {
+   "date": "2026-05-29",
+   "province": "GP",
+   "municipality": "Randfontein",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1580
+  },
+  {
+   "date": "2026-05-29",
+   "province": "KZN",
+   "municipality": "Umvoti",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1582
+  },
+  {
+   "date": "2026-05-29",
+   "province": "MP",
+   "municipality": "Emakhazeni",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1583
+  },
+  {
+   "date": "2026-05-29",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1586
+  },
+  {
+   "date": "2026-05-29",
+   "province": "NW",
+   "municipality": "City of Matlosana",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1587
+  },
+  {
+   "date": "2026-05-29",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1588
+  },
+  {
+   "date": "2026-05-29",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 6,
+   "cumulative": 1594
+  },
+  {
+   "date": "2026-05-29",
+   "province": "NW",
+   "municipality": "Mafikeng",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1596
+  },
+  {
+   "date": "2026-05-29",
+   "province": "NW",
+   "municipality": "Naledi",
+   "serotype": "SAT 1",
+   "cases": 9,
+   "cumulative": 1605
+  },
+  {
+   "date": "2026-05-29",
+   "province": "NW",
+   "municipality": "Ratlou",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1609
+  },
+  {
+   "date": "2026-05-29",
+   "province": "NC",
+   "municipality": "Magareng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1610
+  },
+  {
+   "date": "2026-05-22",
+   "province": "EC",
+   "municipality": "Elundini",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1447
+  },
+  {
+   "date": "2026-05-22",
+   "province": "EC",
+   "municipality": "Enoch Mgijima",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1449
+  },
+  {
+   "date": "2026-05-22",
+   "province": "EC",
+   "municipality": "Raymond Mhlaba",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1450
+  },
+  {
+   "date": "2026-05-22",
+   "province": "FS",
+   "municipality": "Dihlabeng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1451
+  },
+  {
+   "date": "2026-05-22",
+   "province": "FS",
+   "municipality": "Mafube",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1452
+  },
+  {
+   "date": "2026-05-22",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1453
+  },
+  {
+   "date": "2026-05-22",
+   "province": "FS",
+   "municipality": "Nketoana",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1454
+  },
+  {
+   "date": "2026-05-22",
+   "province": "FS",
+   "municipality": "Phumelela",
+   "serotype": "SAT 1",
+   "cases": 12,
+   "cumulative": 1466
+  },
+  {
+   "date": "2026-05-22",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1470
+  },
+  {
+   "date": "2026-05-22",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1472
+  },
+  {
+   "date": "2026-05-22",
+   "province": "LP",
+   "municipality": "Blouberg",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1473
+  },
+  {
+   "date": "2026-05-22",
+   "province": "LP",
+   "municipality": "Greater Tzaneen",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1474
+  },
+  {
+   "date": "2026-05-22",
+   "province": "MP",
+   "municipality": "Chief Albert Luthuli",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1475
+  },
+  {
+   "date": "2026-05-22",
+   "province": "MP",
+   "municipality": "Dipaleseng",
+   "serotype": "SAT 1",
+   "cases": 6,
+   "cumulative": 1481
+  },
+  {
+   "date": "2026-05-22",
+   "province": "MP",
+   "municipality": "Govan Mbeki",
+   "serotype": "SAT 1",
+   "cases": 4,
+   "cumulative": 1485
+  },
+  {
+   "date": "2026-05-22",
+   "province": "MP",
+   "municipality": "Lekwa",
+   "serotype": "SAT 1",
+   "cases": 10,
+   "cumulative": 1495
+  },
+  {
+   "date": "2026-05-22",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1496
+  },
+  {
+   "date": "2026-05-22",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1498
+  },
+  {
+   "date": "2026-05-22",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 1",
+   "cases": 7,
+   "cumulative": 1505
+  },
+  {
+   "date": "2026-05-22",
+   "province": "NW",
+   "municipality": "Lekwa-Teemane",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1506
+  },
+  {
+   "date": "2026-05-22",
+   "province": "NW",
+   "municipality": "Madibeng",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1507
+  },
+  {
+   "date": "2026-05-22",
+   "province": "NC",
+   "municipality": "!Kheis",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1508
+  },
+  {
+   "date": "2026-05-22",
+   "province": "NC",
+   "municipality": "Joe Morolong",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1510
+  },
+  {
+   "date": "2026-05-22",
+   "province": "NC",
+   "municipality": "Siyancuma",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1513
+  },
+  {
+   "date": "2026-05-22",
+   "province": "NC",
+   "municipality": "Thembelihle",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1514
+  },
+  {
+   "date": "2026-05-15",
+   "province": "EC",
+   "municipality": "Amahlathi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1410
+  },
+  {
+   "date": "2026-05-15",
+   "province": "EC",
+   "municipality": "Raymond Mhlaba",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1411
+  },
+  {
+   "date": "2026-05-15",
+   "province": "EC",
+   "municipality": "Walter Sisulu",
+   "serotype": "SAT 1",
+   "cases": 7,
+   "cumulative": 1418
+  },
+  {
+   "date": "2026-05-15",
+   "province": "FS",
+   "municipality": "Tokologo",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1419
+  },
+  {
+   "date": "2026-05-15",
+   "province": "LP",
+   "municipality": "Blouberg",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1422
+  },
+  {
+   "date": "2026-05-15",
+   "province": "LP",
+   "municipality": "Mogalakwena",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1423
+  },
+  {
+   "date": "2026-05-15",
+   "province": "MP",
+   "municipality": "Dr JS Moroka",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1424
+  },
+  {
+   "date": "2026-05-15",
+   "province": "NW",
+   "municipality": "Ditsobotla",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1425
+  },
+  {
+   "date": "2026-05-15",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1426
+  },
+  {
+   "date": "2026-05-15",
+   "province": "NW",
+   "municipality": "Kagisano /Molopo",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1429
+  },
+  {
+   "date": "2026-05-15",
+   "province": "NW",
+   "municipality": "Naledi",
+   "serotype": "SAT 1",
+   "cases": 2,
+   "cumulative": 1431
+  },
+  {
+   "date": "2026-05-15",
+   "province": "NW",
+   "municipality": "Ramotshere Moiloa",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1432
+  },
+  {
+   "date": "2026-05-15",
+   "province": "EC",
+   "municipality": "Amahlathi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1433
+  },
+  {
+   "date": "2026-05-15",
+   "province": "EC",
+   "municipality": "Elundini",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1434
+  },
+  {
+   "date": "2026-05-15",
+   "province": "EC",
+   "municipality": "Raymond Mhlaba",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1437
+  },
+  {
+   "date": "2026-05-15",
+   "province": "FS",
+   "municipality": "Nala",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1438
+  },
+  {
+   "date": "2026-05-15",
+   "province": "FS",
+   "municipality": "Tokologo",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1439
+  },
+  {
+   "date": "2026-05-15",
+   "province": "GP",
+   "municipality": "City of Tshwane",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1440
+  },
+  {
+   "date": "2026-05-15",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1441
+  },
+  {
+   "date": "2026-05-15",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1442
+  },
+  {
+   "date": "2026-05-15",
+   "province": "NW",
+   "municipality": "Mafikeng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1443
+  },
+  {
+   "date": "2026-05-15",
+   "province": "NW",
+   "municipality": "Ramotshere Moiloa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1444
+  },
+  {
+   "date": "2026-05-15",
+   "province": "NC",
+   "municipality": "Thembelihle",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1445
+  },
+  {
+   "date": "2026-05-15",
+   "province": "WC",
+   "municipality": "Mossel Bay",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1446
+  },
+  {
+   "date": "2026-05-08",
+   "province": "EC",
+   "municipality": "Buffalo City",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 1219
+  },
+  {
+   "date": "2026-05-08",
+   "province": "EC",
+   "municipality": "Elundini",
+   "serotype": "SAT 2",
+   "cases": 11,
+   "cumulative": 1230
+  },
+  {
+   "date": "2026-05-08",
+   "province": "EC",
+   "municipality": "Emalahleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1231
+  },
+  {
+   "date": "2026-05-08",
+   "province": "EC",
+   "municipality": "Mbhashe",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1234
+  },
+  {
+   "date": "2026-05-08",
+   "province": "EC",
+   "municipality": "Raymond Mhlaba",
+   "serotype": "SAT 2",
+   "cases": 7,
+   "cumulative": 1241
+  },
+  {
+   "date": "2026-05-08",
+   "province": "FS",
+   "municipality": "Dihlabeng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1242
+  },
+  {
+   "date": "2026-05-08",
+   "province": "FS",
+   "municipality": "Mafube",
+   "serotype": "SAT 2",
+   "cases": 30,
+   "cumulative": 1272
+  },
+  {
+   "date": "2026-05-08",
+   "province": "FS",
+   "municipality": "Matjhabeng",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 1276
+  },
+  {
+   "date": "2026-05-08",
+   "province": "FS",
+   "municipality": "Mohokare",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1279
+  },
+  {
+   "date": "2026-05-08",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1280
+  },
+  {
+   "date": "2026-05-08",
+   "province": "FS",
+   "municipality": "Ngwathe",
+   "serotype": "SAT 2",
+   "cases": 28,
+   "cumulative": 1308
+  },
+  {
+   "date": "2026-05-08",
+   "province": "FS",
+   "municipality": "Nketoana",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1311
+  },
+  {
+   "date": "2026-05-08",
+   "province": "FS",
+   "municipality": "Phumelela",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1312
+  },
+  {
+   "date": "2026-05-08",
+   "province": "FS",
+   "municipality": "Setsoto",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1313
+  },
+  {
+   "date": "2026-05-08",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1316
+  },
+  {
+   "date": "2026-05-08",
+   "province": "GP",
+   "municipality": "Johannesburg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1317
+  },
+  {
+   "date": "2026-05-08",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1320
+  },
+  {
+   "date": "2026-05-08",
+   "province": "GP",
+   "municipality": "Merafong City",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1322
+  },
+  {
+   "date": "2026-05-08",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1324
+  },
+  {
+   "date": "2026-05-08",
+   "province": "GP",
+   "municipality": "Mogale City",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1326
+  },
+  {
+   "date": "2026-05-08",
+   "province": "GP",
+   "municipality": "Randfontein",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1327
+  },
+  {
+   "date": "2026-05-08",
+   "province": "GP",
+   "municipality": "Tshwane",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 1333
+  },
+  {
+   "date": "2026-05-08",
+   "province": "KZN",
+   "municipality": "Dr Nkosazana Dlamini Zuma",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 1338
+  },
+  {
+   "date": "2026-05-08",
+   "province": "KZN",
+   "municipality": "Greater Kokstad",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 1343
+  },
+  {
+   "date": "2026-05-08",
+   "province": "KZN",
+   "municipality": "Newcastle",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1344
+  },
+  {
+   "date": "2026-05-08",
+   "province": "KZN",
+   "municipality": "Ubuhlebezwe",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 1349
+  },
+  {
+   "date": "2026-05-08",
+   "province": "KZN",
+   "municipality": "Umzimkhulu",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1352
+  },
+  {
+   "date": "2026-05-08",
+   "province": "LP",
+   "municipality": "Blouberg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1353
+  },
+  {
+   "date": "2026-05-08",
+   "province": "LP",
+   "municipality": "Makhado",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1355
+  },
+  {
+   "date": "2026-05-08",
+   "province": "LP",
+   "municipality": "Makhuduthamaga",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1356
+  },
+  {
+   "date": "2026-05-08",
+   "province": "LP",
+   "municipality": "Modimolle/Mookgophong",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1358
+  },
+  {
+   "date": "2026-05-08",
+   "province": "LP",
+   "municipality": "Polokwane",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1360
+  },
+  {
+   "date": "2026-05-08",
+   "province": "MP",
+   "municipality": "Chief Albert Luthuli",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 1364
+  },
+  {
+   "date": "2026-05-08",
+   "province": "MP",
+   "municipality": "Dipaleseng",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 1369
+  },
+  {
+   "date": "2026-05-08",
+   "province": "MP",
+   "municipality": "Emalahleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1370
+  },
+  {
+   "date": "2026-05-08",
+   "province": "MP",
+   "municipality": "Govan Mbeki",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 1375
+  },
+  {
+   "date": "2026-05-08",
+   "province": "MP",
+   "municipality": "Lekwa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1376
+  },
+  {
+   "date": "2026-05-08",
+   "province": "MP",
+   "municipality": "Msukaligwa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1377
+  },
+  {
+   "date": "2026-05-08",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1380
+  },
+  {
+   "date": "2026-05-08",
+   "province": "MP",
+   "municipality": "Thembisile",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1381
+  },
+  {
+   "date": "2026-05-08",
+   "province": "MP",
+   "municipality": "Victor Khanye",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1382
+  },
+  {
+   "date": "2026-05-08",
+   "province": "NW",
+   "municipality": "Ditsobotla",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1383
+  },
+  {
+   "date": "2026-05-08",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1384
+  },
+  {
+   "date": "2026-05-08",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 2",
+   "cases": 7,
+   "cumulative": 1391
+  },
+  {
+   "date": "2026-05-08",
+   "province": "NW",
+   "municipality": "Lekwa-Teemane",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1392
+  },
+  {
+   "date": "2026-05-08",
+   "province": "NW",
+   "municipality": "Mafikeng",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 1398
+  },
+  {
+   "date": "2026-05-08",
+   "province": "NW",
+   "municipality": "Naledi",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 1404
+  },
+  {
+   "date": "2026-05-08",
+   "province": "NW",
+   "municipality": "Rustenburg",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1406
+  },
+  {
+   "date": "2026-05-08",
+   "province": "NC",
+   "municipality": "Dikgatlong",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1407
+  },
+  {
+   "date": "2026-05-08",
+   "province": "NC",
+   "municipality": "Siyancuma",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1408
+  },
+  {
+   "date": "2026-05-08",
+   "province": "WC",
+   "municipality": "Oudtshoorn",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1409
+  },
+  {
+   "date": "2026-04-24",
+   "province": "MP",
+   "municipality": "Nkomazi",
+   "serotype": "SAT 1",
+   "cases": 3,
+   "cumulative": 1098
+  },
+  {
+   "date": "2026-04-24",
+   "province": "EC",
+   "municipality": "Enoch Mgijima",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1100
+  },
+  {
+   "date": "2026-04-24",
+   "province": "EC",
+   "municipality": "Matatiele",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1101
+  },
+  {
+   "date": "2026-04-24",
+   "province": "EC",
+   "municipality": "Ntabankulu",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1102
+  },
+  {
+   "date": "2026-04-24",
+   "province": "FS",
+   "municipality": "Dihlabeng",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1104
+  },
+  {
+   "date": "2026-04-24",
+   "province": "FS",
+   "municipality": "Mantsopa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1105
+  },
+  {
+   "date": "2026-04-24",
+   "province": "FS",
+   "municipality": "Masilonyana",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1106
+  },
+  {
+   "date": "2026-04-24",
+   "province": "FS",
+   "municipality": "Matjhabeng",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 1112
+  },
+  {
+   "date": "2026-04-24",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 14,
+   "cumulative": 1126
+  },
+  {
+   "date": "2026-04-24",
+   "province": "FS",
+   "municipality": "Nala",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 1130
+  },
+  {
+   "date": "2026-04-24",
+   "province": "FS",
+   "municipality": "Ngwathe",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1132
+  },
+  {
+   "date": "2026-04-24",
+   "province": "FS",
+   "municipality": "Nketoana",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1133
+  },
+  {
+   "date": "2026-04-24",
+   "province": "FS",
+   "municipality": "Phumelela",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1134
+  },
+  {
+   "date": "2026-04-24",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1135
+  },
+  {
+   "date": "2026-04-24",
+   "province": "KZN",
+   "municipality": "Abaqulusi",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 1141
+  },
+  {
+   "date": "2026-04-24",
+   "province": "KZN",
+   "municipality": "Alfred Duma",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1144
+  },
+  {
+   "date": "2026-04-24",
+   "province": "KZN",
+   "municipality": "Dannhauser",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 1150
+  },
+  {
+   "date": "2026-04-24",
+   "province": "KZN",
+   "municipality": "Emadlangeni",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 1154
+  },
+  {
+   "date": "2026-04-24",
+   "province": "KZN",
+   "municipality": "Endumeni",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1157
+  },
+  {
+   "date": "2026-04-24",
+   "province": "KZN",
+   "municipality": "Newcastle",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 1163
+  },
+  {
+   "date": "2026-04-24",
+   "province": "KZN",
+   "municipality": "Nqutu",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1165
+  },
+  {
+   "date": "2026-04-24",
+   "province": "KZN",
+   "municipality": "Okhahlamba",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1166
+  },
+  {
+   "date": "2026-04-24",
+   "province": "KZN",
+   "municipality": "Ulundi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1167
+  },
+  {
+   "date": "2026-04-24",
+   "province": "KZN",
+   "municipality": "eDumbe",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 1172
+  },
+  {
+   "date": "2026-04-24",
+   "province": "KZN",
+   "municipality": "uPhongolo",
+   "serotype": "SAT 2",
+   "cases": 7,
+   "cumulative": 1179
+  },
+  {
+   "date": "2026-04-24",
+   "province": "LP",
+   "municipality": "Blouberg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1180
+  },
+  {
+   "date": "2026-04-24",
+   "province": "LP",
+   "municipality": "Lepele-Nkumpi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1181
+  },
+  {
+   "date": "2026-04-24",
+   "province": "LP",
+   "municipality": "Lephalale",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1182
+  },
+  {
+   "date": "2026-04-24",
+   "province": "LP",
+   "municipality": "Makhado",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1183
+  },
+  {
+   "date": "2026-04-24",
+   "province": "LP",
+   "municipality": "Makhuduthamaga",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1184
+  },
+  {
+   "date": "2026-04-24",
+   "province": "LP",
+   "municipality": "Modimolle/Mookgophong",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1185
+  },
+  {
+   "date": "2026-04-24",
+   "province": "LP",
+   "municipality": "Polokwane",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1186
+  },
+  {
+   "date": "2026-04-24",
+   "province": "MP",
+   "municipality": "Msukaliga",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 1192
+  },
+  {
+   "date": "2026-04-24",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 1196
+  },
+  {
+   "date": "2026-04-24",
+   "province": "NW",
+   "municipality": "Ditsobotla",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1199
+  },
+  {
+   "date": "2026-04-24",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1202
+  },
+  {
+   "date": "2026-04-24",
+   "province": "NW",
+   "municipality": "Madibeng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1203
+  },
+  {
+   "date": "2026-04-24",
+   "province": "NW",
+   "municipality": "Moretele",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1205
+  },
+  {
+   "date": "2026-04-24",
+   "province": "NW",
+   "municipality": "Ramotshere Moiloa",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1207
+  },
+  {
+   "date": "2026-04-24",
+   "province": "NC",
+   "municipality": "Magareng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1208
+  },
+  {
+   "date": "2026-04-24",
+   "province": "WC",
+   "municipality": "Cape Town",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 1212
+  },
+  {
+   "date": "2026-04-24",
+   "province": "WC",
+   "municipality": "Drakenstein",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1213
+  },
+  {
+   "date": "2026-04-24",
+   "province": "WC",
+   "municipality": "Mossel Bay",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1214
+  },
+  {
+   "date": "2026-04-24",
+   "province": "WC",
+   "municipality": "Stellenbosch",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1215
+  },
+  {
+   "date": "2026-04-17",
+   "province": "EC",
+   "municipality": "Engcobo",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 957
+  },
+  {
+   "date": "2026-04-17",
+   "province": "EC",
+   "municipality": "Enoch Mgijima",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 959
+  },
+  {
+   "date": "2026-04-17",
+   "province": "EC",
+   "municipality": "Mbhashe",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 964
+  },
+  {
+   "date": "2026-04-17",
+   "province": "EC",
+   "municipality": "Raymond Mhlaba",
+   "serotype": "SAT 2",
+   "cases": 11,
+   "cumulative": 975
+  },
+  {
+   "date": "2026-04-17",
+   "province": "FS",
+   "municipality": "Dihlabeng",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 981
+  },
+  {
+   "date": "2026-04-17",
+   "province": "FS",
+   "municipality": "Letsemeng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 982
+  },
+  {
+   "date": "2026-04-17",
+   "province": "FS",
+   "municipality": "Maluti a Phofung",
+   "serotype": "SAT 2",
+   "cases": 8,
+   "cumulative": 990
+  },
+  {
+   "date": "2026-04-17",
+   "province": "FS",
+   "municipality": "Mantsopa",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 993
+  },
+  {
+   "date": "2026-04-17",
+   "province": "FS",
+   "municipality": "Matjhabeng",
+   "serotype": "SAT 2",
+   "cases": 11,
+   "cumulative": 1004
+  },
+  {
+   "date": "2026-04-17",
+   "province": "FS",
+   "municipality": "Metsimaholo",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1006
+  },
+  {
+   "date": "2026-04-17",
+   "province": "FS",
+   "municipality": "Mohokare",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1008
+  },
+  {
+   "date": "2026-04-17",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 1012
+  },
+  {
+   "date": "2026-04-17",
+   "province": "FS",
+   "municipality": "Nala",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1015
+  },
+  {
+   "date": "2026-04-17",
+   "province": "FS",
+   "municipality": "Nketoana",
+   "serotype": "SAT 2",
+   "cases": 9,
+   "cumulative": 1024
+  },
+  {
+   "date": "2026-04-17",
+   "province": "FS",
+   "municipality": "Setsoto",
+   "serotype": "SAT 2",
+   "cases": 7,
+   "cumulative": 1031
+  },
+  {
+   "date": "2026-04-17",
+   "province": "FS",
+   "municipality": "Tswelopele",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1034
+  },
+  {
+   "date": "2026-04-17",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1035
+  },
+  {
+   "date": "2026-04-17",
+   "province": "KZN",
+   "municipality": "Alfred Duma",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1037
+  },
+  {
+   "date": "2026-04-17",
+   "province": "KZN",
+   "municipality": "Inkosi Langalibalele",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1040
+  },
+  {
+   "date": "2026-04-17",
+   "province": "KZN",
+   "municipality": "Jozini",
+   "serotype": "SAT 2",
+   "cases": 11,
+   "cumulative": 1051
+  },
+  {
+   "date": "2026-04-17",
+   "province": "KZN",
+   "municipality": "Nkandla",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1052
+  },
+  {
+   "date": "2026-04-17",
+   "province": "KZN",
+   "municipality": "Nongoma",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1053
+  },
+  {
+   "date": "2026-04-17",
+   "province": "KZN",
+   "municipality": "Okhahlamba",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1055
+  },
+  {
+   "date": "2026-04-17",
+   "province": "KZN",
+   "municipality": "Ulundi",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 1060
+  },
+  {
+   "date": "2026-04-17",
+   "province": "KZN",
+   "municipality": "Umhlabuyalingana",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1063
+  },
+  {
+   "date": "2026-04-17",
+   "province": "KZN",
+   "municipality": "uMlalazi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1064
+  },
+  {
+   "date": "2026-04-17",
+   "province": "LP",
+   "municipality": "Bela-Bela",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1065
+  },
+  {
+   "date": "2026-04-17",
+   "province": "LP",
+   "municipality": "Greater Letaba",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1066
+  },
+  {
+   "date": "2026-04-17",
+   "province": "LP",
+   "municipality": "Modimolle/Mookgophong",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1069
+  },
+  {
+   "date": "2026-04-17",
+   "province": "LP",
+   "municipality": "Molemole",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1070
+  },
+  {
+   "date": "2026-04-17",
+   "province": "MP",
+   "municipality": "Emakhazeni",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 1072
+  },
+  {
+   "date": "2026-04-17",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1073
+  },
+  {
+   "date": "2026-04-17",
+   "province": "MP",
+   "municipality": "Thembisile",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1074
+  },
+  {
+   "date": "2026-04-17",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1075
+  },
+  {
+   "date": "2026-04-17",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1078
+  },
+  {
+   "date": "2026-04-17",
+   "province": "NW",
+   "municipality": "Mafikeng",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 1082
+  },
+  {
+   "date": "2026-04-17",
+   "province": "NW",
+   "municipality": "Matlosana",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1083
+  },
+  {
+   "date": "2026-04-17",
+   "province": "NW",
+   "municipality": "Moretele",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 1089
+  },
+  {
+   "date": "2026-04-17",
+   "province": "NW",
+   "municipality": "Naledi",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 1092
+  },
+  {
+   "date": "2026-04-17",
+   "province": "NW",
+   "municipality": "Rustenburg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1093
+  },
+  {
+   "date": "2026-04-17",
+   "province": "NW",
+   "municipality": "Tswaing",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1094
+  },
+  {
+   "date": "2026-04-17",
+   "province": "NC",
+   "municipality": "Joe Morolong",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 1095
+  },
+  {
+   "date": "2026-04-10",
+   "province": "MP",
+   "municipality": "Nkomazi",
+   "serotype": "SAT 1",
+   "cases": 13,
+   "cumulative": 899
+  },
+  {
+   "date": "2026-04-10",
+   "province": "EC",
+   "municipality": "Amahlathi",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 901
+  },
+  {
+   "date": "2026-04-10",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 902
+  },
+  {
+   "date": "2026-04-10",
+   "province": "FS",
+   "municipality": "Mantsopa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 903
+  },
+  {
+   "date": "2026-04-10",
+   "province": "FS",
+   "municipality": "Setsoto",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 906
+  },
+  {
+   "date": "2026-04-10",
+   "province": "GP",
+   "municipality": "Johannesburg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 907
+  },
+  {
+   "date": "2026-04-10",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 908
+  },
+  {
+   "date": "2026-04-10",
+   "province": "GP",
+   "municipality": "Tshwane",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 914
+  },
+  {
+   "date": "2026-04-10",
+   "province": "LP",
+   "municipality": "Modimolle/Mookgophong",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 915
+  },
+  {
+   "date": "2026-04-10",
+   "province": "LP",
+   "municipality": "Molemole",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 916
+  },
+  {
+   "date": "2026-04-10",
+   "province": "LP",
+   "municipality": "Musina",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 917
+  },
+  {
+   "date": "2026-04-10",
+   "province": "MP",
+   "municipality": "Mkhondo",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 918
+  },
+  {
+   "date": "2026-04-10",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 919
+  },
+  {
+   "date": "2026-04-10",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 921
+  },
+  {
+   "date": "2026-04-10",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 926
+  },
+  {
+   "date": "2026-04-10",
+   "province": "NW",
+   "municipality": "Mafikeng",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 930
+  },
+  {
+   "date": "2026-04-10",
+   "province": "NW",
+   "municipality": "Mamusa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 931
+  },
+  {
+   "date": "2026-04-10",
+   "province": "NW",
+   "municipality": "Maquassi Hills",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 933
+  },
+  {
+   "date": "2026-04-10",
+   "province": "NW",
+   "municipality": "Matlosana",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 935
+  },
+  {
+   "date": "2026-04-10",
+   "province": "NW",
+   "municipality": "Naledi",
+   "serotype": "SAT 2",
+   "cases": 13,
+   "cumulative": 948
+  },
+  {
+   "date": "2026-04-10",
+   "province": "NW",
+   "municipality": "Ramotshere Moiloa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 949
+  },
+  {
+   "date": "2026-04-10",
+   "province": "NW",
+   "municipality": "Tswaing",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 951
+  },
+  {
+   "date": "2026-04-10",
+   "province": "NC",
+   "municipality": "Gamagara",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 952
+  },
+  {
+   "date": "2026-03-27",
+   "province": "EC",
+   "municipality": "Amahlathi",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 823
+  },
+  {
+   "date": "2026-03-27",
+   "province": "EC",
+   "municipality": "Mbhashe",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 828
+  },
+  {
+   "date": "2026-03-27",
+   "province": "FS",
+   "municipality": "Nketoana",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 833
+  },
+  {
+   "date": "2026-03-27",
+   "province": "GP",
+   "municipality": "Merafong",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 834
+  },
+  {
+   "date": "2026-03-27",
+   "province": "GP",
+   "municipality": "Randfontein",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 835
+  },
+  {
+   "date": "2026-03-27",
+   "province": "GP",
+   "municipality": "Tshwane",
+   "serotype": "SAT 2",
+   "cases": 7,
+   "cumulative": 842
+  },
+  {
+   "date": "2026-03-27",
+   "province": "LP",
+   "municipality": "Greater Tubatse/Fetakgomo",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 843
+  },
+  {
+   "date": "2026-03-27",
+   "province": "LP",
+   "municipality": "Makhado",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 846
+  },
+  {
+   "date": "2026-03-27",
+   "province": "MP",
+   "municipality": "Chief Albert Luthuli",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 851
+  },
+  {
+   "date": "2026-03-27",
+   "province": "MP",
+   "municipality": "Thembisle",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 854
+  },
+  {
+   "date": "2026-03-27",
+   "province": "NW",
+   "municipality": "Ditsobotla",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 857
+  },
+  {
+   "date": "2026-03-27",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 859
+  },
+  {
+   "date": "2026-03-27",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 863
+  },
+  {
+   "date": "2026-03-27",
+   "province": "NW",
+   "municipality": "Madibeng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 864
+  },
+  {
+   "date": "2026-03-27",
+   "province": "NW",
+   "municipality": "Mamusa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 865
+  },
+  {
+   "date": "2026-03-27",
+   "province": "NW",
+   "municipality": "Moretele",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 871
+  },
+  {
+   "date": "2026-03-27",
+   "province": "NW",
+   "municipality": "Ramotshere Moiloa",
+   "serotype": "SAT 2",
+   "cases": 10,
+   "cumulative": 881
+  },
+  {
+   "date": "2026-03-27",
+   "province": "NW",
+   "municipality": "Rustenburg",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 883
+  },
+  {
+   "date": "2026-03-27",
+   "province": "WC",
+   "municipality": "Cape Town",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 884
+  },
+  {
+   "date": "2026-03-27",
+   "province": "WC",
+   "municipality": "Swartland",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 886
+  },
+  {
+   "date": "2026-03-20",
+   "province": "EC",
+   "municipality": "Amahlathi",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 775
+  },
+  {
+   "date": "2026-03-20",
+   "province": "EC",
+   "municipality": "Enoch Mgijima",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 777
+  },
+  {
+   "date": "2026-03-20",
+   "province": "EC",
+   "municipality": "Mbizana",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 780
+  },
+  {
+   "date": "2026-03-20",
+   "province": "EC",
+   "municipality": "Ngqushwa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 781
+  },
+  {
+   "date": "2026-03-20",
+   "province": "EC",
+   "municipality": "Ntabankulu",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 782
+  },
+  {
+   "date": "2026-03-20",
+   "province": "EC",
+   "municipality": "Raymond Mhlaba",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 783
+  },
+  {
+   "date": "2026-03-20",
+   "province": "EC",
+   "municipality": "Umzimvubu",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 785
+  },
+  {
+   "date": "2026-03-20",
+   "province": "EC",
+   "municipality": "Walter Sisulu",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 791
+  },
+  {
+   "date": "2026-03-20",
+   "province": "GP",
+   "municipality": "Emfuleni",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 793
+  },
+  {
+   "date": "2026-03-20",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 794
+  },
+  {
+   "date": "2026-03-20",
+   "province": "GP",
+   "municipality": "Tshwane",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 795
+  },
+  {
+   "date": "2026-03-20",
+   "province": "KZN",
+   "municipality": "Alfred Duma",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 796
+  },
+  {
+   "date": "2026-03-20",
+   "province": "LP",
+   "municipality": "Makhado",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 798
+  },
+  {
+   "date": "2026-03-20",
+   "province": "LP",
+   "municipality": "Modimolle/Mookgophong",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 801
+  },
+  {
+   "date": "2026-03-20",
+   "province": "LP",
+   "municipality": "Molemole",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 802
+  },
+  {
+   "date": "2026-03-20",
+   "province": "MP",
+   "municipality": "Dr Pixley Ka Isaka Seme",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 803
+  },
+  {
+   "date": "2026-03-20",
+   "province": "MP",
+   "municipality": "Emakhazeni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 804
+  },
+  {
+   "date": "2026-03-20",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 805
+  },
+  {
+   "date": "2026-03-20",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 806
+  },
+  {
+   "date": "2026-03-20",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 809
+  },
+  {
+   "date": "2026-03-20",
+   "province": "NW",
+   "municipality": "Kgetlengrivier",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 811
+  },
+  {
+   "date": "2026-03-20",
+   "province": "NW",
+   "municipality": "Madibeng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 812
+  },
+  {
+   "date": "2026-03-20",
+   "province": "NW",
+   "municipality": "Mafikeng",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 815
+  },
+  {
+   "date": "2026-03-20",
+   "province": "NW",
+   "municipality": "Matlosana",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 817
+  },
+  {
+   "date": "2026-03-20",
+   "province": "NW",
+   "municipality": "Rustenburg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 818
+  },
+  {
+   "date": "2026-03-20",
+   "province": "NW",
+   "municipality": "Ventersdorp/Tlokwe",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 819
+  },
+  {
+   "date": "2026-03-13",
+   "province": "EC",
+   "municipality": "Mbizana",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 721
+  },
+  {
+   "date": "2026-03-13",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 725
+  },
+  {
+   "date": "2026-03-13",
+   "province": "GP",
+   "municipality": "Emfuleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 726
+  },
+  {
+   "date": "2026-03-13",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 727
+  },
+  {
+   "date": "2026-03-13",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 729
+  },
+  {
+   "date": "2026-03-13",
+   "province": "MP",
+   "municipality": "Dr Pixley Ka Isaka Seme",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 735
+  },
+  {
+   "date": "2026-03-13",
+   "province": "MP",
+   "municipality": "Emakhazeni",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 737
+  },
+  {
+   "date": "2026-03-13",
+   "province": "MP",
+   "municipality": "Mkhondo",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 740
+  },
+  {
+   "date": "2026-03-13",
+   "province": "MP",
+   "municipality": "Msukaligwa",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 744
+  },
+  {
+   "date": "2026-03-13",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 745
+  },
+  {
+   "date": "2026-03-13",
+   "province": "MP",
+   "municipality": "Thembisile",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 746
+  },
+  {
+   "date": "2026-03-13",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 747
+  },
+  {
+   "date": "2026-03-13",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 753
+  },
+  {
+   "date": "2026-03-13",
+   "province": "NW",
+   "municipality": "Kgetlengrivier",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 754
+  },
+  {
+   "date": "2026-03-13",
+   "province": "NW",
+   "municipality": "Lekwa-Teemane",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 755
+  },
+  {
+   "date": "2026-03-13",
+   "province": "NW",
+   "municipality": "Mafikeng",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 758
+  },
+  {
+   "date": "2026-03-13",
+   "province": "NW",
+   "municipality": "Maquassi Hills",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 759
+  },
+  {
+   "date": "2026-03-13",
+   "province": "NW",
+   "municipality": "Naledi",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 764
+  },
+  {
+   "date": "2026-03-13",
+   "province": "NW",
+   "municipality": "Rustenburg",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 770
+  },
+  {
+   "date": "2026-03-13",
+   "province": "WC",
+   "municipality": "Mossel Bay",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 771
+  },
+  {
+   "date": "2026-03-13",
+   "province": "WC",
+   "municipality": "Stellenbosch",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 772
+  },
+  {
+   "date": "2026-03-06",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 683
+  },
+  {
+   "date": "2026-03-06",
+   "province": "FS",
+   "municipality": "Tokologo",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 685
+  },
+  {
+   "date": "2026-03-06",
+   "province": "FS",
+   "municipality": "Tswelopele",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 687
+  },
+  {
+   "date": "2026-03-06",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 690
+  },
+  {
+   "date": "2026-03-06",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 691
+  },
+  {
+   "date": "2026-03-06",
+   "province": "GP",
+   "municipality": "Randfontein",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 692
+  },
+  {
+   "date": "2026-03-06",
+   "province": "GP",
+   "municipality": "Tshwane",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 693
+  },
+  {
+   "date": "2026-03-06",
+   "province": "LP",
+   "municipality": "Bela-Bela",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 694
+  },
+  {
+   "date": "2026-03-06",
+   "province": "LP",
+   "municipality": "Makhado",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 696
+  },
+  {
+   "date": "2026-03-06",
+   "province": "LP",
+   "municipality": "Modimolle/Mookgophong",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 701
+  },
+  {
+   "date": "2026-03-06",
+   "province": "MP",
+   "municipality": "Dipaleseng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 702
+  },
+  {
+   "date": "2026-03-06",
+   "province": "MP",
+   "municipality": "Dr JS Moroka",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 703
+  },
+  {
+   "date": "2026-03-06",
+   "province": "MP",
+   "municipality": "Govan Mbeki",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 706
+  },
+  {
+   "date": "2026-03-06",
+   "province": "MP",
+   "municipality": "Lekwa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 707
+  },
+  {
+   "date": "2026-03-06",
+   "province": "NW",
+   "municipality": "Ditsobotla",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 710
+  },
+  {
+   "date": "2026-03-06",
+   "province": "NW",
+   "municipality": "Kagisano/Molopo",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 711
+  },
+  {
+   "date": "2026-03-06",
+   "province": "NW",
+   "municipality": "Madibeng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 712
+  },
+  {
+   "date": "2026-03-06",
+   "province": "NW",
+   "municipality": "Mafikeng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 713
+  },
+  {
+   "date": "2026-03-06",
+   "province": "NW",
+   "municipality": "Mamusa",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 715
+  },
+  {
+   "date": "2026-03-06",
+   "province": "NW",
+   "municipality": "Naledi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 716
+  },
+  {
+   "date": "2026-03-06",
+   "province": "NC",
+   "municipality": "Magareng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 717
+  },
+  {
+   "date": "2026-03-06",
+   "province": "WC",
+   "municipality": "Mossel Bay",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 718
+  },
+  {
+   "date": "2026-03-06",
+   "province": "WC",
+   "municipality": "Swartland",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 719
+  },
+  {
+   "date": "2026-02-27",
+   "province": "FS",
+   "municipality": "Dihlabeng",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 628
+  },
+  {
+   "date": "2026-02-27",
+   "province": "FS",
+   "municipality": "Maluti a Phofung",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 629
+  },
+  {
+   "date": "2026-02-27",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 633
+  },
+  {
+   "date": "2026-02-27",
+   "province": "FS",
+   "municipality": "Nketoana",
+   "serotype": "SAT 2",
+   "cases": 16,
+   "cumulative": 649
+  },
+  {
+   "date": "2026-02-27",
+   "province": "FS",
+   "municipality": "Phumelela",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 652
+  },
+  {
+   "date": "2026-02-27",
+   "province": "FS",
+   "municipality": "Tokologo",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 653
+  },
+  {
+   "date": "2026-02-27",
+   "province": "GP",
+   "municipality": "Tshwane",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 657
+  },
+  {
+   "date": "2026-02-27",
+   "province": "LP",
+   "municipality": "Elias Motsoaledi",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 659
+  },
+  {
+   "date": "2026-02-27",
+   "province": "LP",
+   "municipality": "Makhado",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 661
+  },
+  {
+   "date": "2026-02-27",
+   "province": "LP",
+   "municipality": "Molemole",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 667
+  },
+  {
+   "date": "2026-02-27",
+   "province": "LP",
+   "municipality": "Thulamela",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 668
+  },
+  {
+   "date": "2026-02-27",
+   "province": "MP",
+   "municipality": "Msukaligwa",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 673
+  },
+  {
+   "date": "2026-02-27",
+   "province": "MP",
+   "municipality": "Victor Khanye",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 675
+  },
+  {
+   "date": "2026-02-27",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 677
+  },
+  {
+   "date": "2026-02-27",
+   "province": "NW",
+   "municipality": "Maquassi Hills",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 678
+  },
+  {
+   "date": "2026-02-27",
+   "province": "NW",
+   "municipality": "Ratlou",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 679
+  },
+  {
+   "date": "2026-02-27",
+   "province": "WC",
+   "municipality": "Mossel Bay",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 682
+  },
+  {
+   "date": "2026-02-20",
+   "province": "EC",
+   "municipality": "Amahlathi",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 595
+  },
+  {
+   "date": "2026-02-20",
+   "province": "EC",
+   "municipality": "Buffalo",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 596
+  },
+  {
+   "date": "2026-02-20",
+   "province": "EC",
+   "municipality": "Matatiele",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 598
+  },
+  {
+   "date": "2026-02-20",
+   "province": "EC",
+   "municipality": "Mbashe",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 599
+  },
+  {
+   "date": "2026-02-20",
+   "province": "EC",
+   "municipality": "Mbizana",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 604
+  },
+  {
+   "date": "2026-02-20",
+   "province": "EC",
+   "municipality": "Raymond Mhlaba",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 605
+  },
+  {
+   "date": "2026-02-20",
+   "province": "FS",
+   "municipality": "Mangaung",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 606
+  },
+  {
+   "date": "2026-02-20",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 608
+  },
+  {
+   "date": "2026-02-20",
+   "province": "FS",
+   "municipality": "Phumelela",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 609
+  },
+  {
+   "date": "2026-02-20",
+   "province": "FS",
+   "municipality": "Tokologo",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 612
+  },
+  {
+   "date": "2026-02-20",
+   "province": "FS",
+   "municipality": "Tswelopele",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 613
+  },
+  {
+   "date": "2026-02-20",
+   "province": "LP",
+   "municipality": "Modimolle/Mookgophong",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 615
+  },
+  {
+   "date": "2026-02-20",
+   "province": "MP",
+   "municipality": "Chief Albert Luthuli",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 616
+  },
+  {
+   "date": "2026-02-20",
+   "province": "MP",
+   "municipality": "Emalahleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 617
+  },
+  {
+   "date": "2026-02-20",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 620
+  },
+  {
+   "date": "2026-02-20",
+   "province": "NW",
+   "municipality": "Madibeng",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 622
+  },
+  {
+   "date": "2026-02-20",
+   "province": "NW",
+   "municipality": "Maquassi Hills",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 623
+  },
+  {
+   "date": "2026-02-20",
+   "province": "NW",
+   "municipality": "Ratlou",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 624
+  },
+  {
+   "date": "2026-02-16",
+   "province": "FS",
+   "municipality": "Dihlabeng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 583
+  },
+  {
+   "date": "2026-02-16",
+   "province": "FS",
+   "municipality": "Maluti a Phofung",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 584
+  },
+  {
+   "date": "2026-02-16",
+   "province": "FS",
+   "municipality": "Metsimaholo",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 586
+  },
+  {
+   "date": "2026-02-16",
+   "province": "GP",
+   "municipality": "Mogale",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 588
+  },
+  {
+   "date": "2026-02-16",
+   "province": "GP",
+   "municipality": "Westonaria",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 589
+  },
+  {
+   "date": "2026-02-16",
+   "province": "MP",
+   "municipality": "Emakhazeni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 590
+  },
+  {
+   "date": "2026-02-16",
+   "province": "NC",
+   "municipality": "Ga-Segonyana",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 591
+  },
+  {
+   "date": "2026-02-16",
+   "province": "WC",
+   "municipality": "Drakenstein",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 592
+  },
+  {
+   "date": "2026-02-16",
+   "province": "WC",
+   "municipality": "Mossel Bay",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 593
+  },
+  {
+   "date": "2026-02-10",
+   "province": "EC",
+   "municipality": "Mnquma",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 529
+  },
+  {
+   "date": "2026-02-10",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 534
+  },
+  {
+   "date": "2026-02-10",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 536
+  },
+  {
+   "date": "2026-02-10",
+   "province": "GP",
+   "municipality": "Mogale",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 539
+  },
+  {
+   "date": "2026-02-10",
+   "province": "GP",
+   "municipality": "Randfontein",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 540
+  },
+  {
+   "date": "2026-02-10",
+   "province": "GP",
+   "municipality": "Tshwane",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 545
+  },
+  {
+   "date": "2026-02-10",
+   "province": "KZN",
+   "municipality": "Mfolozi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 546
+  },
+  {
+   "date": "2026-02-10",
+   "province": "LP",
+   "municipality": "Modimolle/Mookgophong",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 548
+  },
+  {
+   "date": "2026-02-10",
+   "province": "LP",
+   "municipality": "Thabazimbi",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 550
+  },
+  {
+   "date": "2026-02-10",
+   "province": "MP",
+   "municipality": "Chief Albert Luthuli",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 554
+  },
+  {
+   "date": "2026-02-10",
+   "province": "MP",
+   "municipality": "Emakhazeni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 555
+  },
+  {
+   "date": "2026-02-10",
+   "province": "MP",
+   "municipality": "Lekwa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 556
+  },
+  {
+   "date": "2026-02-10",
+   "province": "MP",
+   "municipality": "Msukaligwa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 557
+  },
+  {
+   "date": "2026-02-10",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 558
+  },
+  {
+   "date": "2026-02-10",
+   "province": "NW",
+   "municipality": "Greater Taung",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 559
+  },
+  {
+   "date": "2026-02-10",
+   "province": "NW",
+   "municipality": "Kgetlengrivier",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 563
+  },
+  {
+   "date": "2026-02-10",
+   "province": "NW",
+   "municipality": "Mamusa",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 565
+  },
+  {
+   "date": "2026-02-10",
+   "province": "NW",
+   "municipality": "Matlosana",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 569
+  },
+  {
+   "date": "2026-02-10",
+   "province": "NW",
+   "municipality": "Moretele",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 571
+  },
+  {
+   "date": "2026-02-10",
+   "province": "NW",
+   "municipality": "Naledi",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 573
+  },
+  {
+   "date": "2026-02-10",
+   "province": "NW",
+   "municipality": "Ratlou",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 576
+  },
+  {
+   "date": "2026-02-10",
+   "province": "NW",
+   "municipality": "Rustenburg",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 580
+  },
+  {
+   "date": "2026-02-10",
+   "province": "NW",
+   "municipality": "Ventersdorp/Tlokwe",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 582
+  },
+  {
+   "date": "2026-02-03",
+   "province": "EC",
+   "municipality": "Engcobo",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 437
+  },
+  {
+   "date": "2026-02-03",
+   "province": "EC",
+   "municipality": "Matatiele",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 441
+  },
+  {
+   "date": "2026-02-03",
+   "province": "EC",
+   "municipality": "Mbizana",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 444
+  },
+  {
+   "date": "2026-02-03",
+   "province": "EC",
+   "municipality": "Walter Sisulu",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 445
+  },
+  {
+   "date": "2026-02-03",
+   "province": "FS",
+   "municipality": "Dihlabeng",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 448
+  },
+  {
+   "date": "2026-02-03",
+   "province": "FS",
+   "municipality": "Maluti",
+   "serotype": "SAT 2",
+   "cases": 10,
+   "cumulative": 458
+  },
+  {
+   "date": "2026-02-03",
+   "province": "FS",
+   "municipality": "Matjhabeng",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 462
+  },
+  {
+   "date": "2026-02-03",
+   "province": "FS",
+   "municipality": "Metsimaholo",
+   "serotype": "SAT 2",
+   "cases": 8,
+   "cumulative": 470
+  },
+  {
+   "date": "2026-02-03",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 476
+  },
+  {
+   "date": "2026-02-03",
+   "province": "FS",
+   "municipality": "Ngwathe",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 481
+  },
+  {
+   "date": "2026-02-03",
+   "province": "FS",
+   "municipality": "Phumelela",
+   "serotype": "SAT 2",
+   "cases": 6,
+   "cumulative": 487
+  },
+  {
+   "date": "2026-02-03",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 489
+  },
+  {
+   "date": "2026-02-03",
+   "province": "GP",
+   "municipality": "Emfuleni",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 492
+  },
+  {
+   "date": "2026-02-03",
+   "province": "GP",
+   "municipality": "Johannesburg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 493
+  },
+  {
+   "date": "2026-02-03",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 494
+  },
+  {
+   "date": "2026-02-03",
+   "province": "GP",
+   "municipality": "Merafong",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 498
+  },
+  {
+   "date": "2026-02-03",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 499
+  },
+  {
+   "date": "2026-02-03",
+   "province": "GP",
+   "municipality": "Mogale",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 500
+  },
+  {
+   "date": "2026-02-03",
+   "province": "GP",
+   "municipality": "Randfontein",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 501
+  },
+  {
+   "date": "2026-02-03",
+   "province": "GP",
+   "municipality": "Tshwane",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 504
+  },
+  {
+   "date": "2026-02-03",
+   "province": "KZN",
+   "municipality": "uMhlathuze",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 505
+  },
+  {
+   "date": "2026-02-03",
+   "province": "MP",
+   "municipality": "Emakhazeni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 506
+  },
+  {
+   "date": "2026-02-03",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 507
+  },
+  {
+   "date": "2026-02-03",
+   "province": "NW",
+   "municipality": "Ditsobotla",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 509
+  },
+  {
+   "date": "2026-02-03",
+   "province": "NW",
+   "municipality": "Madibeng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 510
+  },
+  {
+   "date": "2026-02-03",
+   "province": "NW",
+   "municipality": "Mamusa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 511
+  },
+  {
+   "date": "2026-02-03",
+   "province": "NW",
+   "municipality": "Matlosana",
+   "serotype": "SAT 2",
+   "cases": 7,
+   "cumulative": 518
+  },
+  {
+   "date": "2026-02-03",
+   "province": "NW",
+   "municipality": "Naledi",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 520
+  },
+  {
+   "date": "2026-02-03",
+   "province": "NW",
+   "municipality": "Ramotshere Moiloa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 521
+  },
+  {
+   "date": "2026-02-03",
+   "province": "NW",
+   "municipality": "Ratlou",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 522
+  },
+  {
+   "date": "2026-02-03",
+   "province": "NW",
+   "municipality": "Rustenburg",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 527
+  },
+  {
+   "date": "2026-02-03",
+   "province": "NW",
+   "municipality": "Tswaing",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 528
+  },
+  {
+   "date": "2026-01-27",
+   "province": "EC",
+   "municipality": "Engcobo",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 408
+  },
+  {
+   "date": "2026-01-27",
+   "province": "EC",
+   "municipality": "Matatiele",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 409
+  },
+  {
+   "date": "2026-01-27",
+   "province": "FS",
+   "municipality": "Kopanong",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 410
+  },
+  {
+   "date": "2026-01-27",
+   "province": "GP",
+   "municipality": "Emfuleni",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 412
+  },
+  {
+   "date": "2026-01-27",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 414
+  },
+  {
+   "date": "2026-01-27",
+   "province": "GP",
+   "municipality": "Merafong",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 415
+  },
+  {
+   "date": "2026-01-27",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 417
+  },
+  {
+   "date": "2026-01-27",
+   "province": "GP",
+   "municipality": "Mogale",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 418
+  },
+  {
+   "date": "2026-01-27",
+   "province": "GP",
+   "municipality": "Randfontein",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 421
+  },
+  {
+   "date": "2026-01-27",
+   "province": "GP",
+   "municipality": "Tshwane",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 424
+  },
+  {
+   "date": "2026-01-27",
+   "province": "KZN",
+   "municipality": "Umdoni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 425
+  },
+  {
+   "date": "2026-01-27",
+   "province": "KZN",
+   "municipality": "Umzumbe",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 426
+  },
+  {
+   "date": "2026-01-27",
+   "province": "MP",
+   "municipality": "Chief Albert Luthuli",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 427
+  },
+  {
+   "date": "2026-01-27",
+   "province": "MP",
+   "municipality": "Emalahleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 428
+  },
+  {
+   "date": "2026-01-27",
+   "province": "MP",
+   "municipality": "Lekwa",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 430
+  },
+  {
+   "date": "2026-01-27",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 431
+  },
+  {
+   "date": "2026-01-27",
+   "province": "NW",
+   "municipality": "Ditsobotla",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 432
+  },
+  {
+   "date": "2026-01-27",
+   "province": "NW",
+   "municipality": "Kgetlengrivier",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 433
+  },
+  {
+   "date": "2026-01-27",
+   "province": "NW",
+   "municipality": "Madibeng",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 436
+  },
+  {
+   "date": "2026-01-16",
+   "province": "FS",
+   "municipality": "Mafube",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 390
+  },
+  {
+   "date": "2026-01-16",
+   "province": "GP",
+   "municipality": "Emfuleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 391
+  },
+  {
+   "date": "2026-01-16",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 394
+  },
+  {
+   "date": "2026-01-16",
+   "province": "GP",
+   "municipality": "Mogale",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 397
+  },
+  {
+   "date": "2026-01-16",
+   "province": "GP",
+   "municipality": "Randfontein",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 398
+  },
+  {
+   "date": "2026-01-16",
+   "province": "KZN",
+   "municipality": "Ray Nkonyeni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 399
+  },
+  {
+   "date": "2026-01-16",
+   "province": "KZN",
+   "municipality": "Umdoni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 400
+  },
+  {
+   "date": "2026-01-16",
+   "province": "LP",
+   "municipality": "Makhado",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 401
+  },
+  {
+   "date": "2026-01-16",
+   "province": "MP",
+   "municipality": "Emalahleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 402
+  },
+  {
+   "date": "2026-01-16",
+   "province": "NW",
+   "municipality": "Ditsobotla",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 405
+  },
+  {
+   "date": "2026-01-16",
+   "province": "NW",
+   "municipality": "Kgetlengrivier",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 407
+  },
+  {
+   "date": "2026-01-13",
+   "province": "EC",
+   "municipality": "Amahlathi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 350
+  },
+  {
+   "date": "2026-01-13",
+   "province": "EC",
+   "municipality": "Matatiele",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 351
+  },
+  {
+   "date": "2026-01-13",
+   "province": "EC",
+   "municipality": "Mbhashe",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 352
+  },
+  {
+   "date": "2026-01-13",
+   "province": "EC",
+   "municipality": "Mbizana",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 353
+  },
+  {
+   "date": "2026-01-13",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 355
+  },
+  {
+   "date": "2026-01-13",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 358
+  },
+  {
+   "date": "2026-01-13",
+   "province": "GP",
+   "municipality": "Johannesburg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 359
+  },
+  {
+   "date": "2026-01-13",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 360
+  },
+  {
+   "date": "2026-01-13",
+   "province": "GP",
+   "municipality": "Merafong",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 361
+  },
+  {
+   "date": "2026-01-13",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 363
+  },
+  {
+   "date": "2026-01-13",
+   "province": "GP",
+   "municipality": "Mogale",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 366
+  },
+  {
+   "date": "2026-01-13",
+   "province": "GP",
+   "municipality": "Randfontein",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 367
+  },
+  {
+   "date": "2026-01-13",
+   "province": "GP",
+   "municipality": "Tshwane",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 369
+  },
+  {
+   "date": "2026-01-13",
+   "province": "KZN",
+   "municipality": "Alfred Duma",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 374
+  },
+  {
+   "date": "2026-01-13",
+   "province": "KZN",
+   "municipality": "Okhahlamba",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 379
+  },
+  {
+   "date": "2026-01-13",
+   "province": "LP",
+   "municipality": "Modimolle/Mookgophong",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 382
+  },
+  {
+   "date": "2026-01-13",
+   "province": "MP",
+   "municipality": "Chief Albert Luthuli",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 383
+  },
+  {
+   "date": "2026-01-13",
+   "province": "MP",
+   "municipality": "Mkhondo",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 384
+  },
+  {
+   "date": "2026-01-13",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 388
+  },
+  {
+   "date": "2026-01-13",
+   "province": "NW",
+   "municipality": "Rustenburg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 389
+  },
+  {
+   "date": "2025-12-15",
+   "province": "FS",
+   "municipality": "Mafube",
+   "serotype": "SAT 2",
+   "cases": 8,
+   "cumulative": 290
+  },
+  {
+   "date": "2025-12-15",
+   "province": "FS",
+   "municipality": "Maluti",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 291
+  },
+  {
+   "date": "2025-12-15",
+   "province": "FS",
+   "municipality": "Matjhabeng",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 293
+  },
+  {
+   "date": "2025-12-15",
+   "province": "FS",
+   "municipality": "Metsimaholo",
+   "serotype": "SAT 2",
+   "cases": 14,
+   "cumulative": 307
+  },
+  {
+   "date": "2025-12-15",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 16,
+   "cumulative": 323
+  },
+  {
+   "date": "2025-12-15",
+   "province": "FS",
+   "municipality": "Nala",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 326
+  },
+  {
+   "date": "2025-12-15",
+   "province": "FS",
+   "municipality": "Ngwathe",
+   "serotype": "SAT 2",
+   "cases": 14,
+   "cumulative": 340
+  },
+  {
+   "date": "2025-12-15",
+   "province": "FS",
+   "municipality": "Nketoana",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 342
+  },
+  {
+   "date": "2025-12-15",
+   "province": "FS",
+   "municipality": "Phumelela",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 347
+  },
+  {
+   "date": "2025-12-15",
+   "province": "FS",
+   "municipality": "Setsoto",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 348
+  },
+  {
+   "date": "2025-12-15",
+   "province": "NW",
+   "municipality": "Matlosana",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 349
+  },
+  {
+   "date": "2025-12-12",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 269
+  },
+  {
+   "date": "2025-12-12",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 270
+  },
+  {
+   "date": "2025-12-12",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 272
+  },
+  {
+   "date": "2025-12-12",
+   "province": "GP",
+   "municipality": "Tshwane",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 273
+  },
+  {
+   "date": "2025-12-12",
+   "province": "LP",
+   "municipality": "Blouberg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 274
+  },
+  {
+   "date": "2025-12-12",
+   "province": "LP",
+   "municipality": "Modimolle/Mookgophong",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 276
+  },
+  {
+   "date": "2025-12-12",
+   "province": "MP",
+   "municipality": "Mkhondo",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 279
+  },
+  {
+   "date": "2025-12-12",
+   "province": "NW",
+   "municipality": "Ventersdorp/Tlokwe",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 282
+  },
+  {
+   "date": "2025-12-01",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 260
+  },
+  {
+   "date": "2025-12-01",
+   "province": "GP",
+   "municipality": "Emfuleni",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 262
+  },
+  {
+   "date": "2025-12-01",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 263
+  },
+  {
+   "date": "2025-12-01",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 264
+  },
+  {
+   "date": "2025-12-01",
+   "province": "GP",
+   "municipality": "Randfontein",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 265
+  },
+  {
+   "date": "2025-12-01",
+   "province": "KZN",
+   "municipality": "Ray Nkonyeni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 266
+  },
+  {
+   "date": "2025-12-01",
+   "province": "MP",
+   "municipality": "Mkhondo",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 267
+  },
+  {
+   "date": "2025-12-01",
+   "province": "NW",
+   "municipality": "Tswaing",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 268
+  },
+  {
+   "date": "2025-11-21",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 247
+  },
+  {
+   "date": "2025-11-21",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 249
+  },
+  {
+   "date": "2025-11-21",
+   "province": "GP",
+   "municipality": "Johannesburg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 250
+  },
+  {
+   "date": "2025-11-21",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 251
+  },
+  {
+   "date": "2025-11-21",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 255
+  },
+  {
+   "date": "2025-11-21",
+   "province": "MP",
+   "municipality": "Mkhondo",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 256
+  },
+  {
+   "date": "2025-11-21",
+   "province": "MP",
+   "municipality": "Msukaligwa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 257
+  },
+  {
+   "date": "2025-11-21",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 258
+  },
+  {
+   "date": "2025-11-21",
+   "province": "MP",
+   "municipality": "Thembisile",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 259
+  },
+  {
+   "date": "2025-11-14",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 231
+  },
+  {
+   "date": "2025-11-14",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 233
+  },
+  {
+   "date": "2025-11-14",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 236
+  },
+  {
+   "date": "2025-11-14",
+   "province": "GP",
+   "municipality": "Mogale",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 237
+  },
+  {
+   "date": "2025-11-14",
+   "province": "KZN",
+   "municipality": "Big Five Hlabisa",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 238
+  },
+  {
+   "date": "2025-11-14",
+   "province": "KZN",
+   "municipality": "uMlalazi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 239
+  },
+  {
+   "date": "2025-11-14",
+   "province": "MP",
+   "municipality": "Mkhondo",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 243
+  },
+  {
+   "date": "2025-11-14",
+   "province": "NW",
+   "municipality": "Ventersdorp/Tlokwe",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 246
+  },
+  {
+   "date": "2025-11-07",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 217
+  },
+  {
+   "date": "2025-11-07",
+   "province": "FS",
+   "municipality": "Ngwathe",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 219
+  },
+  {
+   "date": "2025-11-07",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 220
+  },
+  {
+   "date": "2025-11-07",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 221
+  },
+  {
+   "date": "2025-11-07",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 222
+  },
+  {
+   "date": "2025-11-07",
+   "province": "KZN",
+   "municipality": "uMlalazi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 223
+  },
+  {
+   "date": "2025-11-07",
+   "province": "MP",
+   "municipality": "Govan Mbeki",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 224
+  },
+  {
+   "date": "2025-11-07",
+   "province": "NW",
+   "municipality": "Ventersdorp/Tlokwe",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 227
+  },
+  {
+   "date": "2025-11-07",
+   "province": "WC",
+   "municipality": "Drakenstein",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 228
+  },
+  {
+   "date": "2025-11-04",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 214
+  },
+  {
+   "date": "2025-10-24",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 207
+  },
+  {
+   "date": "2025-10-24",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 208
+  },
+  {
+   "date": "2025-10-24",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 209
+  },
+  {
+   "date": "2025-10-24",
+   "province": "KZN",
+   "municipality": "Jozini",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 210
+  },
+  {
+   "date": "2025-10-24",
+   "province": "NW",
+   "municipality": "Matlosana",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 213
+  },
+  {
+   "date": "2025-10-16",
+   "province": "FS",
+   "municipality": "Matjhabeng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 182
+  },
+  {
+   "date": "2025-10-16",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 9,
+   "cumulative": 191
+  },
+  {
+   "date": "2025-10-16",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 193
+  },
+  {
+   "date": "2025-10-16",
+   "province": "GP",
+   "municipality": "Johannesburg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 194
+  },
+  {
+   "date": "2025-10-16",
+   "province": "GP",
+   "municipality": "Merafong",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 195
+  },
+  {
+   "date": "2025-10-16",
+   "province": "MP",
+   "municipality": "Dr Pixley Ka Isaka Seme",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 196
+  },
+  {
+   "date": "2025-10-16",
+   "province": "MP",
+   "municipality": "Govan Mbeki",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 197
+  },
+  {
+   "date": "2025-10-16",
+   "province": "NW",
+   "municipality": "Maquassi Hills",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 200
+  },
+  {
+   "date": "2025-10-16",
+   "province": "NW",
+   "municipality": "Matlosana",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 201
+  },
+  {
+   "date": "2025-10-16",
+   "province": "NW",
+   "municipality": "Rustenburg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 202
+  },
+  {
+   "date": "2025-10-03",
+   "province": "FS",
+   "municipality": "Mafube",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 173
+  },
+  {
+   "date": "2025-10-03",
+   "province": "FS",
+   "municipality": "Ngwathe",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 177
+  },
+  {
+   "date": "2025-10-03",
+   "province": "NW",
+   "municipality": "Motlosana",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 178
+  },
+  {
+   "date": "2025-10-03",
+   "province": "NW",
+   "municipality": "Ventersdorp/Tlokwe",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 181
+  },
+  {
+   "date": "2025-09-30",
+   "province": "FS",
+   "municipality": "Mafube",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 163
+  },
+  {
+   "date": "2025-09-30",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 166
+  },
+  {
+   "date": "2025-09-30",
+   "province": "GP",
+   "municipality": "Johannesburg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 167
+  },
+  {
+   "date": "2025-09-30",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 169
+  },
+  {
+   "date": "2025-09-30",
+   "province": "GP",
+   "municipality": "Westonaria",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 170
+  },
+  {
+   "date": "2025-09-30",
+   "province": "KZN",
+   "municipality": "Jozini",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 171
+  },
+  {
+   "date": "2025-09-30",
+   "province": "MP",
+   "municipality": "Govan Mbeki",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 172
+  },
+  {
+   "date": "2025-09-22",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 153
+  },
+  {
+   "date": "2025-09-22",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 154
+  },
+  {
+   "date": "2025-09-22",
+   "province": "GP",
+   "municipality": "Johannesburg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 155
+  },
+  {
+   "date": "2025-09-22",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 156
+  },
+  {
+   "date": "2025-09-22",
+   "province": "NW",
+   "municipality": "Kgetlengrivier",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 157
+  },
+  {
+   "date": "2025-09-22",
+   "province": "NW",
+   "municipality": "Matlosana",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 158
+  },
+  {
+   "date": "2025-09-15",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 8,
+   "cumulative": 140
+  },
+  {
+   "date": "2025-09-15",
+   "province": "GP",
+   "municipality": "Johannesburg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 141
+  },
+  {
+   "date": "2025-09-15",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 143
+  },
+  {
+   "date": "2025-09-15",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 145
+  },
+  {
+   "date": "2025-09-15",
+   "province": "GP",
+   "municipality": "Mogale",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 146
+  },
+  {
+   "date": "2025-09-15",
+   "province": "MP",
+   "municipality": "Dipaleseng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 147
+  },
+  {
+   "date": "2025-09-15",
+   "province": "MP",
+   "municipality": "Emakhazeni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 148
+  },
+  {
+   "date": "2025-09-15",
+   "province": "MP",
+   "municipality": "Govan Mbeki",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 149
+  },
+  {
+   "date": "2025-09-15",
+   "province": "MP",
+   "municipality": "Victor Khanye",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 152
+  },
+  {
+   "date": "2025-09-08",
+   "province": "GP",
+   "municipality": "Johannesburg",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 128
+  },
+  {
+   "date": "2025-09-08",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 129
+  },
+  {
+   "date": "2025-09-08",
+   "province": "GP",
+   "municipality": "Mogale",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 130
+  },
+  {
+   "date": "2025-09-08",
+   "province": "KZN",
+   "municipality": "Alfred Duma",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 131
+  },
+  {
+   "date": "2025-09-08",
+   "province": "MP",
+   "municipality": "Thembisile",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 132
+  },
+  {
+   "date": "2025-08-29",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 110
+  },
+  {
+   "date": "2025-08-29",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 111
+  },
+  {
+   "date": "2025-08-29",
+   "province": "GP",
+   "municipality": "Emfuleni",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 113
+  },
+  {
+   "date": "2025-08-29",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 115
+  },
+  {
+   "date": "2025-08-29",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 116
+  },
+  {
+   "date": "2025-08-29",
+   "province": "GP",
+   "municipality": "Westonaria",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 117
+  },
+  {
+   "date": "2025-08-29",
+   "province": "KZN",
+   "municipality": "Alfred Duma",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 118
+  },
+  {
+   "date": "2025-08-29",
+   "province": "MP",
+   "municipality": "Govan Mbeki",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 119
+  },
+  {
+   "date": "2025-08-29",
+   "province": "MP",
+   "municipality": "Victor Khanye",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 120
+  },
+  {
+   "date": "2025-08-29",
+   "province": "NW",
+   "municipality": "Kgetlengrivier",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 122
+  },
+  {
+   "date": "2025-08-29",
+   "province": "NW",
+   "municipality": "Ventersdorp/Tlokwe",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 127
+  },
+  {
+   "date": "2025-08-15",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 97
+  },
+  {
+   "date": "2025-08-15",
+   "province": "GP",
+   "municipality": "Merafong",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 98
+  },
+  {
+   "date": "2025-08-15",
+   "province": "GP",
+   "municipality": "Tshwane",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 100
+  },
+  {
+   "date": "2025-08-15",
+   "province": "GP",
+   "municipality": "Westonaria",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 101
+  },
+  {
+   "date": "2025-08-15",
+   "province": "KZN",
+   "municipality": "Okhahlamba",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 102
+  },
+  {
+   "date": "2025-08-15",
+   "province": "KZN",
+   "municipality": "uMshwathi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 103
+  },
+  {
+   "date": "2025-08-15",
+   "province": "MP",
+   "municipality": "Steve Tshwete",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 104
+  },
+  {
+   "date": "2025-08-15",
+   "province": "MP",
+   "municipality": "Victor Khanye",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 105
+  },
+  {
+   "date": "2025-08-15",
+   "province": "NW",
+   "municipality": "Ventersdorp/Tlokwe",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 109
+  },
+  {
+   "date": "2025-08-08",
+   "province": "FS",
+   "municipality": "Metsimaholo",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 90
+  },
+  {
+   "date": "2025-08-08",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 91
+  },
+  {
+   "date": "2025-08-08",
+   "province": "KZN",
+   "municipality": "Okhahlamba",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 92
+  },
+  {
+   "date": "2025-08-08",
+   "province": "NW",
+   "municipality": "Ventersdorp/Tlokwe",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 96
+  },
+  {
+   "date": "2025-07-31",
+   "province": "FS",
+   "municipality": "Metsimaholo",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 69
+  },
+  {
+   "date": "2025-07-31",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 71
+  },
+  {
+   "date": "2025-07-31",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 3,
+   "cumulative": 74
+  },
+  {
+   "date": "2025-07-31",
+   "province": "KZN",
+   "municipality": "Alfred Duma",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 75
+  },
+  {
+   "date": "2025-07-31",
+   "province": "KZN",
+   "municipality": "Okhahlamba",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 77
+  },
+  {
+   "date": "2025-07-31",
+   "province": "KZN",
+   "municipality": "uMshwathi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 78
+  },
+  {
+   "date": "2025-07-31",
+   "province": "MP",
+   "municipality": "Govan Mbeki",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 79
+  },
+  {
+   "date": "2025-07-31",
+   "province": "MP",
+   "municipality": "Victor Khanye",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 80
+  },
+  {
+   "date": "2025-07-31",
+   "province": "NW",
+   "municipality": "Kagosano",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 81
+  },
+  {
+   "date": "2025-07-31",
+   "province": "NW",
+   "municipality": "Ventersdorp/Tlokwe",
+   "serotype": "SAT 2",
+   "cases": 8,
+   "cumulative": 89
+  },
+  {
+   "date": "2025-07-11",
+   "province": "FS",
+   "municipality": "Moqhaka",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 65
+  },
+  {
+   "date": "2025-07-11",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 66
+  },
+  {
+   "date": "2025-07-11",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 68
+  },
+  {
+   "date": "2025-07-09",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 46
+  },
+  {
+   "date": "2025-07-09",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 47
+  },
+  {
+   "date": "2025-07-09",
+   "province": "KZN",
+   "municipality": "Abaqulusi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 48
+  },
+  {
+   "date": "2025-07-09",
+   "province": "KZN",
+   "municipality": "Alfred Duma",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 49
+  },
+  {
+   "date": "2025-07-09",
+   "province": "KZN",
+   "municipality": "Emadlangeni",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 51
+  },
+  {
+   "date": "2025-07-09",
+   "province": "KZN",
+   "municipality": "Endumeni",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 56
+  },
+  {
+   "date": "2025-07-09",
+   "province": "KZN",
+   "municipality": "Nqutu",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 58
+  },
+  {
+   "date": "2025-07-09",
+   "province": "KZN",
+   "municipality": "Ulundi",
+   "serotype": "SAT 2",
+   "cases": 4,
+   "cumulative": 62
+  },
+  {
+   "date": "2025-07-09",
+   "province": "KZN",
+   "municipality": "uMlalazi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 63
+  },
+  {
+   "date": "2025-07-09",
+   "province": "KZN",
+   "municipality": "uMshwathi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 64
+  },
+  {
+   "date": "2025-06-27",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 33
+  },
+  {
+   "date": "2025-06-27",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 5,
+   "cumulative": 38
+  },
+  {
+   "date": "2025-06-27",
+   "province": "GP",
+   "municipality": "Midvaal",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 40
+  },
+  {
+   "date": "2025-06-27",
+   "province": "MP",
+   "municipality": "Dipaleseng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 41
+  },
+  {
+   "date": "2025-06-27",
+   "province": "NW",
+   "municipality": "Ventersdorp/Tlokwe",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 42
+  },
+  {
+   "date": "2025-06-20",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 26
+  },
+  {
+   "date": "2025-06-20",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 27
+  },
+  {
+   "date": "2025-06-20",
+   "province": "GP",
+   "municipality": "Mogale",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 28
+  },
+  {
+   "date": "2025-06-20",
+   "province": "NW",
+   "municipality": "Kgetlengrivier",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 29
+  },
+  {
+   "date": "2025-06-20",
+   "province": "NW",
+   "municipality": "Madibeng",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 30
+  },
+  {
+   "date": "2025-06-20",
+   "province": "NW",
+   "municipality": "Ventersdorp/Tlokwe",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 31
+  },
+  {
+   "date": "2025-06-06",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 22
+  },
+  {
+   "date": "2025-06-06",
+   "province": "GP",
+   "municipality": "Lesedi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 23
+  },
+  {
+   "date": "2025-06-06",
+   "province": "GP",
+   "municipality": "Mogale",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 24
+  },
+  {
+   "date": "2025-06-06",
+   "province": "KZN",
+   "municipality": "eDumbe",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 25
+  },
+  {
+   "date": "2025-05-30",
+   "province": "GP",
+   "municipality": "Ekurhuleni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 16
+  },
+  {
+   "date": "2025-05-30",
+   "province": "KZN",
+   "municipality": "Dannhauser",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 17
+  },
+  {
+   "date": "2025-05-30",
+   "province": "KZN",
+   "municipality": "Emadlangeni",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 19
+  },
+  {
+   "date": "2025-05-30",
+   "province": "KZN",
+   "municipality": "Newcastle",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 20
+  },
+  {
+   "date": "2025-05-16",
+   "province": "GP",
+   "municipality": "Mogale",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 15
+  },
+  {
+   "date": "2025-05-14",
+   "province": "EC",
+   "municipality": "Kouga",
+   "serotype": "SAT 3",
+   "cases": 1,
+   "cumulative": 14
+  },
+  {
+   "date": "2025-05-05",
+   "province": "GP",
+   "municipality": "uMlalazi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 13
+  },
+  {
+   "date": "2025-04-16",
+   "province": "MP",
+   "municipality": "Dr Pixley Ka Isaka Seme",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 12
+  },
+  {
+   "date": "2025-04-07",
+   "province": "KZN",
+   "municipality": "Emadlangeni",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 10
+  },
+  {
+   "date": "2025-04-07",
+   "province": "KZN",
+   "municipality": "Okhahlamba",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 11
+  },
+  {
+   "date": "2025-03-28",
+   "province": "EC",
+   "municipality": "Kouga",
+   "serotype": "SAT 3",
+   "cases": 1,
+   "cumulative": 9
+  },
+  {
+   "date": "2025-03-18",
+   "province": "KZN",
+   "municipality": "Jozini",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 8
+  },
+  {
+   "date": "2025-02-27",
+   "province": "KZN",
+   "municipality": "Newcastle",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 2
+  },
+  {
+   "date": "2025-02-27",
+   "province": "KZN",
+   "municipality": "Nongoma",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 3
+  },
+  {
+   "date": "2025-02-27",
+   "province": "KZN",
+   "municipality": "Ulundi",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 4
+  },
+  {
+   "date": "2025-02-27",
+   "province": "KZN",
+   "municipality": "eDumbe",
+   "serotype": "SAT 2",
+   "cases": 1,
+   "cumulative": 5
+  },
+  {
+   "date": "2025-02-27",
+   "province": "KZN",
+   "municipality": "uPhongolo",
+   "serotype": "SAT 2",
+   "cases": 2,
+   "cumulative": 7
+  },
+  {
+   "date": "2025-02-10",
+   "province": "KZN",
+   "municipality": "Mtubatuba",
+   "serotype": "SAT 1",
+   "cases": 1,
+   "cumulative": 1
+  }
+ ]
+}

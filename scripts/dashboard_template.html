@@ -754,69 +754,97 @@
   <section class="tab-section" data-tab="rmis" id="rmisSection">
     <div class="kicker">Industry distribution view</div>
     <h2>RMIS: Industry vaccine distribution.</h2>
-    <p style="color:var(--charcoal);font-size:14px;margin-top:calc(-1 * var(--sp-6));margin-bottom:var(--sp-6)" id="rmisSubtitle">Tracked by the Red Meat Industry Service (RMIS). Covers the private industry channel, being doses allocated to and distributed by industry across all sectors (feedlot, commercial farms, stud). Complements the state programme doses tracked in the provincial data above. Cumulative from rollout start.</p>
+    <p style="color:var(--charcoal);font-size:14px;margin-top:calc(-1 * var(--sp-6));margin-bottom:var(--sp-4)">Vaccine allocated to industry and distributed through the Red Meat Industry Services (RMIS) portal to feedlots, stud breeders, commercial and dairy farms. State programme vaccination by provincial veterinary services is shown on the other tabs and is not included here.</p>
+    <div class="card-soft" id="rmisStatus" style="padding:var(--sp-4) var(--sp-5);margin-bottom:var(--sp-6);font-size:14px"></div>
 
-    <!-- KPI row -->
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--sp-4);margin-bottom:var(--sp-6)">
-      <div class="card" id="rmisKpiDoses"></div>
-      <div class="card" id="rmisKpiOrders"></div>
-      <div class="card" id="rmisKpiVets"></div>
-      <div class="card" id="rmisKpiDest"></div>
+    <div class="kpi-grid" style="margin-bottom:var(--sp-6)">
+      <div class="kpi" id="rmisKpiAlloc"></div>
+      <div class="kpi" id="rmisKpiDist"></div>
+      <div class="kpi" id="rmisKpiRemain"></div>
+      <div class="kpi" id="rmisKpiReach"></div>
     </div>
 
-    <!-- Traceability and field support row (session 78c) -->
+    <div class="grid-3" style="margin-bottom:var(--sp-6)">
+      <div class="card">
+        <h3>Allocation against distribution.</h3>
+        <p style="font-size:13px;color:var(--charcoal);margin-bottom:var(--sp-3)">Cumulative doses distributed by industry against the cumulative allocation to industry, by arrival month.</p>
+        <div class="chart-wrap tall"><canvas id="rmisAllocChart" role="img" aria-label="Cumulative industry doses distributed against cumulative allocation"></canvas></div>
+      </div>
+      <div class="card">
+        <h3>Weekly distribution.</h3>
+        <p style="font-size:13px;color:var(--charcoal);margin-bottom:var(--sp-3)" id="rmisPaceNote"></p>
+        <div class="chart-wrap tall"><canvas id="rmisWeeklyChart" role="img" aria-label="Industry doses distributed per week"></canvas></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom:var(--sp-6)">
+      <h3>Where industry vaccine went, by province and sector.</h3>
+      <p style="font-size:13px;color:var(--charcoal);margin-bottom:var(--sp-3)">Doses distributed. Darker cells hold more doses; the manufacturer split is on the right.</p>
+      <div style="overflow-x:auto" id="rmisSectorGrid"></div>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:var(--sp-6)">
+      <div class="card">
+        <h3>State programme and industry, by province.</h3>
+        <p style="font-size:13px;color:var(--charcoal);margin-bottom:var(--sp-3)">Shown side by side, not added: some provincial figures already include industry channels.</p>
+        <div class="chart-wrap tall"><canvas id="rmisStateIndChart" role="img" aria-label="State programme vaccinations and industry doses by province"></canvas></div>
+        <div style="overflow-x:auto;margin-top:var(--sp-3)" id="rmisStateIndTable"></div>
+      </div>
+      <div class="card">
+        <h3>Concentration.</h3>
+        <p style="font-size:13px;color:var(--charcoal);margin-bottom:var(--sp-3)" id="rmisConcNote"></p>
+        <div id="rmisTopDistricts" style="font-size:14px"></div>
+      </div>
+    </div>
+
+    <div class="grid-3" style="margin-bottom:var(--sp-6)">
+      <div class="card">
+        <h3>Reported outbreaks per week, by serotype.</h3>
+        <p style="font-size:13px;color:var(--charcoal);margin-bottom:var(--sp-3)" id="rmisSeroNote"></p>
+        <div class="chart-wrap tall"><canvas id="rmisSeroChart" role="img" aria-label="Outbreaks reported per week by serotype"></canvas></div>
+      </div>
+      <div class="card">
+        <h3>How these counts compare.</h3>
+        <div id="rmisRecon" style="font-size:14px;line-height:1.6"></div>
+      </div>
+    </div>
+
     <h3 style="margin-bottom:var(--sp-4)">Traceability and field support.</h3>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--sp-4);margin-bottom:var(--sp-6)">
-      <div class="card" id="rmisKpiGln"></div>
-      <div class="card" id="rmisKpiTags"></div>
-      <div class="card" id="rmisKpiAht"></div>
+    <div class="kpi-grid" style="margin-bottom:var(--sp-6)">
+      <div class="kpi" id="rmisKpiGln"></div>
+      <div class="kpi" id="rmisKpiTags"></div>
+      <div class="kpi" id="rmisKpiAht"></div>
     </div>
 
-    <!-- Province x manufacturer stacked bar + Sector breakdown -->
-    <div class="grid-2" style="margin-bottom:var(--sp-6)">
-      <div class="card">
-        <h3>Doses distributed by province and manufacturer.</h3>
-        <div class="chart-wrap tall"><canvas id="rmisProvinceChart"></canvas></div>
-      </div>
-      <div class="card">
-        <h3>Doses by sector.</h3>
-        <div style="display:flex;flex-direction:column;gap:var(--sp-4)">
-          <div style="display:flex;justify-content:center;align-items:center">
-            <div style="width:240px;height:240px"><canvas id="rmisLocationChart"></canvas></div>
-          </div>
-          <div id="rmisSectorLegend" style="font-size:13px;color:var(--charcoal)"></div>
+    <div class="card" style="margin-bottom:var(--sp-4)">
+      <details>
+        <summary style="cursor:pointer;font-weight:600;font-size:16px">Industry allocation log and all districts.</summary>
+        <div class="grid-2" style="margin-top:var(--sp-4)">
+          <div style="overflow-x:auto" id="rmisAllocLog"></div>
+          <div style="overflow-x:auto;max-height:420px;overflow-y:auto" id="rmisDistrictAll"></div>
         </div>
-      </div>
+      </details>
+    </div>
+    <div class="card" style="margin-bottom:var(--sp-6)">
+      <details>
+        <summary style="cursor:pointer;font-weight:600;font-size:16px">Reported outbreak log.</summary>
+        <div style="display:flex;gap:var(--sp-3);align-items:center;flex-wrap:wrap;margin:var(--sp-4) 0 var(--sp-3);font-size:14px">
+          <label for="rmisLogProv">Province</label><select id="rmisLogProv" style="font-size:14px;padding:4px 8px"></select>
+          <label for="rmisLogSero">Serotype</label><select id="rmisLogSero" style="font-size:14px;padding:4px 8px"></select>
+          <span id="rmisLogCount" style="color:var(--charcoal)"></span>
+        </div>
+        <div style="overflow-x:auto" id="rmisCaseLog"></div>
+        <div style="display:flex;gap:var(--sp-3);align-items:center;margin-top:var(--sp-3);font-size:14px">
+          <button type="button" id="rmisLogPrev" style="padding:4px 12px">Previous</button>
+          <span id="rmisLogPage"></span>
+          <button type="button" id="rmisLogNext" style="padding:4px 12px">Next</button>
+        </div>
+      </details>
     </div>
 
-    <!-- Top municipalities + Feedlot order timeline -->
-    <div class="grid-2" style="margin-bottom:var(--sp-6)">
-      <div class="card">
-        <h3>Top districts by doses distributed.</h3>
-        <div id="rmisMunicPanel" style="overflow-y:auto;max-height:320px;font-size:13px"></div>
-      </div>
-      <div class="card">
-        <h3>Cumulative feedlot orders over time.</h3>
-        <div class="chart-wrap tall"><canvas id="rmisTimelineChart"></canvas></div>
-      </div>
-    </div>
-
-    <!-- Manufacturer split panel -->
-    <div class="grid-2">
-      <div class="card">
-        <h3>Manufacturer split.</h3>
-        <div style="display:flex;flex-direction:column;justify-content:center;height:100%" id="rmisSupplierPanel"></div>
-      </div>
-      <div class="card" style="display:flex;flex-direction:column;justify-content:center">
-        <h3>Data notes.</h3>
-        <p style="font-size:13px;color:var(--charcoal);line-height:1.6">The RMIS industry channel covers vaccine distributed directly to farmers and feedlots through private veterinary practices, separate from state-programme doses administered by provincial veterinary services. Source: RMIS weekly Excel exports; the as-at date is shown on the cards above. Biogenesis = Biogenesis Bagó (Argentina). DolVet = DolVet Biotech Trivalent (Turkey).</p>
-      </div>
-    </div>
-
-    <!-- Hidden legacy chart canvases (kept for data compatibility; not displayed) -->
-    <div style="display:none">
-      <canvas id="rmisCommodityChart"></canvas>
-      <canvas id="rmisVetChart"></canvas>
+    <div class="card">
+      <h3>Data notes.</h3>
+      <div id="rmisNotes" style="font-size:13px;color:var(--charcoal);line-height:1.6"></div>
     </div>
   </section>
 
@@ -1923,195 +1951,178 @@ if (data.mpo) try {
   }
 } catch(e) { console.error('MPO section error:', e); }
 
-// ── RMIS industry distribution section ───────────────────────────────────────
+// ── RMIS industry distribution section (rebuilt session 127e; renders when the tab is first opened) ──
 if (data.rmis) try {
-  const rmis = data.rmis;
-  const fmtD = d => d ? new Date(d+'T12:00:00').toLocaleDateString('en-ZA',{day:'numeric',month:'short',year:'numeric'}) : '—';
+  let rmisRendered = false;
+  const renderRmis = () => {
+    if (rmisRendered) return; rmisRendered = true;
+    try {
+    const rmis = data.rmis, dash = rmis.dashboard || {}, an = rmis.analysis || {}, k = dash.kpis || {};
+    const PN = {EC:'Eastern Cape',FS:'Free State',GP:'Gauteng',KZN:'KwaZulu-Natal',LP:'Limpopo',MP:'Mpumalanga',NW:'North West',NC:'Northern Cape',WC:'Western Cape'};
+    const SN = {feedlot:'Feedlot',commercial:'Commercial farms',stud:'Stud',dairy:'Dairy',pigs:'Pigs',wool:'Wool',unspecified:'Not stated'};
+    const SECTORS = ['feedlot','commercial','stud','dairy','pigs','wool','unspecified'];
+    const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const fmtD = d => d ? new Date(d+'T12:00:00').toLocaleDateString('en-ZA',{day:'numeric',month:'short',year:'numeric'}) : 'not stated';
+    const pct = (a,b) => b ? (a/b*100).toFixed(1) : '0.0';
+    const ref = new Date((data.build_date || new Date().toISOString()).slice(0,10)+'T12:00:00');
+    const age = d => d ? Math.round((ref - new Date(d+'T12:00:00'))/86400000) : null;
+    const stale = d => { const a = age(d); return (a != null && a > 30) ? ` <span style="font-weight:600">Not updated for ${a} days.</span>` : ''; };
+    const th = (t, r) => `<th scope="col" style="text-align:${r?'right':'left'};padding:6px 8px;font-weight:600;color:var(--charcoal);border-bottom:1px solid var(--mist);white-space:nowrap">${t}</th>`;
+    const td = (t, r, st) => `<td style="text-align:${r?'right':'left'};padding:6px 8px;border-bottom:1px solid var(--mist);${st||''}">${t}</td>`;
+    const pine = BRAND.pine, teal = '#4a8f8f', sage = BRAND.sage || '#95A495', charcoal = BRAND.charcoal, mist = BRAND.mist;
+    const set = (id, h) => { const el = document.getElementById(id); if (el) el.innerHTML = h; };
 
-  // KPI cards
-  const kpiDoses = document.getElementById('rmisKpiDoses');
-  if (kpiDoses) kpiDoses.innerHTML = `<div class="kpi-label">Doses distributed to industry</div><div class="kpi-value">${fmt(rmis.distributed||0)}</div><div class="kpi-sub">all sectors, private channel &nbsp;·&nbsp; as at ${fmtD(rmis.industry_date||rmis.latest_date)}</div>`;
+    // Status strip
+    set('rmisStatus', `<strong>RMIS release of ${fmtD(dash.released)}.</strong> Deliveries to ${fmtD(dash.vaccine_as_at || rmis.industry_date)}; reported outbreaks to ${fmtD(dash.cases_as_at)}; last read ${fmtD(dash.read_on)}. Industry channel only.${dash.url ? ` <a href="${esc(dash.url)}" target="_blank" rel="noopener">Open the RMIS dashboard</a>.` : ''}`);
 
-  const kpiOrds = document.getElementById('rmisKpiOrders');
-  if (kpiOrds) {
-    const utilPct = rmis.utilisation_pct || 0;
-    const allocated = rmis.allocated || 0;
-    if (allocated && utilPct > 100) {
-      kpiOrds.innerHTML = `<div class="kpi-label">Utilisation of industry allocation</div><div class="kpi-value">&gt;100%</div><div class="kpi-sub">distribution has exceeded the last published allocation of ${fmt(allocated)} doses (22 Jun); updated allocation figure awaited</div>`;
-    } else {
-      kpiOrds.innerHTML = `<div class="kpi-label">Utilisation of industry allocation</div><div class="kpi-value">${utilPct}%</div><div class="kpi-sub">of ${fmt(allocated)} doses allocated to industry</div>`;
+    // Headline cards
+    const mf = an.manufacturers || [];
+    const allocated = k.allocated || rmis.allocated || 0, distributed = k.distributed || rmis.distributed || 0;
+    set('rmisKpiAlloc', `<div class="kpi-label">Allocated to industry</div><div class="kpi-value">${fmt(allocated)}</div><div class="kpi-sub">doses, all manufacturers &nbsp;·&nbsp; ${mf.map(m=>`${m.key==='biogenesis'?'Biogenesis':'Dollvet'} ${fmt(m.allocated)}`).join(', ')}</div>`);
+    const pace = an.pace;
+    set('rmisKpiDist', `<div class="kpi-label">Distributed by industry</div><div class="kpi-value">${fmt(distributed)}</div><div class="kpi-sub">${pct(distributed, allocated)} percent of the allocation${pace ? ` &nbsp;·&nbsp; ${fmt(pace.last_28)} in the last four weeks, against ${fmt(pace.prev_28)} in the four before` : ''}</div>`);
+    const low = mf.filter(m => m.pct_used != null && m.pct_used >= 90);
+    set('rmisKpiRemain', `<div class="kpi-label">Allocation remaining</div>` + mf.map(m => `<div style="display:flex;justify-content:space-between;gap:8px;margin-top:6px;font-size:14px"><span>${m.key==='biogenesis'?'Biogenesis':'Dollvet'}</span><span style="font-weight:600">${fmt(m.remaining)}</span></div>
+      <div style="background:var(--mist);border-radius:3px;height:8px;margin-top:3px" aria-hidden="true"><div style="background:${m.pct_used>=90?charcoal:pine};height:100%;width:${Math.min(100,m.pct_used||0)}%;border-radius:3px"></div></div>
+      <div style="font-size:12px;color:var(--charcoal)">${m.pct_used} percent used${m.pct_used>=90?' (nearly used up)':''}</div>`).join('')
+      + (low.length ? `<div class="kpi-sub" style="margin-top:6px;font-weight:600">${low.map(m=>m.key==='dollvet'?'Dollvet':'Biogenesis').join(' and ')} industry allocation nearly used up.</div>` : ''));
+    set('rmisKpiReach', `<div class="kpi-label">Reach</div><div class="kpi-value">${fmt(k.vaccination_sites || rmis.vaccination_sites || 0)}</div><div class="kpi-sub">vaccination sites (GLN locations), supplied through ${fmt(k.vet_practices || rmis.vet_practices || 0)} veterinary practices${(dash.sites_by_manufacturer||[]).length ? ' &nbsp;·&nbsp; ' + dash.sites_by_manufacturer.map(s=>`${s.manufacturer.split(' ')[0]} ${fmt(s.sites)} sites`).join(', ') : ''}</div>`);
+    if (pace) set('rmisPaceNote', `Doses distributed per week (weeks start on Monday). ${fmt(pace.last_28)} doses went out in the four weeks to ${fmtD(pace.to)}, ${pace.prev_28 ? (pace.last_28 < pace.prev_28 ? 'down' : 'up') + ' from ' + fmt(pace.prev_28) + ' in the four weeks before' : ''}.`);
+
+    // Province by sector grid
+    const grid = an.sector_grid || {};
+    const provs = Object.keys(grid).sort((a,b)=>Object.values(grid[b]).reduce((x,y)=>x+y,0)-Object.values(grid[a]).reduce((x,y)=>x+y,0));
+    const secs = SECTORS.filter(s => provs.some(p => grid[p][s]));
+    const maxCell = Math.max(1, ...provs.flatMap(p => secs.map(s => grid[p][s]||0)));
+    const bp = {}; (dash.by_province||[]).forEach(r => bp[r.province] = r);
+    const shade = v => { if (!v) return ''; const t = Math.sqrt(v/maxCell); const a = (0.08 + 0.85*t).toFixed(2); return `background:rgba(16,45,45,${a});color:${t>0.45?'#fff':'var(--pine)'};`; };
+    const colTot = s => provs.reduce((a,p)=>a+(grid[p][s]||0),0);
+    set('rmisSectorGrid', `<table style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr>${th('Province')}${secs.map(s=>th(SN[s],1)).join('')}${th('Total',1)}${th('Biogenesis',1)}${th('Dollvet',1)}</tr></thead><tbody>`
+      + provs.map(p => { const t = Object.values(grid[p]).reduce((a,b)=>a+b,0); const r = bp[p]||{};
+          return `<tr>${td(PN[p]||p)}${secs.map(s=>td(grid[p][s]?fmt(grid[p][s]):'',1,shade(grid[p][s]))).join('')}${td(`<strong>${fmt(t)}</strong>`,1)}${td(r.biogenesis!=null?fmt(r.biogenesis):'',1)}${td(r.dollvet!=null?fmt(r.dollvet):'',1)}</tr>`; }).join('')
+      + `<tr style="font-weight:600">${td('South Africa')}${secs.map(s=>td(fmt(colTot(s)),1)).join('')}${td(fmt(provs.reduce((a,p)=>a+Object.values(grid[p]).reduce((x,y)=>x+y,0),0)),1)}${td(fmt((an.manufacturers||[]).find(m=>m.key==='biogenesis')?.distributed||0),1)}${td(fmt((an.manufacturers||[]).find(m=>m.key==='dollvet')?.distributed||0),1)}</tr></tbody></table>`);
+
+    // State programme against industry
+    const progByProv = {}; (data.provinces||[]).forEach(p => progByProv[p.code] = p);
+    const sip = ['GP','FS','NW','MP','KZN','EC','NC','LP','WC'].filter(c => progByProv[c] || (rmis.by_province_total||{})[c]);
+    set('rmisStateIndTable', `<table style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr>${th('Province')}${th('Programme vaccinations',1)}${th('Industry doses',1)}${th('Industry share',1)}${th('Industry per 100 cattle',1)}</tr></thead><tbody>`
+      + sip.map(c => { const s = progByProv[c]||{}, i = (rmis.by_province_total||{})[c]||0, v = s.vaccinated||0;
+          return `<tr>${td(PN[c])}${td(v?fmt(v):'',1)}${td(fmt(i),1)}${td(v+i?pct(i,v+i)+' percent':'',1)}${td(s.herd?(i/s.herd*100).toFixed(1):'',1)}</tr>`; }).join('')
+      + `</tbody></table><p style="font-size:12px;color:var(--charcoal);margin-top:6px">Programme vaccinations are the latest provincial figures on the dose-count basis (as at each province's own date). Industry share is industry doses as a share of the two together, shown only to compare scale. Cattle numbers are the herd figures used on the provincial tab.</p>`);
+
+    // Concentration
+    const td5 = an.top_districts || [];
+    if (td5.length) {
+      const top2 = td5.slice(0,2).reduce((a,r)=>a+r.share,0).toFixed(1);
+      set('rmisConcNote', `The two largest districts received ${top2} percent of all industry doses, mostly to feedlots.`);
+      set('rmisTopDistricts', td5.map(r => `<div style="margin-bottom:var(--sp-3)"><div style="display:flex;justify-content:space-between;gap:8px"><span>${esc(r.district)}, ${PN[r.province]||r.province}</span><span style="font-weight:600">${fmt(r.doses)} (${r.share} percent)</span></div>
+        <div style="background:var(--mist);border-radius:3px;height:8px;margin-top:4px" aria-hidden="true"><div style="background:${pine};height:100%;width:${Math.min(100, r.share/td5[0].share*100)}%;border-radius:3px"></div></div></div>`).join(''));
     }
-  }
 
-  const kpiVets = document.getElementById('rmisKpiVets');
-  if (kpiVets) {
-    const vp = rmis.vet_practices || rmis.unique_vets || 0;
-    kpiVets.innerHTML = `<div class="kpi-label">Vet practices ordering</div><div class="kpi-value">${vp}</div><div class="kpi-sub">private practices in the RMIS system${rmis.vet_practices_date ? ' &nbsp;·&nbsp; as at '+fmtD(rmis.vet_practices_date) : ''}</div>`;
-  }
+    // Serotype note and reconciliation
+    const sw = an.serotype_weekly || [];
+    const totS = s => sw.reduce((a,w)=>a+(w[s]||0),0);
+    set('rmisSeroNote', `Outbreaks reported to WOAH, as shown by RMIS. ${an.last_sat2_report ? `No SAT 2 outbreak has been reported since ${fmtD(an.last_sat2_report)}; every report since then has been SAT 1.` : ''}`);
+    const dep = an.department_outbreaks;
+    set('rmisRecon', `<p><strong>${fmt(k.reported_cases||0)}</strong> outbreaks reported to WOAH since January 2025 (SAT 1 ${fmt(totS('SAT 1'))}, SAT 2 ${fmt(totS('SAT 2'))}, SAT 3 ${fmt(totS('SAT 3'))}), to ${fmtD(dash.cases_as_at)}.</p>`
+      + (dep ? `<p style="margin-top:8px"><strong>${fmt(dep.total)}</strong> outbreaks in the Department's own count to ${fmtD(dep.date)}.</p>` : '')
+      + `<p style="margin-top:8px">The WOAH reports run behind the Department's count and group outbreaks by reporting date, so the two will not match. Use the Department and provincial figures on the other tabs for case numbers; use this series for the serotype picture and its trend.</p>`
+      + `<table style="width:100%;border-collapse:collapse;font-size:13px;margin-top:8px"><thead><tr>${th('Province')}${th('SAT 1',1)}${th('SAT 2',1)}${th('Total',1)}</tr></thead><tbody>`
+      + [...(dash.cases_by_province||[])].sort((a,b)=>b.total-a.total).map(r=>`<tr>${td(PN[r.province]||r.province)}${td(fmt(r['SAT 1']),1)}${td(fmt(r['SAT 2']),1)}${td(fmt(r.total),1)}</tr>`).join('') + `</tbody></table>`);
 
-  const kpiDest = document.getElementById('rmisKpiDest');
-  if (kpiDest) {
-    const vs = rmis.vaccination_sites || rmis.unique_destinations || 0;
-    kpiDest.innerHTML = `<div class="kpi-label">GLN vaccination sites</div><div class="kpi-value">${fmt(vs)}</div><div class="kpi-sub">distinct locations that have received industry vaccine${rmis.vaccination_sites_date ? ' &nbsp;·&nbsp; as at '+fmtD(rmis.vaccination_sites_date) : ''}</div>`;
-  }
+    // Traceability with staleness labels
+    const tr = rmis.traceability || {};
+    set('rmisKpiGln', `<div class="kpi-label">Production units registered</div><div class="kpi-value">${tr.gln_total?fmt(tr.gln_total):'—'}</div><div class="kpi-sub">GLNs issued to farms, communal land, feedlots, auctions, abattoirs and vets &nbsp;·&nbsp; as at ${fmtD(tr.gln_date)}.${stale(tr.gln_date)}</div>`);
+    set('rmisKpiTags', `<div class="kpi-label">Tags distributed to provinces</div><div class="kpi-value">${tr.tags_total?fmt(tr.tags_total):'—'}</div><div class="kpi-sub">to support vaccination record keeping &nbsp;·&nbsp; as at ${fmtD(tr.tags_date)}.${stale(tr.tags_date)}</div>`);
+    set('rmisKpiAht', `<div class="kpi-label">Cattle vaccinated by RMIS animal health technicians</div><div class="kpi-value">${tr.aht_cattle?fmt(tr.aht_cattle):'—'}</div><div class="kpi-sub">${tr.aht_count||''} technicians in Gauteng, North West and Free State supporting state veterinary services; included in provincial totals &nbsp;·&nbsp; as at ${fmtD(tr.aht_cattle_date)}.${stale(tr.aht_cattle_date)}</div>`);
 
-  const tr = rmis.traceability || {};
-  const kpiGln = document.getElementById('rmisKpiGln');
-  if (kpiGln) kpiGln.innerHTML = tr.gln_total
-    ? `<div class="kpi-label">Production units registered</div><div class="kpi-value">${fmt(tr.gln_total)}</div><div class="kpi-sub">GLNs issued to farms, communal land, feedlots, auctions, abattoirs and vets &nbsp;·&nbsp; as at ${fmtD(tr.gln_date)}</div>`
-    : `<div class="kpi-label">Production units registered</div><div class="kpi-value">—</div><div class="kpi-sub">not yet reported</div>`;
-  const kpiTags = document.getElementById('rmisKpiTags');
-  if (kpiTags) kpiTags.innerHTML = tr.tags_total
-    ? `<div class="kpi-label">Tags distributed to provinces</div><div class="kpi-value">${fmt(tr.tags_total)}</div><div class="kpi-sub">to support vaccination record keeping &nbsp;·&nbsp; as at ${fmtD(tr.tags_date)}</div>`
-    : `<div class="kpi-label">Tags distributed to provinces</div><div class="kpi-value">—</div><div class="kpi-sub">not yet reported</div>`;
-  const kpiAht = document.getElementById('rmisKpiAht');
-  if (kpiAht) kpiAht.innerHTML = tr.aht_cattle
-    ? `<div class="kpi-label">Cattle vaccinated by RMIS animal health technicians</div><div class="kpi-value">${fmt(tr.aht_cattle)}</div><div class="kpi-sub">${tr.aht_count||''} technicians deployed in Gauteng, North West and Free State in support of state veterinary services; included in provincial totals &nbsp;·&nbsp; as at ${fmtD(tr.aht_cattle_date)}</div>`
-    : `<div class="kpi-label">Cattle vaccinated by RMIS animal health technicians</div><div class="kpi-value">—</div><div class="kpi-sub">not yet reported</div>`;
+    // Allocation log and all districts (collapsed)
+    if (dash.allocation_log) set('rmisAllocLog', `<table style="width:100%;border-collapse:collapse;font-size:13px"><caption style="text-align:left;font-weight:600;padding-bottom:6px">Industry allocation log.</caption><thead><tr>${th('Arrival')}${th('Manufacturer')}${th('Sector')}${th('Doses',1)}</tr></thead><tbody>`
+      + dash.allocation_log.map(r=>`<tr>${td(esc(r.arrival))}${td(esc(r.manufacturer))}${td(esc(r.sector))}${td(fmt(r.doses),1)}</tr>`).join('')
+      + `<tr style="font-weight:600">${td('Total')}${td('')}${td('')}${td(fmt(dash.allocation_log.reduce((a,r)=>a+r.doses,0)),1)}</tr></tbody></table>`);
+    if (dash.districts) {
+      const agg = {};
+      dash.districts.forEach(r=>{const key=r.province+'|'+r.district; (agg[key] = agg[key] || {province:r.province,district:r.district,total:0,parts:{}}); agg[key].total+=r.doses; agg[key].parts[r.sector]=(agg[key].parts[r.sector]||0)+r.doses;});
+      set('rmisDistrictAll', `<table style="width:100%;border-collapse:collapse;font-size:13px"><caption style="text-align:left;font-weight:600;padding-bottom:6px">All districts.</caption><thead><tr>${th('District')}${th('Province')}${th('Doses',1)}${th('By sector')}</tr></thead><tbody>`
+        + Object.values(agg).sort((a,b)=>b.total-a.total).map(r=>`<tr>${td(esc(r.district))}${td(r.province)}${td(fmt(r.total),1)}${td(Object.entries(r.parts).sort((a,b)=>b[1]-a[1]).map(([s,v])=>SN[s]+' '+fmt(v)).join('; '))}</tr>`).join('') + `</tbody></table>`);
+    }
 
-  if (chartJsReady) {
-    const pine = BRAND.pine, mist = BRAND.mist;
-    const teal  = '#4a8f8f';
-    const lime  = '#CBD929';
+    // Outbreak log with filters and paging
+    const log = dash.case_log || [];
+    const selP = document.getElementById('rmisLogProv'), selS = document.getElementById('rmisLogSero');
+    if (selP && selS) {
+      selP.innerHTML = '<option value="">All provinces</option>' + Object.keys(PN).map(c=>`<option value="${c}">${PN[c]}</option>`).join('');
+      selS.innerHTML = '<option value="">All serotypes</option>' + ['SAT 1','SAT 2','SAT 3'].map(s=>`<option>${s}</option>`).join('');
+      let page = 0; const PER = 50;
+      const draw = () => {
+        const rows = log.filter(r=>(!selP.value||r.province===selP.value)&&(!selS.value||r.serotype===selS.value));
+        const pages = Math.max(1, Math.ceil(rows.length/PER)); page = Math.min(page, pages-1);
+        set('rmisLogCount', `${fmt(rows.length)} report lines, ${fmt(rows.reduce((a,r)=>a+r.cases,0))} outbreaks`);
+        set('rmisLogPage', `Page ${page+1} of ${pages}`);
+        set('rmisCaseLog', `<table style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr>${th('Date')}${th('Province')}${th('Municipality')}${th('Serotype')}${th('Outbreaks',1)}</tr></thead><tbody>`
+          + rows.slice(page*PER, page*PER+PER).map(r=>`<tr>${td(fmtD(r.date))}${td(PN[r.province]||esc(r.province))}${td(esc(r.municipality))}${td(r.serotype)}${td(r.cases,1)}</tr>`).join('') + `</tbody></table>`);
+        document.getElementById('rmisLogPrev').disabled = page === 0;
+        document.getElementById('rmisLogNext').disabled = page >= pages-1;
+      };
+      selP.addEventListener('change', ()=>{page=0;draw();}); selS.addEventListener('change', ()=>{page=0;draw();});
+      document.getElementById('rmisLogPrev').addEventListener('click', ()=>{page--;draw();});
+      document.getElementById('rmisLogNext').addEventListener('click', ()=>{page++;draw();});
+      draw();
+    }
 
-    // ── Province x manufacturer stacked bar ──────────────────────────────────
-    const PROV_ORDER = ['FS','GP','NW','MP','EC','KZN','LP','NC','WC'];
-    const provLabels = PROV_ORDER.filter(p => (rmis.by_province_total||{})[p]);
-    provLabels.sort((a,b)=>(rmis.by_province_total[b]||0)-(rmis.by_province_total[a]||0));
-    const bioData    = provLabels.map(p=>(rmis.by_province_bio||{})[p]||0);
-    const dolvetData = provLabels.map(p=>(rmis.by_province_dolvet||{})[p]||0);
-    new Chart(document.getElementById('rmisProvinceChart'), {
+    // Data notes
+    const gap = (k.distributed||0) - (k.distributed_tables||0);
+    const dairyRows = (dash.districts||[]).filter(r=>r.sector==='dairy').reduce((a,r)=>a+r.doses,0);
+    set('rmisNotes', `<p>Source: the RMIS industry-allocated FMD vaccine distribution dashboard, read daily by our scheduled update. RMIS covers vaccine distributed through its portal to feedlots, stud breeders, commercial and dairy farms; it excludes state vaccination. Biogenesis is Biogenesis Bagó (Argentina, sold as Bioaftogen); Dollvet is Dollvet (Turkey, sold as Aftodoll).</p>`
+      + `<p style="margin-top:6px">${gap ? `The RMIS headline card shows ${fmt(k.distributed)} doses distributed; its province and district tables add to ${fmt(k.distributed_tables)} (${fmt(gap)} fewer). ` : ''}${k.by_sector && k.by_sector.dairy && dairyRows && k.by_sector.dairy !== dairyRows ? `The dairy card shows ${fmt(k.by_sector.dairy)} doses against ${fmt(dairyRows)} in the district rows. ` : ''}Allocation arrivals are given by month only. Outbreak counts are WOAH reports as shown by RMIS and are reference figures only. We do not hold the locations of individual vaccination sites.</p>`);
+
+    // Charts
+    if (!chartJsReady) { ['rmisAllocChart','rmisWeeklyChart','rmisStateIndChart','rmisSeroChart'].forEach(id => showError(id, 'Chart (Chart.js failed to load)', new Error('CDN unavailable'))); return; }
+    const cd = dash.cumulative_doses || [], ac = an.allocation_cumulative || [];
+    const dates = [...new Set([...cd.map(x=>x.date), ...ac.map(x=>x.date)])].sort();
+    const stepAt = (series, d) => { let v = null; series.forEach(x => { if (x.date <= d) v = x.doses; }); return v; };
+    new Chart(document.getElementById('rmisAllocChart'), {
+      type:'line',
+      data:{labels:dates.map(fmtD), datasets:[
+        {label:'Allocated to industry (cumulative)', data:dates.map(d=>stepAt(ac,d)), borderColor:sage, backgroundColor:'rgba(149,164,149,0.12)', borderWidth:2, stepped:true, pointRadius:0, fill:true},
+        {label:'Distributed by industry (cumulative)', data:dates.map(d=>stepAt(cd,d)), borderColor:pine, backgroundColor:pine, borderWidth:2.5, pointRadius:0, tension:0}]},
+      options:{responsive:true, maintainAspectRatio:false, interaction:{mode:'index',intersect:false},
+        plugins:{legend:{position:'bottom',labels:{boxWidth:12}}, tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${fmt(c.raw)} doses`}}},
+        scales:{x:{grid:{display:false},ticks:{maxTicksLimit:8}}, y:{beginAtZero:true,grid:{color:mist},ticks:{callback:v=>fmt(v)}}}}
+    });
+    const wk = an.weekly || [];
+    new Chart(document.getElementById('rmisWeeklyChart'), {
       type:'bar',
-      data:{
-        labels: provLabels,
-        datasets:[
-          {label:'Biogenesis Bagó', data:bioData,    backgroundColor:pine, borderRadius:3, stack:'s'},
-          {label:'DolVet Biotech',       data:dolvetData, backgroundColor:teal, borderRadius:3, stack:'s'},
-        ]
-      },
-      options:{
-        indexAxis:'y', responsive:true, maintainAspectRatio:false,
-        plugins:{
-          legend:{position:'bottom',labels:{boxWidth:12,font:{size:12}}},
-          tooltip:{callbacks:{label:ctx=>`${ctx.dataset.label}: ${fmt(ctx.raw)} doses`}}
-        },
-        scales:{
-          x:{beginAtZero:true,stacked:true,grid:{color:mist},ticks:{callback:v=>fmt(v)}},
-          y:{stacked:true,grid:{display:false}}
-        }
-      }
+      data:{labels:wk.map(w=>fmtD(w.week)), datasets:[{label:'Doses distributed in the week', data:wk.map(w=>w.doses), backgroundColor:teal, borderRadius:2}]},
+      options:{responsive:true, maintainAspectRatio:false,
+        plugins:{legend:{display:false}, tooltip:{callbacks:{title:c=>'Week of '+c[0].label, label:c=>`${fmt(c.raw)} doses`}}},
+        scales:{x:{grid:{display:false},ticks:{maxTicksLimit:6}}, y:{beginAtZero:true,grid:{color:mist},ticks:{callback:v=>fmt(v)}}}}
     });
-
-    // ── Sector donut (stud / commercial / feedlot) ───────────────────────────
-    const sectorMap = rmis.by_sector || {};
-    const sectorLabels = ['Feedlot','Commercial farms','Stud'];
-    const sectorKeys   = ['feedlot','commercial','stud'];
-    const sectorData   = sectorKeys.map(k=>sectorMap[k]||0);
-    const sectorTotal  = sectorData.reduce((a,b)=>a+b,0)||1;
-    const sectorColors = [pine, teal, lime];
-    new Chart(document.getElementById('rmisLocationChart'), {
-      type:'doughnut',
-      data:{
-        labels: sectorLabels,
-        datasets:[{data:sectorData,backgroundColor:sectorColors,borderWidth:2,borderColor:'#fff'}]
-      },
-      options:{
-        responsive:true, maintainAspectRatio:false, cutout:'60%',
-        plugins:{
-          legend:{display:false},
-          tooltip:{callbacks:{label:ctx=>`${ctx.label}: ${fmt(ctx.raw)} (${((ctx.raw/sectorTotal)*100).toFixed(1)}%)`}}
-        }
-      }
+    new Chart(document.getElementById('rmisStateIndChart'), {
+      type:'bar',
+      data:{labels:sip, datasets:[
+        {label:'State programme vaccinations', data:sip.map(c=>(progByProv[c]||{}).vaccinated||0), backgroundColor:sage, borderRadius:2},
+        {label:'Industry doses (RMIS)', data:sip.map(c=>(rmis.by_province_total||{})[c]||0), backgroundColor:pine, borderRadius:2}]},
+      options:{indexAxis:'y', responsive:true, maintainAspectRatio:false,
+        plugins:{legend:{position:'bottom',labels:{boxWidth:12}}, tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${fmt(c.raw)}`}}},
+        scales:{x:{beginAtZero:true,grid:{color:mist},ticks:{callback:v=>fmt(v)}}, y:{grid:{display:false}}}}
     });
-    // legend below donut
-    const legendEl = document.getElementById('rmisSectorLegend');
-    if (legendEl) {
-      legendEl.innerHTML = sectorLabels.map((lbl,i)=>{
-        const pct = ((sectorData[i]/sectorTotal)*100).toFixed(1);
-        return `<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
-          <span style="display:flex;align-items:center;gap:6px">
-            <span style="display:inline-block;width:12px;height:12px;border-radius:2px;background:${sectorColors[i]}"></span>
-            <span>${lbl}</span>
-          </span>
-          <span style="font-weight:600">${fmt(sectorData[i])} <span style="font-weight:400;color:#888">(${pct}%)</span></span>
-        </div>`;
-      }).join('');
-    }
-
-    // ── Feedlot orders timeline ───────────────────────────────────────────────
-    if (rmis.timeline && rmis.timeline.length > 0) {
-      const tl = rmis.timeline;
-      new Chart(document.getElementById('rmisTimelineChart'), {
-        type: tl.length === 1 ? 'bar' : 'line',
-        data:{labels:tl.map(t=>fmtD(t.date)),datasets:[{label:'Cumulative feedlot doses',data:tl.map(t=>t.doses),
-          backgroundColor:pine,borderColor:pine,borderWidth:2,fill:tl.length>1,tension:0.3,
-          pointRadius:5,pointBackgroundColor:pine,borderRadius:tl.length===1?3:undefined}]},
-        options:{responsive:true,maintainAspectRatio:false,
-          plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>`${fmt(ctx.raw)} doses (cumulative feedlot orders)`}}},
-          scales:{x:{grid:{display:false}},y:{beginAtZero:true,grid:{color:mist},ticks:{callback:v=>fmt(v)}}}}
-      });
-    }
-  }
-
-  // ── Top municipalities panel ──────────────────────────────────────────────
-  const municPanel = document.getElementById('rmisMunicPanel');
-  if (municPanel && rmis.by_municipality && rmis.by_municipality.length > 0) {
-    const top = rmis.by_municipality.slice(0,15);
-    const maxDoses = top[0].doses || 1;
-    const sectorCol = s => s==='feedlot'?'#102D2D':s==='commercial'?'#4a8f8f':'#CBD929';
-    const sectorTxt = s => s==='stud'?'#333':'#fff';
-    municPanel.innerHTML = `
-      <table style="width:100%;border-collapse:collapse;font-size:12px">
-        <thead><tr style="border-bottom:1px solid var(--mist)">
-          <th style="text-align:left;padding:4px 6px;font-weight:600;color:var(--charcoal)">District</th>
-          <th style="text-align:left;padding:4px 6px;font-weight:600;color:var(--charcoal)">Province</th>
-          <th style="text-align:left;padding:4px 6px;font-weight:600;color:var(--charcoal)">Sector</th>
-          <th style="text-align:right;padding:4px 6px;font-weight:600;color:var(--charcoal)">Doses</th>
-          <th style="padding:4px 6px;width:80px"></th>
-        </tr></thead>
-        <tbody>
-          ${top.map(r=>`<tr style="border-bottom:1px solid var(--mist)">
-            <td style="padding:4px 6px">${r.municipality}</td>
-            <td style="padding:4px 6px">${r.province}</td>
-            <td style="padding:4px 6px">
-              <span style="display:inline-block;padding:1px 5px;border-radius:3px;font-size:11px;background:${sectorCol(r.sector)};color:${sectorTxt(r.sector)}">${r.sector}</span>
-            </td>
-            <td style="padding:4px 6px;text-align:right;font-weight:600">${fmt(r.doses)}</td>
-            <td style="padding:4px 6px">
-              <div style="background:var(--mist);border-radius:2px;height:6px;overflow:hidden">
-                <div style="background:var(--pine);height:100%;width:${((r.doses/maxDoses)*100).toFixed(1)}%;border-radius:2px"></div>
-              </div>
-            </td>
-          </tr>`).join('')}
-        </tbody>
-      </table>`;
-  }
-
-  // ── Manufacturer split panel ──────────────────────────────────────────────
-  const suppPanel = document.getElementById('rmisSupplierPanel');
-  if (suppPanel) {
-    const bioTotal = Object.values(rmis.by_province_bio||{}).reduce((a,b)=>a+b,0);
-    const dolTotal = Object.values(rmis.by_province_dolvet||{}).reduce((a,b)=>a+b,0);
-    const mfrs = [
-      {name:'Biogenesis Bagó (Argentina)', doses: bioTotal},
-      {name:'DolVet Biotech (Turkey)',           doses: dolTotal},
-    ].filter(m=>m.doses>0);
-    const mfrTotal = mfrs.reduce((a,m)=>a+m.doses,0) || rmis.distributed || 1;
-    const mfrColors = ['#102D2D','#4a8f8f'];
-    suppPanel.innerHTML = mfrs.map((m,i)=>{
-      const pct = ((m.doses/mfrTotal)*100).toFixed(1);
-      return `<div style="margin-bottom:var(--sp-5)">
-        <div style="display:flex;justify-content:space-between;margin-bottom:4px">
-          <span style="font-size:13px;color:var(--charcoal);font-weight:600">${m.name}</span>
-          <span style="font-size:13px;color:var(--charcoal)">${fmt(m.doses)} doses</span>
-        </div>
-        <div style="background:var(--mist);border-radius:4px;height:8px;overflow:hidden">
-          <div style="background:${mfrColors[i]};height:100%;width:${pct}%;border-radius:4px"></div>
-        </div>
-        <div style="font-size:11px;color:#888;margin-top:3px">${pct}% of industry doses</div>
-      </div>`;
-    }).join('');
-  }
+    new Chart(document.getElementById('rmisSeroChart'), {
+      type:'bar',
+      data:{labels:sw.map(w=>fmtD(w.week)), datasets:[
+        {label:'SAT 1', data:sw.map(w=>w['SAT 1']), backgroundColor:pine, stack:'s'},
+        {label:'SAT 2', data:sw.map(w=>w['SAT 2']), backgroundColor:sage, stack:'s'},
+        {label:'SAT 3', data:sw.map(w=>w['SAT 3']), backgroundColor:charcoal, stack:'s'}]},
+      options:{responsive:true, maintainAspectRatio:false,
+        plugins:{legend:{position:'bottom',labels:{boxWidth:12}}, tooltip:{callbacks:{title:c=>'Week of '+c[0].label, label:c=>`${c.dataset.label}: ${fmt(c.raw)} outbreaks`}}},
+        scales:{x:{stacked:true,grid:{display:false},ticks:{maxTicksLimit:8}}, y:{stacked:true,beginAtZero:true,grid:{color:mist}}}}
+    });
+    } catch(e) { console.error('RMIS section error:', e); }
+  };
+  const rmisBtn = document.querySelector('.tab-btn[data-target="rmis"]');
+  if (rmisBtn) rmisBtn.addEventListener('click', () => setTimeout(renderRmis, 30));
+  const rmisSec = document.getElementById('rmisSection');
+  if (rmisSec && rmisSec.classList.contains('tab-active')) renderRmis();
 } catch(e) { console.error('RMIS section error:', e); }
 
 

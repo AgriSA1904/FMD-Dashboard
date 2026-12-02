@@ -1,5 +1,5 @@
 {
-  "last_reviewed": "2026-11-12",
+  "last_reviewed": "2026-12-02",
   "note": "Vaccine supply pipeline shown on the Ministerial and ICC tab. Status is Arrived, Unconfirmed or Pipeline. Never add Unconfirmed or Pipeline doses to the arrived total. Update only from primary Ministry or Department statements, Portfolio Committee packs or the RMIS import tracker, and change last_reviewed whenever you check it.",
   "consignments": [
     {
@@ -59,18 +59,39 @@
       "notes": "Balance of the 17 million doses procured to date per the Portfolio Committee statement (5 August); individual consignment detail not published."
     },
     {
+      "vaccine": "DolVet Trivalent (AftoDoll)",
+      "doses": 2000000,
+      "date": "2026-09-17",
+      "status": "Arrived",
+      "notes": "Batch 20.AFT/26, expiry 9 August 2028. Listed in the Department's record of vaccines brought into the country, Portfolio Committee, 10 November 2026. Not part of the 16 million the same pack reports as procured since February, which runs to 11 August."
+    },
+    {
+      "vaccine": "DolVet Trivalent (AftoDoll)",
+      "doses": 2000000,
+      "date": "2026-10-06",
+      "status": "Arrived",
+      "notes": "Batch 20.AFT/26, expiry 9 August 2028. Same source as the 17 September row. The import record totals 19,993,640 doses (including about 0.9 million BVI doses imported in 2025) and does not reconcile with the 16 million procurement table; the deck does not explain the gap."
+    },
+    {
+      "vaccine": "DolVet Trivalent (AftoDoll)",
+      "doses": 1000000,
+      "date": "2026-11-13",
+      "status": "Arrived",
+      "notes": "Batch 17.AFT/26, expiry 28 June 2028. Listed in the Department's record of vaccines brought into the country, Portfolio Committee, 1 December 2026. The same pack says more than 17 million of the more than 23 million doses procured to date were procured by the State."
+    },
+    {
       "vaccine": "Further consignment",
       "doses": 4000000,
       "date": "2026-08-07",
       "status": "Unconfirmed",
-      "notes": "Announced by Minister Aucamp at the FMD Symposium on 31 July as due early August. No arrival has been confirmed since. The arrived consignments above already sum to the 17 million reported as procured on 5 August, and the most recent Ministerial figure (22 September) is 16 million, so these doses are most likely already counted within those totals rather than additional to them. Not added to the arrived total."
+      "notes": "Announced by Minister Aucamp at the FMD Symposium on 31 July as due early August. No arrival has been confirmed since. The arrived consignments above already sum to the 17 million reported as procured on 5 August, and the most recent Ministerial figure (22 September) is 16 million, so these doses are most likely already counted within those totals rather than additional to them. Not added to the arrived total. On 13 November the Department reported more than 22 million doses purchased and distributed across state and private channels (SAnews, 15 November); no consignment breakdown was given, so this row is unchanged. The Department's import record presented on 10 November shows no 4 million consignment in early August (only 20,000 AftoDoll doses on 11 August; the procurement table shows 1 million DolVet on 11 August), so this row stays Unconfirmed. The two 2 million DolVet consignments of 17 September and 6 October are listed separately above."
     },
     {
       "vaccine": "DolVet (Dunevax)",
       "doses": 10000000,
       "date": "2026",
       "status": "Pipeline",
-      "notes": "Remaining balance of 14M SAHPRA Section 21 approval. Delivery schedule to be confirmed."
+      "notes": "Remaining balance of 14M SAHPRA Section 21 approval. Delivery schedule to be confirmed. On 10 November the Department told Parliament that Dunevax had at one stage indicated an additional five million doses; no delivery date given."
     }
   ]
 }

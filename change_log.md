@@ -8106,3 +8106,976 @@ Rebuilt via importlib, validation passed (2,040,489 bytes). Snapshot 12 November
 - Provincial packs outstanding for KZN, NW, NC, GP and EC; NW nothing since 14 September; LP PCM 30 Nov.
 - Ask an Owner to add gis.westerncape.gov.za to the network allowlist.
 - Disable the old Windows `ingest.py` scheduled task (still running daily).
+
+### Publishing
+
+Commit 2d55450 on main (local HEAD equals origin/main). "Build and Deploy FMD Dashboard" and "pages build and deployment" both concluded success. This line was added after the push and will go out with the next commit.
+
+
+## Session 113. 13 November 2026. Scheduled update, Western Cape GIS, news scan and publish.
+
+Scheduled 08:00 run (started about 08:15 South African time). The device shell read every project file directly today; no staging was needed.
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | Nothing new since session 112 (only the old Windows `ingest.py` task's logs changed). |
+| Mailbox | Not checked. The Microsoft 365 connector returned Graph 502 errors on five attempts (query and newest-first searches). The next run should search from 11 November. |
+| Western Cape GIS | Device shell still blocked (curl exit 56). Pulled through the built-in browser with ArcGIS REST statistics queries; raw aggregates in `archive/2026-11-13/wc_gis_pull_20261113.json`. |
+| Web | Searches on national, provincial, trade, economic, Afrikaans and Namibian news, plus WordPress listings of New Era, The Namibian, Farmer's Weekly, Food For Mzansi, African Farming, RMIS, Maroela Media and Agri Orbit. No new South African primary statement. |
+
+Scripts `archive/2026-11-13/ingest_session113.py` (backs up the master to `master_data.csv.bak_session113`) and `archive/2026-11-13/update_curated_session113.py`. Prepared 8, new 8, duplicates 0. Master now 4,402 rows.
+
+### Western Cape GIS (as at 13 November 2026), 8 rows
+
+| Metric | Value | Change |
+|---|---|---|
+| positive_cases | 52 | Unchanged (14 active, 38 resolved). |
+| outbreaks_open / outbreaks_closed | 14 / 38 | Unchanged. |
+| suspected_cases | 7 | Unchanged; 9 Data Issue records excluded. |
+| animals_vaccinated and doses_administered | 617,245 | Up 7,927. 3,511 records (8 new), latest vaccination date 12 Nov. Dose-count basis. |
+| primary_vaccinations | 413,248 | Up 15 net: beef up 185, dairy down 170. |
+| booster_vaccinations | 203,997 | Up 7,912 (dairy 7,716, beef 196). |
+
+Arithmetic asserted (primary plus booster equals total; species changes sum to the type changes; active plus resolved equals 52).
+
+### Conflicts and flags
+
+- WC dairy primary fell by 170 (dairy primary records 366 to 365): one record appears to have been removed or reclassified. Flagged in notes, as on 30 October.
+- WC dairy boosters: portal 150,779 against MPO Week 55 142,716; both held.
+- No media figure conflicts with the master. GroundUp's national figure of about 32,000 cases in 2025 is an annual case count on a different basis from our outbreak counts; not ingested.
+
+### News items added (2)
+
+- GroundUp, 13 Nov: data piece says the outbreak appears to be receding but national statistics are weak; calls for a weekly national dashboard and cites the Western Cape portal.
+- The Namibian, 12 Nov: Meatco says local sales cannot replace export income; September beef export earnings down N$125 million to N$249 million; 2,500 cattle for Mauritius.
+
+Not added: African Farming and Food For Mzansi on the red meat levy (already covered on 5 Nov). No new Treasury, Department or BFAP economic figures and no new primary Ministry or Department event.
+
+### Curated files
+
+- `news_feed.json`: 2 items, last_checked 13 Nov, 60 items (backup `.bak_session113`).
+- `namibia_data.json`: new card for September beef export earnings (Namibia Statistics Agency via The Namibian), one timeline event, Mauritius detail on the Zambia and regional markets row, summary, last_updated (backup `.bak_session113`). Open questions unchanged; none answered.
+- `supply_pipeline.json`: reviewed, no new primary consignment information; last_reviewed set to 13 Nov (backup `.bak_session113`).
+- `sa_economic.json` and `policy_events.json`: unchanged.
+
+### Dashboard
+
+Rebuilt via importlib, validation passed (2,042,156 bytes). Snapshot 13 November, 109 weekly points. Checked in the payload: WC 617,245, 413,248 and 203,997 present; national positive 2,876, suspected 830, administered 10,071,492 (up 7,927); news last_checked 13 Nov with both new items; Namibia last_updated 13 Nov with the new card.
+
+### Action items
+
+- Check the mailbox from 11 November onward (connector failed today).
+- Save the 3 Nov engagement outcomes and the 18 Nov agenda from Thea's email (9 Nov) to `inbox/AgriSA Summary and Outcomes - FMD Weekly Engagement/`.
+- Watch for a primary statement on a national disaster declaration (mentioned for about 20 November), the North West purchase of about 600,000 doses and the Eastern Cape R55 million allocation.
+- Ask the MPO about the Week 55 booster total, Mpumalanga boosters above first round, and the EC IDtrax fall. MPO Week 56 (snapshot about 13 Nov) is due.
+- Fix the vet channel panel in `build_provincial_detail` (session 102 flag).
+- Find the Treasury AENE 2026 entry for the R183 million (and the R606 million total).
+- Provincial packs outstanding for KZN, NW, NC, GP and EC; NW nothing since 14 September; LP PCM 30 Nov.
+- Ask an Owner to add gis.westerncape.gov.za to the network allowlist.
+- Disable the old Windows `ingest.py` scheduled task (still running daily).
+
+### Publishing
+
+Not published. The commit was prepared in a fresh clone on the device (`$HOME/fmd-push`, outside the project folder) and the rebase found no newer remote commit, but the push was refused: the Cowork environment now blocks git push from the device shell (HTTP 403, "only git clone, git fetch and plain downloads from GitHub work here"). Session 112 pushed through the same route, so this is a new restriction. We did not try another route. origin/main remains at 2d55450 (session 112). All project files are updated locally; the next successful push (manual or scheduled) will carry sessions 113's changes. Status note: `AgriSA FMD Updates/update-status-20261113-FAILED.md`.
+
+
+## Session 114. 16 November 2026. Scheduled update, Western Cape GIS, Ministerial milestone, news scan and publish.
+
+Scheduled 08:00 run (started about 08:00 South African time). No sessions ran on 14 or 15 November. The device shell read every project file directly. Session 113's changes were never pushed (git push was refused from the device shell on 13 Nov), so this run also carries them. On 13 Nov at 09:00 a manual commit from the AgriSA1904 account updated index.html on GitHub and added .nojekyll; our clone includes both.
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | Nothing new since session 113 (only the old Windows `ingest.py` task's logs changed). |
+| Mailbox | Searched from 9 Nov (covering session 113's connector failure). No provincial, MPO, RMIS, SAPPO, ICC, Ministry or Portfolio Committee FMD submissions. Thea's 9 Nov engagement attachments still not in inbox/. |
+| Western Cape GIS | Device shell still blocked (curl exit 56, HTTP 403 from proxy). Pulled through the built-in browser with ArcGIS REST statistics queries; raw aggregates in `archive/2026-11-16/wc_gis_pull_20261116.json`. |
+| Web | Searches on national, provincial, wildlife, trade, economic, Afrikaans ("bek-en-klouseer", nothing relevant) and Namibian news. One primary government item: SAnews, 15 Nov. |
+
+Scripts `archive/2026-11-16/ingest_session114.py` (backs up the master to `master_data.csv.bak_session114`), `archive/2026-11-16/ingest_session114_sanews.py` and `archive/2026-11-16/update_curated_session114.py`. Prepared 12, new 12, duplicates 0. Master now 4,414 rows.
+
+Process note: the first WC run wrote a source_file path pointing at the 13 Nov JSON, and the first SAnews run had an inaccurate herd note. Each time the master was restored from `master_data.csv.bak_session114` (the pre-session copy) and the corrected scripts rerun; no earlier row was touched.
+
+### Western Cape GIS (as at 16 November 2026), 8 rows
+
+| Metric | Value | Change |
+|---|---|---|
+| positive_cases | 52 | Unchanged (14 active, 38 resolved). |
+| outbreaks_open / outbreaks_closed | 14 / 38 | Unchanged. |
+| suspected_cases | 7 | Unchanged; 9 Data Issue records excluded. |
+| animals_vaccinated and doses_administered | 617,531 | Up 286. 3,516 records (5 new), latest vaccination date 13 Nov. Dose-count basis. |
+| primary_vaccinations | 413,248 | Unchanged. |
+| booster_vaccinations | 204,283 | Up 286, all beef. |
+
+Arithmetic asserted (primary plus booster equals total; the change sits wholly in beef boosters; active plus resolved equals 52).
+
+### Ministerial milestone (SAnews, 15 November 2026), 4 rows
+
+Minister Aucamp, at the Agricultural Writers SA awards on 13 November, said more than 90 percent of the national cattle herd is vaccinated (target 80 percent by end-December) and all provinces are in the booster phase. The Department reports more than 22 million doses purchased and distributed, about 11 million cattle vaccinated by the state and about 4 million by the private sector. Held at 13 Nov, source Ministry:
+
+- `herd_vaccination_90pct_announced` (policy event).
+- `doses_purchased_distributed_all_channels` 22,000,000 (state and private; lower bound). Deliberately not `doses_procured`, which holds the state-procured 16 million; the procured card is unchanged.
+- `cattle_vaccinated_ministerial_estimate` state 11,000,000 ("just short of") and private 4,000,000 (approximate). Reference only; not read by the cards.
+
+Conflict flagged: 15 million cattle vaccinated is about 97 percent of the dashboard's 15,450,142 herd, but above 100 percent of the 12.4 to 12.5 million herd cited elsewhere. The national figures also run ahead of the provincial programme total of 10,071,778 administered, because provincial packs lag.
+
+### News items added (2)
+
+- SAnews, 15 Nov: Minister says more than 90 percent of the herd is vaccinated (summary notes the gap with our provincial totals).
+- New Era, 13 Nov: Namibian informal meat traders say the BID-42 loan relief does not reach them; still no new cases for three weeks.
+
+Not added: African Farming and Cape Town ETC (15 and 16 Nov) repeat the SAnews release; Bloomberg (10 Nov) and News24 (11 Nov) on rising FMD cases in wildlife could not be read (robots), so we did not summarise them; watch for a Department statement. No new Treasury, Department or BFAP economic figures.
+
+### Curated files
+
+- `news_feed.json`: 2 items, last_checked 16 Nov, 60 items (backup `.bak_session114`).
+- `namibia_data.json`: one timeline event, summary sentence, last_updated 16 Nov (backup `.bak_session114`). No new figures; open questions unchanged.
+- `policy_events.json`: new event, 13 Nov, more than 90 percent of the herd vaccinated (SAnews); last_reviewed 16 Nov (backup `.bak_session114`).
+- `supply_pipeline.json`: last_reviewed 16 Nov; note on the Unconfirmed 4 million row recording the 22 million figure, no consignment breakdown given, no status change (backup `.bak_session114`).
+- `sa_economic.json`: unchanged.
+
+### Dashboard
+
+Rebuilt via importlib, validation passed (2,044,270 bytes). Snapshot 16 November, 110 weekly points. Checked in the payload: WC 617,531 vaccinated (413,248 dose 1, 204,283 dose 2, as at 16 Nov); national positive 2,876, suspected 830, administered 10,071,778 (up 286), procured 16,000,000 unchanged; news last_checked 16 Nov with both items; Namibia last_updated 16 Nov; the new policy event present in DASHBOARD_DATA.ministerial.
+
+### Action items
+
+- Watch for a Department statement on FMD in wildlife (Bloomberg 10 Nov, News24 11 Nov).
+- Ask the Department for the herd denominator behind "more than 90 percent" and the state and private split by province.
+- Save the 3 Nov engagement outcomes and the 18 Nov agenda from Thea's email (9 Nov) to `inbox/AgriSA Summary and Outcomes - FMD Weekly Engagement/`. The FMD engagement is on 18 Nov.
+- Watch for a primary statement on a national disaster declaration (mentioned for about 20 November), the North West purchase of about 600,000 doses and the Eastern Cape R55 million allocation.
+- MPO Week 56 (snapshot about 13 Nov) not received. Ask the MPO about the Week 55 booster total, Mpumalanga boosters above first round, and the EC IDtrax fall.
+- Fix the vet channel panel in `build_provincial_detail` (session 102 flag).
+- Find the Treasury AENE 2026 entry for the R183 million (and the R606 million total).
+- Provincial packs outstanding for KZN, NW, NC, GP and EC; NW nothing since 14 September; LP PCM 30 Nov.
+- Ask an Owner to add gis.westerncape.gov.za to the network allowlist.
+- Disable the old Windows `ingest.py` scheduled task (still running daily).
+
+### Publishing
+
+Not published. A fresh clone in `$HOME/fmd-push` (outside the project folder) picked up the manual 13 Nov commits (baf3b27, a8e3093), and the session 114 commit (local 84dcc04, carrying sessions 113 and 114) rebased cleanly, but git push was refused again with HTTP 403: Cowork allows only git clone, git fetch and plain downloads from GitHub. We did not use any other route. origin/main remains at baf3b27 (Jay's manual index.html update of 13 Nov, which predates session 113's figures). All project files are updated locally. To publish, from a terminal on Jay's computer: copy FMD_Dashboard.html (also as index.html), master_data.csv, change_log.md, memory_update.md, the five curated JSON files, scripts/build_dashboard.py and scripts/dashboard_template.html into a clone of AgriSA1904/FMD-Dashboard, commit and push. Status note: `AgriSA FMD Updates/update-status-20261116-FAILED.md`.
+
+
+## Session 114b. 16 November 2026. Eastern Cape presentation (data as at 5 November), user request.
+
+Jay saved six WhatsApp screenshots of the Eastern Cape Department of Agriculture presentation to `inbox/Eastern Cape/` (08:04 on 16 Nov) and confirmed the figures are valid for 5 November. The Eastern Cape JOC now meets every two weeks (previous deck 8 October). The images were read visually; copies are in `archive/2026-11-16/ec05nov/`.
+
+Script `archive/2026-11-16/ingest_session114b_ec.py` (master backed up to `master_data.csv.bak_session114b` first). Prepared 18, new 18, duplicates 0. Master now 4,432 rows.
+
+### Eastern Cape (as at 5 November 2026), 18 rows
+
+| Metric | Value | Change from 8 Oct |
+|---|---|---|
+| doses_received | 2,674,510 | Up 250,000 (Dollvet, provincial, received 21 Oct). |
+| animals_vaccinated (dose-count) | 1,892,961 | Up 85,301. |
+| primary_vaccinations | 1,649,952 | Up 68,045 (state districts 1,249,574, MPO 308,092, RPO 92,286). |
+| booster_vaccinations | 243,009 | Up 17,256 (MPO 239,471, Alfred Nzo 3,180, Joe Gqabi 358). |
+| RPO line (Biogenesis, private) | 92,286 | Up 35,321. |
+| outbreaks_open | 499 | 1 new (Sarah Baartman). |
+| outbreaks_closed | 23 | Up 9. |
+| suspected_cases | 234 | Up 2. |
+| vaccine_balance | 715,626 | Stated available (DOA 642,000, MPO 16,912, RPO 56,714). |
+| vaccine_utilisation | 70.7 percent | Coverage 54.8 percent of 3,012,999 cattle. |
+
+Also six district primary rows (Alfred Nzo 208,669, Amathole 422,603, Chris Hani 253,713, Joe Gqabi 140,281, OR Tambo 193,979, Sarah Baartman 30,329) and the sector split (communal 874,974, commercial 774,978).
+
+Arithmetic asserted: district primaries sum to 1,249,574, which with MPO and RPO gives 1,649,952; secondary lines sum to 243,009; both received breakdowns sum to 2,674,510; sector split sums to the primary total; usage and coverage percentages match.
+
+### Conflicts and flags
+
+- Outbreak basis: the "total confirmed outbreaks" column (499) is held as outbreaks_open, following the 8 Oct convention, but it may be cumulative (if open, cumulative would be 522). positive_cases not restated; the EC card stays at 510 (1 Oct). Ask EC which it is.
+- Suspected: total 234, but district cells sum to 233 on both slides (and the slides disagree on Amathole and Sarah Baartman). Slide 3 has Joe Gqabi on 81 confirmed against 80 on slide 1.
+- Received split: the allocation slide gives MPO 382,000 and national 1,643,510; the summary slide gives MPO 548,390 and DOA 1,477,120. Both total 2,674,510.
+- Vaccine-type totals include an MPO booster split of 532,458 (Biogenesis 293,869, Dollvet 238,589) that does not match the MPO booster line of 239,471; type splits not ingested. Alfred Nzo shows BVI 450 outside its district total (known issue 3).
+- The summary slide sector split (864,416 communal, 789,207 commercial) sums to 1,653,623, 3,671 above the primary total; the sector slide figures were held.
+- Vaccine available does not reconcile with received less used (781,549).
+- The EC herd card stays at 3,775,342; this deck uses 3,012,999, as on 8 Oct.
+- The communal and commercial rows use metric_category animals_vaccinated; the May rows used classification. Same metric names, so no display effect.
+
+### Dashboard
+
+Rebuilt via importlib, validation passed (2,044,514 bytes). Snapshot 16 November, 110 weekly points. Checked in the payload: EC as at 5 Nov, received 2,674,510, vaccinated 1,892,961, dose 1 1,649,952, dose 2 243,009, suspected 234, positive 510. National administered 10,157,079, received 12,846,130, suspected 832, positive 2,876.
+
+### Action items
+
+- Confirm with EC whether the confirmed outbreaks column (499) is open or cumulative, and the correct suspected total.
+- Next EC JOC about 19 November (fortnightly).
+
+### Publishing
+
+Not published. git push from this environment is still blocked (HTTP 403, see session 114). All files are updated locally; publishing from Jay's computer will carry sessions 113, 114 and 114b.
+
+
+## Session 116. 19 November 2026. Scheduled update, Western Cape GIS, Portfolio Committee pack (10 November), news scan.
+
+Scheduled 08:00 run (started about 09:10 South African time; the task fired late). The device shell read every project file directly.
+
+**Session 115 (18 November) was not logged.** It backed up the master to `master_data.csv.bak_session115`, appended 8 WC-GIS rows for 18 Nov (52 confirmed: 14 active, 38 resolved; 7 suspected; 623,464 vaccinations, 413,879 primary, 209,585 booster; script `archive/2026-11-18/ingest_session115_wcgis.py`, pull `archive/2026-11-18/wc_gis_pull_20261118.json`) and extracted `inbox/Free State/FMD_STATS.zip` (saved 16 Nov 10:57) to `archive/2026-11-18/fs_zip/`. It then stopped before rebuilding, logging or publishing. We checked the zip: the xlsx and six images have the same names and byte sizes as the 6 Nov FS files ingested in session 110, so it is a resend with nothing new. Session 115's rows stand and are covered by today's rebuild.
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | Only `inbox/Free State/FMD_STATS.zip` since session 114b, a resend of the 6 Nov FS pack (see above). |
+| Mailbox | Searched from 12 Nov. No provincial, MPO, RMIS, SAPPO, ICC or Ministry FMD submissions. Thea's 16 Nov email forwards a PMG alert for the 10 Nov Portfolio Committee meeting (no attachment); we found the Department's pack on PMG (below). Nothing for Jay to save from the mailbox. |
+| Western Cape GIS | Device shell still blocked (curl exit 56). Pulled through the built-in browser with ArcGIS REST statistics queries; raw aggregates in `archive/2026-11-19/wc_gis_pull_20261119.json`. |
+| Department, Portfolio Committee 10 Nov | `261110_UPDATE_ON_THE_FOOT_AND_MOUTH_DISEASE_SITUATION_AND_MASS_VACCINATION_STRATEGY.pdf` on static.pmg.org.za. Neither shell can reach PMG; read through a web text extraction (16 slides; map slides 6 and 7 not readable). Used for curated files; not ingested into the master (see below). |
+| Web | National, provincial, wildlife, trade, economic, Afrikaans ("bek-en-klouseer", nothing relevant) and Namibian searches. News24 (11 Nov, wildlife) and The Namibian (Zambezi second round) could not be read (robots). |
+
+### Western Cape GIS (as at 19 November 2026), 8 rows
+
+Script `archive/2026-11-19/ingest_session116_wcgis.py` (master backed up to `master_data.csv.bak_session116`). Prepared 8, new 8, duplicates 0. Master now 4,448 rows.
+
+| Metric | Value | Change from 18 Nov |
+|---|---|---|
+| positive_cases | 54 | Up 2 (16 active, 38 resolved): two new confirmed active establishments, the first new WC confirmations since 3 Nov. |
+| outbreaks_open / outbreaks_closed | 16 / 38 | Open up 2. |
+| suspected_cases | 7 | Unchanged; 9 Data Issue records excluded. |
+| animals_vaccinated and doses_administered | 625,591 | Up 2,127. 3,560 records (20 new), latest vaccination date 18 Nov. Dose-count basis. |
+| primary_vaccinations | 414,079 | Up 200, all beef; beef primary record count unchanged (an existing record was edited). |
+| booster_vaccinations | 211,512 | Up 1,927 (dairy 593, beef 1,334). |
+
+Arithmetic asserted (species splits sum to primary and booster; primary plus booster equals total; changes reconcile to 18 Nov; active plus resolved equals 54).
+
+### Portfolio Committee pack, 10 November 2026 (Department of Agriculture)
+
+Key content: outbreaks 2,929 nationally (closed 1,610, "reported" 1,319, new closed 48, new outbreaks 3; EC 450, FS 805, GP 312, KZN 380, LP 139, MP 266, NW 477, NC 48, WC 52; all columns add). Procurement since February 16 million (Biogenesis Bago 7.5 million, DolVet 8.5 million, last row 1 million DolVet on 11 August). Import record of 18 consignments totalling 19,993,640 doses, including 2025 BVI imports and two DolVet consignments of 2 million each (17 Sep and 6 Oct, batch 20.AFT/26). Slide 10 allocation and vaccination table labelled "as at 19/10/2026": received 12,336,120 (rows sum to 12,391,350), state vaccinated 10,836,065, cattle 15,413,264 (rows sum to 14,663,963). Industry special allocation 4.7 million, used 3,597,063 (feedlot 2.5 million, dairy 700,000, stud 222,063, pork 175,000); state 10,836,065 plus private 3,597,063 = 14,433,128; privately vaccinated 396,717. National funds have run out; R1.3 billion request to Treasury under consideration; national disaster declaration a priority; South Africa to consider hosting the FMD vaccine bank; industry bought a further 1 million Biogenesis doses; Dunevax had indicated a further 5 million at one stage. Wildlife: severe signs in roan, sable, sometimes buffalo and kudu (no counts).
+
+**Why not ingested into the master.** The slide 10 label (19 Oct) does not match its contents: the EC entry equals the EC 5 Nov deck (1,892,961 / 243,009; 2,174,510 / 500,000) and the WC entry equals our WC GIS 2 Nov pull (603,814 / 192,969), so the provincial rows carry mixed dates. The meaning of the slash pairs is clear for EC and WC (total / booster) but not for GP, where the pair would imply a primary figure below Gauteng's own 30 Sep count. Several totals do not add. The case table carries no as-at date, and its WC entry (22 closed, 30 reported) looks like the portal's 23 to 27 Oct position with the columns reversed. We read the pack only as extracted text, without the slide images. Ingesting it at the presentation date would move seven provincial cards onto figures of uncertain date, so we parked it: Jay to save the PDF to `inbox/Portfolio Committee Presentations/` so the next run can read it with its images and ingest it with the right dates. If ingested, KZN (380 outbreaks, 2,010,424 vaccinated, against 336 and 1,758,367 held since June and September) and NW, NC and GP would be the main updates.
+
+### News items added (3)
+
+- Department, 10 Nov (PMG): national vaccine funds have run out; outbreaks 2,929; procurement and imports (summary notes that the provincial tables are not yet ingested).
+- New Era, 16 Nov: Namibia partially lifts Zambezi restrictions (Notification No. 22; 53,479 of 56,269 target cattle vaccinated).
+- New Era, 16 Nov: Namibian Prime Minister orders probe into conditions for ||Kharas field teams.
+
+Not added: Bizcommunity, The Mercury, The Citizen, EWN and others (16 and 17 Nov) repeat the SAnews 90 percent release already held. Farmer's Weekly items surfaced by the search were older (January, June, October).
+
+### Curated files
+
+Script `archive/2026-11-19/update_curated_session116.py`; each file backed up as `.bak_session116`.
+
+- `news_feed.json`: 3 items, last_checked 19 Nov, 60 items.
+- `namibia_data.json`: Zambezi vaccinated card now 53,479 of 56,269 (two rounds, Notification No. 22; the earlier 53,913 first-round count is explained in the card); Zambezi region status, a progression row (16 Nov), two timeline events, the restrictions open question narrowed to ||Kharas, summary sentence, last_updated 19 Nov.
+- `policy_events.json`: new event, 10 Nov, Department reports national vaccine funds exhausted (Portfolio Committee pack); last_reviewed 19 Nov.
+- `supply_pipeline.json`: two DolVet consignments of 2,000,000 each added as Arrived (17 Sep and 6 Oct, from the Department's import record). Arrived total now 21,000,000 (from 17,000,000), consistent with the import record of about 20 million and the Minister's "more than 22 million" across state and private channels. The Unconfirmed 4 million August row stays Unconfirmed (the import record shows no such consignment); the Dunevax pipeline note records the 5 million indication. last_reviewed 19 Nov.
+- `sa_economic.json`: state spending box text now records that national funds have run out and the R1.3 billion request is still under consideration (10 Nov); figure unchanged at R494 million; last_updated 19 Nov.
+
+### Dashboard
+
+Rebuilt via importlib, validation passed (2,049,820 bytes). Snapshot 19 November, 112 weekly points. Checked in the payload: WC 625,591 vaccinated (414,079 dose 1, 211,512 dose 2), positive 54, suspected 7, as at 19 Nov; national positive 2,878 (up 2), suspected 832, administered 10,165,139 (up 2,127), procured 16,000,000 unchanged; news last_checked 19 Nov with all three items; Namibia last_updated 19 Nov with the Zambezi update; the 10 Nov policy event and both DolVet consignments present.
+
+### Action items
+
+- Save the 10 Nov Portfolio Committee PDF (PMG link above) to `inbox/Portfolio Committee Presentations/` for a full ingest, and confirm with the Department the as-at dates behind slide 10 and the case table, and what the slash pairs mean for GP, FS, MP, LP, NW and NC.
+- Ask the Department to reconcile 16 million procured, the 19,993,640 import record and the "more than 22 million" figure.
+- Watch for the national disaster declaration and the Treasury decision on the R1.3 billion.
+- WC has two new confirmed active establishments; watch for the province's own notice.
+- MPO Week 56 and 57 not received; EC JOC due about 19 Nov; LP PCM 30 Nov; KZN, NW, NC and GP packs outstanding.
+- Ask an Owner to add gis.westerncape.gov.za and static.pmg.org.za to the network allowlist.
+- Disable the old Windows `ingest.py` scheduled task.
+
+### Publishing
+
+Not published. A fresh clone in `$HOME/fmd-push` (origin/main still baf3b27, Jay's manual commit of 13 Nov) took local commit 72a1b12, carrying sessions 113 to 116, but git push was refused again with HTTP 403 (Cowork allows only clone, fetch and downloads from GitHub). The clone's remote URL was reset to the tokenless form afterwards. All project files are current locally. To publish, from a terminal on Jay's computer: copy FMD_Dashboard.html (also as index.html), master_data.csv, change_log.md, memory_update.md, the five curated JSON files, scripts/build_dashboard.py and scripts/dashboard_template.html into a clone of AgriSA1904/FMD-Dashboard, commit and push. Status note: `AgriSA FMD Updates/update-status-20261119-FAILED.md`.
+
+
+## Session 117. 21 November 2026. Scheduled update, Western Cape GIS.
+
+Scheduled run (fired 08:35 UTC, about 10:35 South African time). No session ran on 20 November; the local xlsx ingest script ran at 08:00 on 20 Nov and found nothing new. Jay's manual publish of 20 Nov (commit b7d47f7, "Update FMD dashboard 2026-11-20") put sessions 113 to 116 live.
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | Nothing new since session 116. No file under inbox/ is newer than change_log.md (19 Nov 07:16). The 10 Nov Portfolio Committee PDF is still not in inbox/Portfolio Committee Presentations/. |
+| Mailbox | Not checked: no Microsoft 365 connector available in this run. Check from 19 Nov in the next run that has it. |
+| Western Cape GIS | Pulled directly from the cloud container with ArcGIS REST statistics queries (the browser route used since October was not needed). Sum and count must be separate outStatistics queries; combining them returns HTTP 400. Raw aggregates in `archive/2026-11-21/wc_gis_pull_20261121.json`. |
+| Web | Short scan (national FMD news, Ministry statements). Nothing new beyond the items already held (SAnews 90 percent release, 10 Nov Portfolio Committee pack). Curated JSON files unchanged. |
+
+### Western Cape GIS (as at 21 November 2026), 8 rows
+
+Script `archive/2026-11-21/ingest_session117_wcgis.py` (master backed up to `master_data.csv.bak_session117`). Prepared 8, new 8, duplicates 0. Master now 4,456 rows.
+
+| Metric | Value | Change from 19 Nov |
+|---|---|---|
+| positive_cases | 54 | Unchanged (14 active, 40 resolved). |
+| outbreaks_open / outbreaks_closed | 14 / 40 | Two establishments resolved. |
+| suspected_cases | 7 | Unchanged; 9 Data Issue records excluded. |
+| animals_vaccinated and doses_administered | 629,268 | Up 3,677. 3,583 records (23 new), latest vaccination date 20 Nov. Dose-count basis. |
+| primary_vaccinations | 414,208 | Up 129, all beef (4 new records). |
+| booster_vaccinations | 215,060 | Up 3,548 (dairy 1,463 on 3 new records, beef 2,085 on 16 new records). |
+
+Arithmetic asserted (species splits sum to primary and booster; primary plus booster equals total; changes reconcile to 19 Nov; active plus resolved equals 54).
+
+### Dashboard
+
+Rebuilt via importlib, validation passed, snapshot 21 November 2026, 113 weekly points. National administered 10,168,816 (up 3,677).
+
+### Next-run actions
+
+1. Jay: save the 10 Nov Portfolio Committee PDF to `inbox/Portfolio Committee Presentations/` (https://static.pmg.org.za/261110_UPDATE_ON_THE_FOOT_AND_MOUTH_DISEASE_SITUATION_AND_MASS_VACCINATION_STRATEGY.pdf) so KZN, NW, NC and GP can be updated with correct dates.
+2. Check the mailbox from 19 Nov.
+3. EC JOC was due to meet about 19 Nov; watch for the EC update.
+
+### Publishing
+
+Not published. The git push from the cloud container was refused by the environment permission check; the live site stays on Jay's 20 Nov commit (b7d47f7). Status note: AgriSA FMD Updates/update-status-20261121-NOT-PUBLISHED.md.
+
+
+## Session 118. 22 November 2026. Scheduled update, Limpopo Priority Committee pack, Western Cape GIS, mailbox and news scan.
+
+Scheduled 08:00 run (fired late, at 18:34 UTC, about 20:35 South African time).
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | Two new files in `inbox/Limpopo/` (saved 22 Nov 18:15): `FMD PCM MEETING PACK 20261123.pdf` and `FMD PCM MEETING PACK DC20261130 REV2_compressed.pdf`. The second is the same 143-page pack with the meeting moved to 30 Nov; only the dates on the cover and agenda (pages 1 to 4) differ. Pages 5 to 94 are the 26 Oct minutes (no figures); pages 95 to 118 are the LDARD Week 48 deck (as at 30 Oct) and pages 119 to 143 the Week 50 deck (as at 13 Nov). Both decks ingested. |
+| Mailbox | Searched from 15 Nov. Limpopo Agriculture (Deidré Carter) sent both packs (20 and 22 Nov); already in the inbox. Thea's "AgriSA: FMD Weekly Engagement" (20 Nov) carries the 18 Nov outcomes and the 2 Dec agenda; read through the connector; meeting report, no programme figures, not ingested (see below). No MPO, RMIS, SAPPO, ICC, Ministry or other provincial submissions. |
+| Western Cape GIS | Device shell still blocked (curl exit 56) and the cloud container now refused by the proxy (HTTP 403). Pulled through the built-in browser with ArcGIS REST statistics queries; raw aggregates in `archive/2026-11-22/wc_gis_pull_20261122.json`. Identical to 21 Nov (54 confirmed: 14 active, 40 resolved; 7 suspected; 9 Data Issue; 629,268 vaccinations, 414,208 primary, 215,060 booster; 3,583 records; latest 20 Nov). No WC rows added. |
+| Web | National, provincial, trade, Afrikaans ("bek-en-klouseer", nothing relevant), Ministry and Namibian searches. Every item found was already held or older than seven days (SAnews 4 and 22 Sep, BusinessTech 7 Sep, New Era 1 Oct). Two New Era pages and the Veewise tracker could not be read. No news items added. |
+
+### Limpopo, Weeks 48 and 50 (62 rows)
+
+Script `archive/2026-11-22/ingest_session118_lp.py` (master backed up to `master_data.csv.bak_session118`). Prepared 62, new 62, duplicates 0. Master now 4,518 rows. Same 31-row pattern as the Week 46 ingest (session 99c and 102) for each date.
+
+| Metric | 30 Oct (Week 48) | 13 Nov (Week 50) |
+|---|---|---|
+| Total vaccinations, all species, dose-count | 1,052,989 | 1,075,297 |
+| Primary / boosters | 995,558 / 57,431 | 1,006,331 / 68,966 |
+| Cattle primary (coverage of 1.2 million) | 918,614 (76.6 percent) | 929,387 (77.4 percent) |
+| State / private | 808,803 / 244,186 | 827,700 / 247,597 |
+| Doses used / usable stock | 1,059,322 / 180,301 | 1,081,271 / 158,352 |
+| Positive (open) / suspect / negative / closed / pending | 76 / 54 / 277 / 74 / 87 | 78 / 52 / 277 / 77 / 87 |
+| Investigations | 568 | 571 |
+| Game positives | 12 (8 buffalo properties) | 14 (10 buffalo properties) |
+| RMIS-distributed doses (not counted) | 120,304 | 126,064 |
+
+Arithmetic asserted for both weeks: district totals, district boosters, primary plus boosters, species, provider and sector splits all equal the provincial total; issued 1,244,725 less used less 5,102 open-vial wastage equals usable stock; case statuses sum to investigations; district positives sum to the provincial positive; RMIS district split sums.
+
+Effective dates. Week 48 is dated 30 Oct (the pack position and the vaccination table both say 30 Oct). Week 50 is dated 13 Nov, the pack position on the cover and executive slide; its vaccination table says "cumulative to 15 November" and its case table "as at 15 November" (noted in each row).
+
+Flags.
+- Cattle in the species table exceed cattle primary plus boosters by 120 in both weeks (same gap as Weeks 44 and 46).
+- Week 50 game map slide still shows 12 game cases and "no new this week" (the Week 48 figure); the game table and text say 14. Rows use 14.
+- Doses issued to districts now equal the full 1,244,725 received (including 19,065 ArtioPREVA and 1,700 Onderstepoort), against 1,152,725 issued at 16 Oct; zero store balance.
+- Positives rose from 75 (Week 49, per the text) to 78; nine new positive properties since 1 Oct across all five districts. The pack says de-escalation has paused.
+- Limpopo's own coverage (77.4 percent verified, about 87.9 percent if every RMIS dose went into cattle) sits well below the Minister's national 90 percent; the pack asks the Committee to write to RMIS, RuVASA and SAVA requiring private vets to report RMIS-vaccine use on the national portal.
+- New vaccine_wastage rows (5,102 open-vial doses) use the existing metric name.
+
+### Mailbox: 18 November engagement outcomes (meeting report, not ingested)
+
+The 18 Nov outcomes report the ICC questioning the publicly cited 90 percent figure against an industry dashboard of about 64 percent; Cabinet reportedly asked the Department and CoGTA for a joint funding proposal after the R1.3 billion request, expected back at Cabinet in the first week of December (not confirmed; policy_events and sa_economic left unchanged); about 500,000 Biogenesis and roughly 7 million doses of the other private vaccine reportedly in storage; North West reportedly secured R35 million for about 600,000 doses; Free State reported a vaccine shortage and coverage of about 56 percent; Eastern Cape about 50 percent, 499 confirmed and 23 released. The meeting asked provincial representatives to send dashboard corrections to Jayme and Jason, and noted that Brent (EC) and Gernie (FS) had shared figures with Jason. Those figures are not in the inbox or the mailbox search results.
+
+### Curated files
+
+Script `archive/2026-11-22/update_curated_session118.py`; each changed file backed up as `.bak_session118`.
+
+- `news_feed.json`: last_checked 22 Nov; no new items (nothing new in the last seven days).
+- `supply_pipeline.json`: last_reviewed 22 Nov; no status changes (no primary statement since 10 Nov).
+- `namibia_data.json`, `sa_economic.json`, `policy_events.json`: unchanged (no new primary or Namibian information).
+
+### Dashboard
+
+Rebuilt via importlib, validation passed (2,052,735 bytes). Snapshot 21 November 2026, 113 weekly points. Checked in the payload: LP card as at 13 Nov with positive 78, suspected 52, vaccinated 1,075,297 (dose 1 1,006,331, dose 2 68,966), received 1,225,660; LP vaccine balance 158,352. National positive 2,860 (down 18, the LP fall from 96 to 78), suspected 821 (down 11), administered 10,208,197 (up 39,381); news last_checked 22 Nov.
+
+### Action items
+
+- Jay: save Brent's EC figures and Gernie's FS figures (referred to at the 18 Nov engagement) to the inbox if they arrived outside Outlook; save the 18 Nov outcomes PDF to `inbox/AgriSA Summary and Outcomes - FMD Weekly Engagement/` if wanted for the record.
+- Jay: the 10 Nov Portfolio Committee PDF is still not in `inbox/Portfolio Committee Presentations/`.
+- The 18 Nov engagement asked us to verify the dashboard coverage against provincial figures; note that our provincial headline is a dose-count basis for EC, WC and now LP.
+- Watch for the Cabinet decision on the joint Agriculture and CoGTA funding proposal (first week of December) and the ICC meeting on 27 Nov.
+- MPO Weeks 56 and 57, EC JOC (due about 19 Nov), KZN, NW, NC and GP packs outstanding.
+- Ask an Owner to add gis.westerncape.gov.za and static.pmg.org.za to the network allowlist.
+
+### Publishing
+
+Not published. A fresh clone in `$HOME/fmd-push` (origin/main still b7d47f7, Jay's manual publish of 20 Nov) took local commit 2c1c04b ("Session 118"), carrying sessions 117 and 118, but git push was refused with HTTP 403 (Cowork allows only clone, fetch and downloads from GitHub). The clone's remote URL was reset to the tokenless form. All project files are current locally. To publish, from a terminal on Jay's computer: copy FMD_Dashboard.html (also as index.html), master_data.csv, change_log.md, memory_update.md, the five curated JSON files, scripts/build_dashboard.py and scripts/dashboard_template.html into a clone of AgriSA1904/FMD-Dashboard, commit and push. Status note: `AgriSA FMD Updates/update-status-20261122-FAILED.md`.
+
+
+## Session 119. 23 November 2026. Scheduled update, Western Cape GIS, mailbox and news scan.
+
+Scheduled 08:00 run (started 06:01 UTC, about 08:01 South African time).
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | Nothing new. No file under inbox/ or a new dated root folder is newer than session 118 (22 Nov 18:41). |
+| Mailbox | Searched from 20 Nov. Only the two Limpopo pack emails (20 and 22 Nov, already ingested in session 118) and Thea's 18 Nov outcomes email (20 Nov, already read in session 118). No MPO, RMIS, SAPPO, ICC, Ministry, Portfolio Committee or other provincial submissions. No attachments outstanding beyond those listed in session 118. |
+| Western Cape GIS | Device shell still blocked (curl exit 56). Pulled through the built-in browser with ArcGIS REST statistics queries; raw aggregates in `archive/2026-11-23/wc_gis_pull_20261123.json`. Identical to 21 and 22 Nov (54 confirmed: 14 active, 40 resolved; 7 suspected; 9 Data Issue; 629,268 vaccinations, 414,208 primary, 215,060 booster; 3,583 records; latest 20 Nov). No WC rows added. |
+| Web | National, Ministry and disaster funding, Afrikaans ("bek-en-klouseer", nothing relevant), industry and Namibian searches. One new item in the last seven days (New Era, 19 Nov). Daily Investor's "R1.3 billion problem" article carries no date and reports the 10 Nov Portfolio Committee meeting already held; not added. Other results were older (January and February 2026 disaster declaration items, November 2025 Western Cape statement) or already held (GroundUp 13 Nov). The Conversation and one New Era page could not be read. |
+
+### Master data
+
+No rows added. Master unchanged at 4,518 rows.
+
+### News and curated files
+
+Script `archive/2026-11-23/update_curated_session119.py`; each changed file backed up as `.bak_session119`.
+
+- `news_feed.json`: last_checked 23 Nov; 1 item added (New Era, 19 Nov: Namibia's second compulsory vaccination round in Karasburg, 16 to 28 Nov; cases unchanged at 131 on 18 farms; more than 8,260 cattle vaccinated in the first round, more than 62,180 nationally; about N$190.2 million needed for containment). Kept at 60 items.
+- `namibia_data.json`: last_updated 23 Nov; ||Kharas vaccination card now cites the 19 Nov ministry figures and the second round; farms and positives cards as at 19 Nov; containment funding card notes the N$190.2 million estimate; progression row (19 Nov, reported as cases) and timeline event (16 Nov) added; summary extended.
+- `supply_pipeline.json`: last_reviewed 23 Nov; no status changes (no primary statement since 10 Nov).
+- `sa_economic.json`, `policy_events.json`: unchanged (no new primary Ministry, Department, Treasury or BFAP source).
+
+### Dashboard
+
+Rebuilt via importlib, validation passed (2,053,460 bytes). Snapshot 21 November 2026, 113 weekly points. Checked in the payload: news last_checked 23 Nov and the New Era item present; Namibia last_updated 23 Nov with the N$190.2 million figure; supply last_reviewed 23 Nov. National figures unchanged (positive 2,860, suspected 821, administered 10,208,197).
+
+### Action items
+
+- Carried from session 118: Brent's EC and Gernie's FS figures, the 10 Nov Portfolio Committee PDF and the 18 Nov outcomes PDF still need saving to the inbox.
+- Watch for the Cabinet decision on the joint Agriculture and CoGTA funding proposal (first week of December), the ICC meeting on 27 Nov and the Limpopo PCM on 30 Nov.
+- MPO Weeks 56 and 57, EC JOC, KZN, NW, NC and GP packs outstanding.
+- Ask an Owner to add gis.westerncape.gov.za and static.pmg.org.za to the network allowlist.
+
+### Publishing
+
+Not published. A fresh clone in `$HOME/fmd-push` (origin/main still b7d47f7, Jay's manual publish of 20 Nov) took local commit 5870924 ("Session 119"), carrying sessions 117 to 119, but git push was refused with HTTP 403 (Cowork allows only clone, fetch and downloads from GitHub). The clone's remote URL was reset to the tokenless form. All project files are current locally. To publish, from a terminal on Jay's computer: copy FMD_Dashboard.html (also as index.html), master_data.csv, change_log.md, memory_update.md, the five curated JSON files, scripts/build_dashboard.py and scripts/dashboard_template.html into a clone of AgriSA1904/FMD-Dashboard, commit and push. Status note: `AgriSA FMD Updates/update-status-20261123-FAILED.md`.
+
+
+## Session 120. 24 November 2026. Scheduled update, Western Cape GIS, mailbox and news scan.
+
+Scheduled 08:00 run (started 06:01 UTC, about 08:01 South African time).
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | Nothing new. No file under inbox/ or a new dated root folder is newer than session 119 (23 Nov 06:05). |
+| Mailbox | Searched from 22 Nov. Only the Limpopo pack email (22 Nov, ingested in session 118). No MPO, RMIS, SAPPO, ICC, Ministry, Portfolio Committee or provincial submissions. No attachments outstanding beyond those listed in session 118. |
+| Western Cape GIS | Device shell still blocked (curl exit 56, proxy 403). Pulled through the built-in browser with ArcGIS REST statistics queries; raw aggregates in `archive/2026-11-24/wc_gis_pull_20261124.json`. Disease unchanged (54 confirmed: 14 active, 40 resolved; 7 suspected; 9 Data Issue). Vaccinations 630,169 (414,281 primary, 215,888 booster; 3,598 records; latest 23 Nov), up 901 from 629,268. |
+| Web | National, Ministry, disaster funding, provincial, industry, economic, WOAH and USDA, Afrikaans ("bek-en-klouseer", nothing relevant) and Namibian searches, plus the New Era and The Namibian FMD listings. No South African item in the last seven days that we did not already hold (Farmer's Weekly, Food For Mzansi and Mercury results were older or repeat the 15 Nov Ministerial statement). Five Namibian items added. |
+
+### Master data (8 rows)
+
+Script `archive/2026-11-24/ingest_session120_wcgis.py` (master backed up to `master_data.csv.bak_session120`). Prepared 8, new 8, duplicates 0. Master now 4,526 rows. WC-GIS rows dated 24 Nov: positive_cases 54, outbreaks_open 14, outbreaks_closed 40, suspected_cases 7 (Data Issue noted), animals_vaccinated and doses_administered 630,169, primary 414,281 (beef up 73), booster 215,888 (dairy up 600 to 157,852, beef up 228 to 57,524). Asserted: species splits sum to primary and booster, primary plus booster equals the total, deltas against the 21 Nov row.
+
+### News and curated files
+
+Script `archive/2026-11-24/update_curated_session120.py`; each changed file backed up as `.bak_session120`.
+
+- `news_feed.json`: last_checked 24 Nov; 5 items added (New Era 23 Nov, new fence from Stahlpan through Karasburg and Grünau to the Fish River Canyon; New Era 23 Nov, HIV treatment and food insecurity; The Namibian 19 Nov, LLPBN staff at roadblocks; The Namibian 18 Nov, NNFU on communal farmers and the Mauritius exports; The Namibian 18 Nov, Zambezi second round). The Namibian's 23 Nov fence report is the same story as New Era's and was not added separately. Kept at 60 items.
+- `namibia_data.json`: last_updated 24 Nov; Zambezi vaccination card notes the second round (17,938 since 9 Nov, ending January 2027) and that the 53,479 "over two rounds" in New Era (16 Nov) may not reflect two full rounds (both reports held); ||Kharas and Zambezi region status extended; progression row (18 Nov, Zambezi, no case count given) and two timeline events (9 Nov, 20 Nov) added; Zambia and regional markets trade row notes the NNFU view; summary extended.
+- `supply_pipeline.json`: last_reviewed 24 Nov; no status changes (no primary statement since 10 Nov).
+- `sa_economic.json`, `policy_events.json`: unchanged (no new primary Ministry, Department, Treasury or BFAP source).
+
+### Dashboard
+
+Rebuilt via importlib, validation passed (2,055,563 bytes). Snapshot 24 November 2026, 114 weekly points. Checked in the payload: WC card as at 24 Nov with vaccinated 630,169 (dose 1 414,281, dose 2 215,888), positive 54, suspected 7; national administered 10,209,098 (up 901), positive 2,860, suspected 821; news last_checked 24 Nov with the fence and Zambezi items; Namibia last_updated 24 Nov.
+
+### Action items
+
+- Carried: Brent's EC and Gernie's FS figures, the 10 Nov Portfolio Committee PDF and the 18 Nov outcomes PDF still need saving to the inbox.
+- Watch for the Cabinet decision on the joint Agriculture and CoGTA funding proposal (first week of December), the ICC meeting on 27 Nov and the Limpopo PCM on 30 Nov.
+- MPO Weeks 56 and 57, EC JOC, KZN, NW, NC and GP packs outstanding.
+- Ask an Owner to add gis.westerncape.gov.za and static.pmg.org.za to the network allowlist.
+
+### Publishing
+
+Not published. A fresh clone in `$HOME/fmd-push` (origin/main still b7d47f7, Jay's manual publish of 20 Nov) took local commit 60673a6 ("Session 120"), carrying sessions 117 to 120, but git push was refused with HTTP 403 (Cowork allows only clone, fetch and downloads from GitHub). The clone's remote URL was reset to the tokenless form. All project files are current locally. To publish, from a terminal on Jay's computer: copy FMD_Dashboard.html (also as index.html), master_data.csv, change_log.md, memory_update.md, the five curated JSON files, scripts/build_dashboard.py and scripts/dashboard_template.html into a clone of AgriSA1904/FMD-Dashboard, commit and push. Status note: `AgriSA FMD Updates/update-status-20261124-FAILED.md`.
+
+
+## Session 121. 25 November 2026. Scheduled update, North West Mintech update, Free State release, Western Cape GIS, mailbox and news scan.
+
+Scheduled 08:00 run (started 06:01 UTC, about 08:01 South African time).
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | Three new sets saved 24 Nov: `inbox/North West/16 NOVEMBER 2026_MINTECH VWG - FMD IUPDATE.pdf` (19 pages; text and embedded images checked, images saved to `archive/2026-11-25/nw_16nov/`); four FS WhatsApp images of the DARDEA media release of 20 Nov (read visually); `inbox/KZN/Kwanalu_FMD Poll 211126.pdf` (Kwanalu member opinion poll of 23 Nov, marked confidential; no programme figures, not ingested). |
+| Mailbox | Searched from 18 Nov. Only Thea's "FMD Weekly Engagement Kwanalu Member Poll" (24 Nov; attachment already in the inbox) and the Limpopo pack emails already handled in session 118. No MPO, RMIS, SAPPO, ICC, Ministry, Portfolio Committee or other provincial submissions. |
+| Western Cape GIS | Device shell still blocked (curl exit 56). Pulled through the built-in browser with ArcGIS REST statistics queries; raw aggregates in `archive/2026-11-25/wc_gis_pull_20261125.json`. 54 confirmed (12 active, 42 resolved: 2 resolved since 24 Nov); 7 suspected; 9 Data Issue. Vaccinations 632,183 (414,332 primary, 217,851 booster; 3,619 records; latest 24 Nov), up 2,014 (beef primary 51; boosters beef 1,901, dairy 62). |
+| Web | National, Ministry and funding, Afrikaans ("bek-en-klouseer", nothing relevant), economic, industry and Namibian searches; candidate articles checked for dates. Nothing published in the last seven days that we do not already hold (Farmer's Weekly, BusinessTech and PMG results were older; SABC's "under control" piece is undated and repeats earlier figures; New Era's 23 Nov items already held). |
+
+### Master data (24 rows)
+
+Script `archive/2026-11-25/ingest_session121.py` (master backed up to `master_data.csv.bak_session121`). Prepared 24, new 24, duplicates 0. Master now 4,550 rows. A second run confirmed 0 new rows; because that rerun overwrote the backup, `master_data.csv.bak_session121` was rebuilt as the first 4,526 data rows (the pre-session master) and checked.
+
+- **North West, 16 Nov (NW-RPO, 8 rows).** positive_cases 497 (municipality cells sum to 497; the 10 Nov Portfolio Committee pack said 477, both held), outbreaks_open 144, outbreaks_closed 353, suspected_cases 124 (summary slide says 125), doses_received 1,839,100 (stated total; product rows sum to 1,751,080, a gap of 88,020, flagged), doses_administered 1,618,202 (product rows sum exactly), vaccine_wastage 47,660 (rows sum to 47,656; feedlot discards not submitted), animals_vaccinated 1,682,491 (summary slide, basis not stated; exceeds doses administered by 64,289; basis change from the 14 Sep portal figure 1,347,844; the slide's portal figure "1 449 9640" is garbled and not ingested). Six positive buffalo herd test events noted, not held as a metric. The short-term booster plan table is ambiguous (monthly needed and vaccinated columns) and was not ingested.
+- **Free State, 19 Nov (FS-DARDLEA, 8 rows).** positive_cases 804 (801 resolved, 3 active), new_cases_week 0, animals_vaccinated 1,773,390 (1,739,007 plus 34,383 by farmers; up 10,618), five district rows unchanged (sum 804). No xlsx this week, so received and suspected not restated.
+- **Western Cape, 25 Nov (WC-GIS, 8 rows).** positive 54, open 12, closed 42, suspected 7, animals_vaccinated and doses_administered 632,183, primary 414,332, booster 217,851. Asserted species splits, primary plus booster equals total, and deltas against 24 Nov.
+
+### Data quality flags
+
+- NW received: stated total 1,839,100 against product rows 1,751,080.
+- NW animals vaccinated 1,682,491 exceeds doses administered 1,618,202; national administered now uses it (adds 334,647). Ask NW which basis the summary figure uses.
+- NW suspected 124 (table) against 125 (summary).
+
+### News and curated files
+
+Script `archive/2026-11-25/update_curated_session121.py`; changed files backed up as `.bak_session121`.
+
+- `news_feed.json`: last_checked 25 Nov; no items added.
+- `supply_pipeline.json`: last_reviewed 25 Nov; no status changes (no primary national statement since 10 Nov; the NW deck's Aft09 26 consignment of 4 Nov is a provincial allocation of 150,000 doses).
+- `namibia_data.json`, `sa_economic.json`, `policy_events.json`: unchanged.
+
+### Dashboard
+
+Rebuilt via importlib, validation passed (2,055,501 bytes). Snapshot 25 November 2026, 115 weekly points. Checked in the payload: NW card as at 16 Nov (positive 497, suspected 124, received 1,839,100, vaccinated 1,682,491); FS card as at 19 Nov (vaccinated 1,773,390); WC card as at 25 Nov (632,183; dose 1 414,332, dose 2 217,851); national positive 2,875, suspected 830, received 13,020,130, administered 10,556,377; news last_checked 25 Nov.
+
+### Action items
+
+- Ask North West to confirm the basis of 1,682,491 animals vaccinated and the missing 88,020 in the allocation table.
+- Carried: Brent's EC and Gernie's FS figures (FS xlsx for 19 Nov not received), the 10 Nov Portfolio Committee PDF and the 18 Nov outcomes PDF still need saving to the inbox.
+- Watch for the Cabinet decision on the joint Agriculture and CoGTA funding proposal (first week of December), the ICC meeting on 27 Nov and the Limpopo PCM on 30 Nov.
+- MPO Weeks 56 and 57, EC JOC, KZN, NC and GP packs outstanding.
+- Ask an Owner to add gis.westerncape.gov.za and static.pmg.org.za to the network allowlist.
+
+### Publishing
+
+Not published. A fresh clone in `$HOME/fmd-push` (origin/main still b7d47f7, Jay's manual publish of 20 Nov) took local commit 8161f69 ("Session 121"), carrying sessions 117 to 121, but git push was refused with HTTP 403 (Cowork allows only clone, fetch and downloads from GitHub). The clone's remote URL was reset to the tokenless form. All project files are current locally. To publish, from a terminal on Jay's computer: copy FMD_Dashboard.html (also as index.html), master_data.csv, change_log.md, memory_update.md, the five curated JSON files, scripts/build_dashboard.py and scripts/dashboard_template.html into a clone of AgriSA1904/FMD-Dashboard, commit and push. Status note: `AgriSA FMD Updates/update-status-20261125-FAILED.md`.
+
+
+## Session 122. 26 November 2026. Scheduled update, Western Cape GIS, mailbox and news scan.
+
+Scheduled 08:00 run (started 06:01 UTC, about 08:01 South African time).
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | Nothing new. No file under inbox/ or a new dated root folder is newer than session 121 (25 Nov 06:00 UTC). |
+| Mailbox | Searched from 24 Nov, plus the newest 25 messages. Only Thea's "FMD Weekly Engagement Kwanalu Member Poll" (24 Nov, attachment already in the inbox and handled in session 121). No MPO, RMIS, SAPPO, ICC, Ministry, Portfolio Committee or provincial submissions. No attachments outstanding. |
+| Western Cape GIS | Device shell still blocked (curl exit 56). Pulled through the built-in browser with ArcGIS REST statistics queries; raw aggregates in `archive/2026-11-26/wc_gis_pull_20261126.json`. Disease unchanged (54 confirmed: 12 active, 42 resolved; 7 suspected; 9 Data Issue). Vaccinations 632,373 (414,515 primary, 217,858 booster; 3,633 records; latest 25 Nov), up 190 from 632,183. |
+| Web | National, Ministry and disaster funding, provincial, economic (Treasury, BFAP, exports), industry (RPO, MPO, SAPPO), Afrikaans ("bek-en-klouseer"; Maroela Media's latest FMD item is 15 Nov, already held) and Namibian searches; Farmer's Weekly and Maroela Media post listings and the New Era and The Namibian FMD listings checked for dates. No South African item published in the last seven days that we do not already hold. Two Namibian items added. |
+
+### Master data (8 rows)
+
+Script `archive/2026-11-26/ingest_session122_wcgis.py` (master backed up to `master_data.csv.bak_session122`). Prepared 8, new 8, duplicates 0. Master now 4,558 rows. WC-GIS rows dated 26 Nov: positive_cases 54, outbreaks_open 12, outbreaks_closed 42, suspected_cases 7 (Data Issue noted), animals_vaccinated and doses_administered 632,373, primary 414,515 (beef up 183 to 167,843), booster 217,858 (beef up 7 to 59,432; dairy unchanged at 157,914). Asserted: species splits sum to primary and booster, primary plus booster equals the total, deltas against the 25 Nov row.
+
+### News and curated files
+
+Script `archive/2026-11-26/update_curated_session122.py`; each changed file backed up as `.bak_session122`.
+
+- `news_feed.json`: last_checked 26 Nov; 2 items added (The Namibian 25 Nov: ministry confirmed on 24 Nov no new cases outside the affected areas of ||Kharas and Zambezi, slaughter for own use allowed in designated areas north and south of the veterinary cordon fence, movement restrictions remain in affected areas; The Namibian 16 Nov: the EU has no formal details of the southern fence, published before our seven-day window but not previously held, paywalled so only the introduction was read). Kept at 60 items.
+- `namibia_data.json`: last_updated 26 Nov; ||Kharas region status, progression row (24 Nov, no new cases outside affected areas, no count given), timeline event (24 Nov), EU and domestic trade rows, summary; the open question on easing restrictions reworded (slaughter rules eased in designated areas; movement restrictions in ||Kharas affected areas still open).
+- `supply_pipeline.json`: last_reviewed 26 Nov; no status changes (no primary national statement since 10 Nov).
+- `sa_economic.json`, `policy_events.json`: unchanged (no new primary Ministry, Department, Treasury or BFAP source).
+
+### Dashboard
+
+Rebuilt via importlib, validation passed (2,058,064 bytes). Snapshot 26 November 2026, 116 weekly points. Checked in the payload: WC 632,373 (primary 414,515) in provinces and provincial detail; national administered 10,556,567 (up 190), positive 2,875, suspected 830, received 13,020,130; news last_checked 26 Nov with both new items; Namibia last_updated 26 Nov with the 24 Nov timeline event.
+
+### Action items
+
+- Carried: ask North West to confirm the basis of 1,682,491 animals vaccinated and the missing 88,020 in the allocation table.
+- Carried: Brent's EC and Gernie's FS figures, the 10 Nov Portfolio Committee PDF and the 18 Nov outcomes PDF still need saving to the inbox.
+- Watch for the ICC meeting on 27 Nov, the Limpopo PCM on 30 Nov and the Cabinet decision on the joint Agriculture and CoGTA funding proposal (first week of December).
+- MPO Weeks 56 and 57, EC JOC, KZN, NC and GP packs outstanding.
+- Ask an Owner to add gis.westerncape.gov.za and static.pmg.org.za to the network allowlist.
+
+### Publishing
+
+Not published. A fresh clone in `$HOME/fmd-push` (origin/main still b7d47f7, Jay's manual publish of 20 Nov) took local commit 6f4c0a4 ("Session 122"), carrying sessions 117 to 122, but git push was refused with HTTP 403 (Cowork allows only clone, fetch and downloads from GitHub). The clone's remote URL was reset to the tokenless form. All project files are current locally. To publish, from a terminal on Jay's computer: copy FMD_Dashboard.html (also as index.html), master_data.csv, change_log.md, memory_update.md, the five curated JSON files, scripts/build_dashboard.py and scripts/dashboard_template.html into a clone of AgriSA1904/FMD-Dashboard, commit and push. Status note: `AgriSA FMD Updates/update-status-20261126-FAILED.md`.
+
+
+## Session 123. 27 November 2026. Scheduled update, Western Cape GIS, mailbox and news scan.
+
+Scheduled 08:00 run (fired 07:14 UTC, about 09:14 South African time).
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | Nothing new. No file under inbox/ or a new dated root folder is newer than session 122 (26 Nov 06:00 UTC). |
+| Mailbox | Searched from 25 Nov (all folders, 25 newest messages, back to 25 Nov 12:54). No MPO, RMIS, SAPPO, ICC, Ministry, Portfolio Committee or provincial FMD submissions. No attachments outstanding. |
+| Western Cape GIS | Device shell still blocked (curl exit 56). Pulled through the built-in browser with ArcGIS REST statistics queries; raw aggregates in `archive/2026-11-27/wc_gis_pull_20261127.json`. 56 confirmed (13 active, 43 resolved), up 2 from 54; 7 suspected; 9 Data Issue. Vaccinations 634,849 (414,570 primary, 220,279 booster; 3,657 records; latest 26 Nov), up 2,476 (beef primary 55; boosters beef 1,224, dairy 1,197). |
+| Web | National, Ministry and funding, Afrikaans ("bek-en-klouseer", nothing relevant), economic (exports, BFAP), industry (ICC, RPO) and Namibian searches; The Namibian and New Era FMD listings checked for dates. Nothing published in the last seven days that we do not already hold. Checked and not added: Western Cape Government release on Gouda cattle movement (5 Nov 2025, old); Daily Investor and Bloomberg on wildlife cases and the R1.3 billion request (11 Nov, matches the 10 Nov Portfolio Committee figures already reflected); BusinessTech (7 Sep, old); Wisevoter (26 Nov, a recap of 2025 export figures with no new primary source). |
+
+### Master data (8 rows)
+
+Script `archive/2026-11-27/ingest_session123_wcgis.py` (master backed up to `master_data.csv.bak_session123`). Prepared 8, new 8, duplicates 0. Master now 4,566 rows. WC-GIS rows dated 27 Nov: positive_cases 56, outbreaks_open 13, outbreaks_closed 43, suspected_cases 7 (Data Issue noted), animals_vaccinated and doses_administered 634,849, primary 414,570, booster 220,279. Asserted: species splits sum to primary and booster, primary plus booster equals the total, deltas against the 26 Nov row. Two new confirmed establishments; the portal does not show whether one was resolved on entry or an older active one closed, so the note records both readings. WC dairy boosters 159,111 on the portal against MPO Week 55 142,716; both held.
+
+### News and curated files
+
+Script `archive/2026-11-27/update_curated_session123.py`; changed files backed up as `.bak_session123`.
+
+- `news_feed.json`: last_checked 27 Nov; no items added.
+- `supply_pipeline.json`: last_reviewed 27 Nov; no status changes (no primary national statement since 10 Nov).
+- `namibia_data.json`, `sa_economic.json`, `policy_events.json`: unchanged (no new Namibian information and no new primary Ministry, Department, Treasury or BFAP source).
+
+### Dashboard
+
+Rebuilt via importlib, validation passed (2,058,424 bytes). Snapshot 27 November 2026, 117 weekly points. Checked in the payload: WC positive 56, vaccinated 634,849 (dose 1 414,570, dose 2 220,279) in provinces, provincial detail and the Ministerial comparison; national positive 2,877 (up 2), suspected 830, received 13,020,130, administered 10,559,043 (up 2,476); news last_checked 27 Nov.
+
+### Action items
+
+- Carried: ask North West to confirm the basis of 1,682,491 animals vaccinated and the missing 88,020 in the allocation table.
+- Carried: Brent's EC and Gernie's FS figures, the 10 Nov Portfolio Committee PDF and the 18 Nov outcomes PDF still need saving to the inbox.
+- Watch for the outcome of today's ICC meeting (27 Nov), the Limpopo PCM on 30 Nov and the Cabinet decision on the joint Agriculture and CoGTA funding proposal (first week of December).
+- MPO Weeks 56 and 57, EC JOC, KZN, NC and GP packs outstanding.
+- Ask an Owner to add gis.westerncape.gov.za and static.pmg.org.za to the network allowlist, and to allow git push from Cowork (or keep publishing from Jay's computer).
+
+### Publishing
+
+Not published from this run. A fresh clone in `$HOME/fmd-push` showed that Jay's computer pushed commit 242826e at 09:11 South African time today ("Update FMD dashboard 2026-11-27"), which updated index.html only, to the session 122 build (snapshot 26 Nov). The repository's FMD_Dashboard.html, master_data.csv, change_log.md, memory_update.md and curated JSON files are still older. Our local commit d11377c ("Session 123", on top of 242826e after git pull --rebase) carries the session 123 build plus the master and curated files, but git push was refused with HTTP 403 (Cowork allows only clone, fetch and downloads from GitHub). The clone's remote URL was reset to the tokenless form. All project files are current locally. To publish, from a terminal on Jay's computer: copy FMD_Dashboard.html (also as index.html), master_data.csv, change_log.md, memory_update.md, the five curated JSON files, scripts/build_dashboard.py and scripts/dashboard_template.html into a clone of AgriSA1904/FMD-Dashboard, commit and push. Status note: `AgriSA FMD Updates/update-status-20261127-FAILED.md`.
+
+
+## Session 124. 28 November 2026. Scheduled update, Western Cape GIS, mailbox and news scan.
+
+Scheduled run (stored for 06:00 UTC, fired 19:47 UTC on Saturday, about 21:47 South African time).
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | Nothing new. No file under inbox/ or a new dated root folder is newer than session 123 (27 Nov 07:19 UTC). |
+| Mailbox | Gmail connector searched from 26 Nov for FMD, vaccine, JOC, ICC, MPO, RMIS and SAPPO terms. No submissions. |
+| Western Cape GIS | Pulled with ArcGIS REST statistics queries from the cloud container, which now reaches gis.westerncape.gov.za directly. Raw aggregates in `archive/2026-11-28/wc_gis_pull_20261128.json`. 56 confirmed unchanged, one active establishment resolved (12 active, 44 resolved); 7 suspected; 9 Data Issue. Vaccinations 635,353 (414,570 primary, 220,783 booster; 3,672 records; latest 27 Nov), up 504, all beef boosters (15 new records). |
+| Web | National, Ministry, Afrikaans and Namibian searches. Nothing published in the last seven days that we do not already hold. Checked and not added: The Witness, 19 Nov (recap of the 15 Nov 90 percent statement already held); SAnews settlement item (July 2026, old). |
+
+### Master data (8 rows)
+
+Script `archive/2026-11-28/ingest_session124_wcgis.py` (master backed up to `master_data.csv.bak_session124`). Prepared 8, new 8, duplicates 0. Master now 4,574 rows. WC-GIS rows dated 28 Nov: positive_cases 56, outbreaks_open 12, outbreaks_closed 44, suspected_cases 7, animals_vaccinated and doses_administered 635,353, primary 414,570, booster 220,783. Asserted: species splits sum to primary and booster, primary plus booster equals the total, deltas against the 27 Nov rows. A first run wrote the wrong raw-file name into source_file; the master was restored from the backup and the corrected script re-run, so the file holds only the corrected rows.
+
+### News and curated files
+
+Script `archive/2026-11-28/update_curated_session124.py`; changed files backed up as `.bak_session124`. `news_feed.json` last_checked 28 Nov, no items added. `supply_pipeline.json` last_reviewed 28 Nov, no status changes. `namibia_data.json`, `sa_economic.json`, `policy_events.json` unchanged.
+
+### Dashboard
+
+Rebuilt via importlib, validation passed (2,059,121 bytes). Snapshot 28 November 2026, 118 weekly points. Checked in the payload: WC positive 56, vaccinated 635,353 (dose 1 414,570, dose 2 220,783); national positive 2,877, suspected 830, received 13,020,130, administered 10,559,547 (up 504); news last_checked 28 Nov. No pre-build copy of FMD_Dashboard.html was taken this session; the session 123 build can be regenerated from `master_data.csv.bak_session124`.
+
+### Action items
+
+- Carried: ask North West to confirm the basis of 1,682,491 animals vaccinated and the missing 88,020 in the allocation table.
+- Carried: Brent's EC and Gernie's FS figures, the 10 Nov Portfolio Committee PDF and the 18 Nov outcomes PDF still need saving to the inbox.
+- Outcome of the 27 Nov ICC meeting still not received. Watch for the Limpopo PCM on 30 Nov and the Cabinet decision on the joint Agriculture and CoGTA funding proposal (first week of December).
+- MPO Weeks 56 and 57, EC JOC, KZN, NC and GP packs outstanding.
+- Publishing from Cowork still blocked; keep publishing from Jay's computer or ask an Owner to allow git push.
+
+### Publishing
+
+Not published from this run. The git push from the cloud container was blocked by the session permission check, so the live site still shows the session 122 build (26 Nov). All project files are current locally. To publish, from a terminal on Jay's computer: copy FMD_Dashboard.html (also as index.html), master_data.csv, change_log.md, memory_update.md, the five curated JSON files, scripts/build_dashboard.py and scripts/dashboard_template.html into a clone of AgriSA1904/FMD-Dashboard, commit and push. Status note: `AgriSA FMD Updates/update-status-20261128-FAILED.md`.
+
+
+## Session 125. 30 November 2026. Scheduled update, no new data.
+
+Scheduled run (stored for 29 Nov 06:05 UTC, fired 30 Nov 05:35 UTC, about 07:35 South African time).
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | Nothing new. No file under inbox/ or a new dated root folder is newer than session 124 (28 Nov 19:51 UTC). |
+| Mailbox | Gmail connector searched from 28 Nov for FMD, foot and mouth, vaccine, JOC, ICC, MPO, RMIS, SAPPO and bek-en-klouseer. No results. |
+| Western Cape GIS | ArcGIS REST statistics queries from the cloud container. Identical to 28 Nov: 12 Confirmed - Active, 44 Confirmed - Resolved, 7 Suspected - Active, 9 Data Issue; vaccinations 635,353 over 3,672 records, latest VaccinationDate 27 Nov. No rows added (would duplicate 28 Nov). |
+| Web | National, Ministry and Namibian searches. Nothing published in the last seven days that we do not already hold. |
+
+### Master data
+
+No rows added. Master unchanged at 4,574 rows.
+
+### News and curated files
+
+Script `archive/2026-11-30/update_curated_session125.py`; changed files backed up as `.bak_session125`. `news_feed.json` last_checked 30 Nov, `supply_pipeline.json` last_reviewed 30 Nov. Other curated files unchanged.
+
+### Dashboard
+
+Pre-build copy saved as `FMD_Dashboard.html.bak_session125`. Rebuilt via importlib, validation passed (2,059,121 bytes). Snapshot 28 November 2026, 118 weekly points. National positive 2,877, suspected 830, administered 10,559,547.
+
+### Action items
+
+- Carried: ask North West to confirm the basis of 1,682,491 animals vaccinated and the missing 88,020 in the allocation table.
+- Carried: Brent's EC and Gernie's FS figures, the 10 Nov Portfolio Committee PDF and the 18 Nov outcomes PDF still need saving to the inbox.
+- Outcome of the 27 Nov ICC meeting still not received. Limpopo PCM due today (30 Nov). Cabinet decision on the joint Agriculture and CoGTA funding proposal expected the first week of December.
+- MPO Weeks 56 and 57, EC JOC, KZN, NC and GP packs outstanding.
+
+### Publishing
+
+Attempted from the shell on Jay's computer (git over HTTPS to AgriSA1904/FMD-Dashboard). Clone worked; the push was refused by Cowork with HTTP 403 (only clone, fetch and downloads are allowed). The live site still shows the session 122 build (26 Nov, commit 242826e). All project files are current locally. Status note: `AgriSA FMD Updates/update-status-20261130-FAILED.md`.
+
+
+## Session 125b. 30 November 2026. Scheduled update, follow-up check and publish attempt.
+
+Scheduled run (stored for 06:00 UTC, fired 06:42 UTC, about 08:42 South African time). Session 125 had already run today at about 07:35, so this run only did what was still outstanding: the Outlook mailbox, a re-check of new arrivals and publishing.
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | Nothing new since session 125 (no file under inbox/ or a new dated root folder newer than 30 Nov 05:30 UTC). |
+| Mailbox | Microsoft 365 Outlook searched from 23 Nov for FMD, foot and mouth, vaccine, JOC, MPO, RMIS, SAPPO, ICC and bek-en-klouseer. Only Thea's Kwanalu member poll email (24 Nov, attachment already in inbox and handled in session 121) is FMD-related. No submissions, no attachments to save. |
+| Western Cape GIS | Device shell curl exit 56 and cloud container proxy 403; pulled through the built-in browser with ArcGIS REST statistics. Identical to 28 Nov: 12 Confirmed - Active, 44 Confirmed - Resolved, 7 Suspected - Active, 9 Data Issue; vaccinations 635,353 (414,570 primary, 220,783 booster; 3,672 records; latest 27 Nov). Raw aggregates in `archive/2026-11-30/wc_gis_pull_20261130_session125b.json`. No rows added. |
+| Web | National, Afrikaans and Namibian searches. Nothing published since session 125. Three Namibian pages not in the feed (The Namibian timeline "Namibia's FMD journey", the zoning plan article and the ||Kharas ministry update) cover September and October events we already hold, so they were not added. |
+
+### Master data and curated files
+
+No rows added; master unchanged at 4,574 rows. No curated file changed. No rebuild needed (the session 125 build is current).
+
+### Publishing
+
+Attempted again from the shell on Jay's computer. Clone worked (remote HEAD 242826e, session 122 build of 26 Nov); the push was refused by Cowork with HTTP 403 (only clone, fetch and downloads allowed). The live site still shows the session 122 build. Status note updated: `AgriSA FMD Updates/update-status-20261130-FAILED.md`.
+
+### Action items
+
+- Publish sessions 123 to 125 from a terminal on Jay's computer, or ask an Owner to allow git push from Cowork. Until then every scheduled run will fail at this step.
+- Carried from session 125: North West basis query, inbox saves (Brent's EC, Gernie's FS, 10 Nov Portfolio Committee PDF, 18 Nov outcomes PDF), 27 Nov ICC outcome, Limpopo PCM today, Cabinet funding decision, MPO Weeks 56 and 57, EC, KZN, NC and GP packs.
+
+
+## Session 126. 1 December 2026. Scheduled update, Mpumalanga VWG update, Western Cape GIS, mailbox and news scan.
+
+Scheduled 08:00 run (fired about 06:00 UTC).
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | One new file: `inbox/Mpumalanga/MP FMD outbreak Update VWG 23 November 2026 .pptx` (saved 30 Nov 08:45). 23 slides, all text tables; images are logos only. Ingested, 27 rows. The 08:00 local xlsx script ran again and touched only the legacy Mpumalanga 19 May xlsx (not new data). |
+| Mailbox | Microsoft 365 Outlook searched from 24 Nov (FMD) and from 28 Nov (foot and mouth, vaccine, MPO, JOC, bek-en-klouseer, RMIS, SAPPO). Only FMD submission: "Latest FMD report Mpumalanga" (Agri Mpumalanga, 30 Nov), same attachment as the inbox file. No attachments outstanding. |
+| Western Cape GIS | Device shell curl exit 56; pulled through the built-in browser with ArcGIS REST statistics. Identical to 28 Nov: 12 Confirmed - Active, 44 Confirmed - Resolved, 7 Suspected - Active, 9 Data Issue; vaccinations 635,353 (414,570 primary, 220,783 booster; 3,672 records; latest 27 Nov). Raw aggregates in `archive/2026-12-01/wc_gis_pull_20261201.json`. No rows added. |
+| Web | National, Ministry, economic, provincial, Afrikaans ("bek-en-klouseer", nothing relevant) and Namibian searches. No new South African primary statement, policy event, consignment or economic figure in the last seven days (SAnews FMD items end at 15 Nov). Two Namibian items added. Checked and not added: SAnews 4 Sep (23 million doses imported, old); New Era 30 Nov (same National Assembly statement as The Namibian 27 Nov, cited in the item and the Namibia tab). |
+
+### Master data (27 rows), Mpumalanga held at 18 November 2026, MP-DVS
+
+Script `archive/2026-12-01/ingest_session126_mp.py` (master backed up to `master_data.csv.bak_session126`). Prepared 27, new 27, duplicates 0. Master now 4,601 rows. Deck cover dated 23 Nov; vaccination table headed 1 March to 18 November, so held at 18 Nov.
+
+| Metric | Value | Change on 9 Oct |
+|---|---|---|
+| doses_received | 1,116,940 | Unchanged. |
+| doses_administered and animals_vaccinated (dose-count) | 1,061,877 | Up 58,206. |
+| primary_vaccinations | 848,148 | Up 7,510. Commercial 482,609 (1,995 owners), communal 365,539 (25,281 owners). |
+| booster_vaccinations | 213,729 | Up 50,696. Commercial 66,525, communal 147,204. |
+| vaccine_wastage / vaccine_balance | 6,519 / 50,260 | From 6,499 / 106,891. |
+| positive_cases | 261 | Down 1, see flags. |
+| outbreaks_open / outbreaks_closed | 83 / 178 | From 116 / 146. |
+| District outbreaks (4 rows) | Nkangala 82, Gert Sibande 149, Ehlanzeni North 1, Ehlanzeni South 29 | Open and closed in notes. |
+| District primary (4 rows) | Ehlanzeni North 102,695; Ehlanzeni South 93,326; Gert Sibande 410,522; Nkangala 241,605 | Boosters in notes. |
+| controlled_slaughter | 38,994 | Up from 38,487; Red Cross permits 2,127. |
+| doses_distributed_industry (private) | 303,875 | Up from 244,899. |
+| private_vet_vaccinations (private) | 71,325 | Industry-reported: first round 59,500, second round 11,825. |
+| sheep / goats / pigs | 1,414 / 493 / 4,550 | Unchanged. |
+| dairy / stud / feedlot (special categories) | 25,289 / 25,675 / 13,488 | Dairy up 40 and stud up 4,590 from 27 Jul; feedlot unchanged. |
+
+Coverage: 45 percent of 1,868,920 cattle (MTT) or 57 percent of 1,480,241 (MVS); boosters 11 or 14 percent.
+
+Arithmetic asserted: consignment rows sum to allocation, administered, wastage and in hand, and in hand equals allocation minus administered minus wastage; districts sum to allocation, primary and boosters; commercial plus communal equals each district and provincial total; municipal outbreaks reconcile to district and provincial totals (261, 83, 178); slaughter, permits, industry allocation, industry vaccinations and special categories sum.
+
+### Conflicts and flags
+
+- MP administered: district table primary plus boosters 1,061,877 against the consignment table 1,060,161 (1,716 gap). District table held, consistent with 9 Oct; both noted.
+- MP outbreaks fell from 262 to 261: Ehlanzeni North now 1 (Bushbuckridge) against 2 on 9 Oct. Ask Mpumalanga whether an outbreak was removed or reclassified.
+- MP suspected cases still not reported; the card carries 127 forward.
+- MP Bioaftogen 4 percent administered printed as 87 (should be about 95); the in-hand figure now reconciles, closing the 121 gap flagged on 9 Oct.
+- National positive moves from 2,877 to 2,876 because of the MP fall.
+
+### News and curated files
+
+Script `archive/2026-12-01/update_curated_session126.py`; changed files backed up as `.bak_session126`.
+
+- `news_feed.json`: last_checked 1 Dec; 2 items added (The Namibian, 27 Nov, six-month recovery plan with possible culling; New Era, 24 Nov, Mauritius live exports). 60 items kept.
+- `namibia_data.json`: farms, positives and ||Kharas vaccination cards (8,297 first round, 7,034 second round so far), Zambezi note (53,913, Kalala Island), both region statuses, two progression rows (24 and 26 Nov), timeline event (26 Nov), Mauritius trade row, a new open question on culling and compensation, summary and last_updated.
+- `supply_pipeline.json`: last_reviewed 1 Dec; no status changes (no primary national statement since 10 Nov).
+- `sa_economic.json`, `policy_events.json`: unchanged (no new primary Ministry, Department, Treasury or BFAP source).
+
+### Dashboard
+
+Pre-build copy saved as `FMD_Dashboard.html.bak_session126`. Rebuilt via importlib, validation passed (2,063,161 bytes). Snapshot 28 November 2026, 118 weekly points. Checked in the payload: MP card as at 18 Nov, 261 positive, 127 suspected, 1,116,940 received, 1,061,877 vaccinated (dose 1 848,148, dose 2 213,729), balance 50,260 in provincial detail; national positive 2,876, suspected 830, received 13,020,130, administered 10,617,753 (up 58,206); news last_checked 1 Dec with both new items; Namibia last_updated 1 Dec with the 7,034 figure.
+
+### Action items
+
+- Ask Mpumalanga about the Ehlanzeni North outbreak count (2 to 1), the 1,716 administered gap between slides 2 and 3, and current suspected cases.
+- Carried: ask North West to confirm the basis of 1,682,491 animals vaccinated and the missing 88,020 in the allocation table.
+- Carried: Brent's EC and Gernie's FS figures, the 10 Nov Portfolio Committee PDF and the 18 Nov outcomes PDF still need saving to the inbox.
+- Outcome of the 27 Nov ICC meeting and the Limpopo PCM of 30 Nov not received. Cabinet decision on the joint Agriculture and CoGTA funding proposal expected this week.
+- MPO Weeks 56 and 57, EC JOC, KZN, NC and GP packs outstanding.
+
+### Publishing
+
+Not published from this run. A fresh clone in `$HOME/fmd-push` showed remote HEAD still at 242826e (session 122 build of 26 Nov). Local commit d5d8e44 ("Session 126") carries the session 126 build, master and curated files, but git push was refused with HTTP 403 (Cowork allows only clone, fetch and downloads from GitHub). The clone's remote URL was reset to the tokenless form. All project files are current locally. To publish, from a terminal on Jay's computer: copy FMD_Dashboard.html (also as index.html), master_data.csv, change_log.md, memory_update.md, the five curated JSON files, scripts/build_dashboard.py and scripts/dashboard_template.html into a clone of AgriSA1904/FMD-Dashboard, commit and push. Status note: `AgriSA FMD Updates/update-status-20261201-FAILED.md`.
+
+## Session 126b. 1 December 2026. Same-day follow-up at Jay's request, Department update to the Portfolio Committee.
+
+| Item | Detail |
+|---|---|
+| Source | inbox/Ministerial Updates/Presentation to the PC on Agriculture - Update on FMD Outbreak Disaster Control 1 Dec 2026 final.pdf (saved 08:38), now in archive/2026-12-01/. 18 slides; slides 4 to 6 and 8 are maps only. |
+| Master | 20 rows added (Ministry, reference only): woah_outbreaks_open and woah_outbreaks_closed per province and national, effective 1 Dec. Master now 4,621 rows. Headline cards unchanged (reference-only metrics). |
+| Outbreaks to date | Total 2,944 (1,662 closed, 1,282 open), 17 newly closed, 8 new (NW 6, MP 1, NC 1). EC 452, FS 805, GP 312, KZN 380, LP 141, MP 267, NW 485, NC 49, WC 52. Up 15 from 2,929 on 10 Nov. |
+| Wildlife (as at 30 Oct) | 27 outbreaks: buffalo 16, sable 6, kudu 3, roan 2. LP 11, KZN 7, EC 3, FS 3, NW 2, NC 1. Not added to master. |
+| Supply pipeline | Added DolVet (AftoDoll) 1,000,000 doses arrived 13 Nov, batch 17.AFT/26. Procurement table unchanged at 16 million; conclusion says more than 17 million of more than 23 million doses procured were bought by the State. |
+| Policy events | 1 Dec event added: outbreaks, wildlife, Allerton laboratory April and Western Cape laboratory June, disaster declaration still a priority. |
+| Other | Monthly requirement projection 1,320,000 doses against 15,413,264 cattle. "Just short of 11 million" state and "about 4 million" private vaccinated, as on 13 Nov. The contents slide lists an allocation and vaccination table, but no such slide is in the deck. |
+
+Data quality flags:
+- LP closed 66 plus open 76 = 142, table total 141.
+- Department open counts are well above provincial figures for EC (433 open against 23 closed on 5 Nov EC data) and KZN; held as reference only, as before.
+
+Dashboard rebuilt, snapshot 28 November 2026, 118 weekly points, validation passed.
+
+Publishing: git push refused again (HTTP 403, Cowork allows clone and fetch only). Live site still on the session 122 build of 26 November. Push sessions 123 to 126b from a terminal on Jay's computer.
+
+
+## Session 127. 2 December 2026. RMIS public dashboard ingest and inbox (Free State, MPO Week 58), at Jay's request.
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| RMIS public dashboard | https://rmis.co.za/fmd-vaccination-dashboard/ embeds a Shiny app. Opened in the built-in browser; all tables and chart data read directly from the page (DataTables API and plotly traces), not retyped from the screen. Released 19 Nov 2026; vaccine timeline to 18 Nov; case timeline to 29 Oct. Raw scrape in `archive/2026-12-02/rmis_shiny_scrape_20261202.json` and `rmis_case_log_20261202.txt`. 208 rows prepared. |
+| inbox/Free State/FS FMD Vaccine Data - 27.11.2026.xlsx | Provincial total row only. 4 rows (FS-DARDLEA). |
+| inbox/Free State/VL Lede kommunikasie BKS JOC 261127.pdf | Free State Agriculture member note on the 27 Nov FS JOC (Afrikaans and English). Images are the letterhead only. 2 rows (FS-Landbou). |
+| inbox/MPO/Week 58 ... dairy industry.pdf | Snapshot 27 Nov. Weeks 56 and 57 not received. Map image byte-identical to Week 55. 34 rows. |
+
+### RMIS (208 rows: 207 by script, 1 appended separately; 248 rows added this session in all)
+
+Script `archive/2026-12-02/ingest_session127_rmis.py` (master backed up to `master_data.csv.bak_session127`). Held at 18 Nov 2026 (deliveries) and 29 Oct 2026 (cases), source_org RMIS (not a programme source; headline figures unaffected).
+
+| Item | Value | Change |
+|---|---|---|
+| doses_allocated_industry | 4,900,000 | From 2,500,000 (22 Jun). Allocation log of 11 consignments held as `industry_allocation_consignment` (Biogenesis 4,100,000; Dollvet 800,000; one reported zero, Dollvet feedlot July). |
+| doses_distributed_industry, national | 4,025,243 | From 3,591,419 (22 Sep export). Province and district tables and the cumulative chart sum to 4,024,730 (513 lower). |
+| By manufacturer | Biogenesis 3,244,668; Dollvet 780,062 | Province rows for both, nine provinces. |
+| By sector | Feedlot 2,696,526; commercial 1,061,525; stud 241,692; dairy 25,500; pigs 5,200; wool 125; not stated 1,435 | Dairy card 25,500 against district rows 18,227 (7,273 gap). |
+| District by sector | 125 rows | Notes carry "Municipality: <district> (district)". |
+| vet_practices_ordering / vaccination_sites | 158 / 2,461 | From 140 / 2,120. Sites by manufacturer (1,608 and 1,033, with 1,836 and 1,106 deliveries) in the curated file only, so they do not compete with the national site count. |
+| woah_cases_rmis (+ _sat1, _sat2, _sat3) | 2,261 national; FS 593, NW 441, EC 342, GP 269, MP 214, KZN 189, LP 119, NC 47, WC 47 | New reference metrics; WOAH data shown by RMIS since January 2025. |
+
+Arithmetic asserted: manufacturer splits equal province totals; province totals equal the table total and the cumulative chart end point; district rows equal each province total and the sector cards (stud, commercial, feedlot); allocation log sums to 4,900,000; serotype and province case tables agree with the KPI cards and with the 971-line case log.
+
+Dedupe-key trap: Fezile Dabi and Thabo Mofutsanyane each have 250 FS doses with sector not stated; the composite key (which has no district) treated the second as a duplicate. It was appended separately with a note, and the FS district rows were confirmed to sum to 1,093,029. Future RMIS ingests should expect this.
+
+Not held: per-GLN vaccination site coordinates from the map layer (farm-level locations); counts only.
+
+### Free State and MPO (40 rows)
+
+Script `archive/2026-12-02/ingest_session127_fs_mpo.py` (master backed up to `master_data.csv.bak_session127b`).
+
+- FS 27 Nov (FS-DARDLEA xlsx): positive 806 (up 2), suspected 212, received 1,961,840, animals_vaccinated 1,835,369 (up 61,979 from the 19 Nov release). FLAG: Dose 1 1,736,776 is 2,231 below the 19 Nov first-time figure, and this xlsx used the Dose 2 column for farmer vaccinations on 6 Nov; the 98,593 may be farmer vaccinations or boosters, so no dose split was held. Ask FS.
+- FS JOC note (FS-Landbou): new_cases_week 2 (naive herds near Kroonstad and Heilbron); new metric `self_vaccination_registrations` 199 (Sasolburg 2, Bethlehem 8). Also: no national stock since 3 Sep, about 60 percent vaccinated, state vaccine priority order (in notes).
+- MPO Week 58: first round 1,023,248 (WC up 572); boosters 818,090 (WC 158,903 up 16,187; EC 252,496 up 9,961); the table total now equals the provincial sum, closing the Week 55 gap; IDtrax KZN 165,960 on 99 farms, EC 40,720, total 206,680; farms 175 and 128; per-province active map unchanged since Week 48.
+
+### Build and template changes (Jay's request; backups `scripts/*.bak_session127`)
+
+- `build_dashboard.py` (`build_rmis`): reads the new curated file `rmis_dashboard.json` into `rmis.dashboard`; adds `allocated_date`; sector and district lists now include dairy, pigs, wool and sector not stated.
+- `dashboard_template.html`, RMIS tab: utilisation card dates the allocation from the data (was hard-coded "22 Jun"); sector donut and district pills show all sectors and no longer use lime on a white card (brand fix); the timeline chart shows cumulative industry doses distributed when the RMIS series is present (falls back to feedlot orders); new block "From the RMIS public dashboard." with the allocation log, sites by manufacturer, reported outbreaks by province and serotype, all districts by sector, and a filterable outbreak log (province and serotype).
+- Rendered in a headless browser with Chart.js served locally: no console errors; utilisation 82.1 percent of 4,900,000 as at 18 Nov; outbreak log 971 lines, 2,261 outbreaks.
+
+### Dashboard
+
+Rebuilt via importlib, validation passed (2,306,835 bytes; up from about 2.06 megabytes because of the outbreak log). Snapshot 28 November 2026, 118 weekly points. Checked in the payload: RMIS allocated 4,900,000, distributed 4,025,243, utilisation 82.1 percent, 158 vets, 2,461 sites, seven sectors, 125 district rows, 971 log lines; FS card as at 27 Nov (806, 212, 1,961,840, 1,835,369); MPO latest 27 Nov (1,023,248); national positive 2,878, suspected 831, administered 10,679,732.
+
+### Action items
+
+- Ask FS what the Dose 2 column (98,593) represents and why Dose 1 is below the 19 Nov release.
+- Ask RMIS about the 513-dose gap between the headline card and the tables, and the dairy card (25,500) against district rows (18,227).
+- MPO Weeks 56 and 57 not received; per-province dairy map unchanged since Week 48.
+- Add the RMIS dashboard to the daily run: check the "Released" date and, when it changes, re-read the tables and append a new dated set (watch the dedupe-key trap above).
+
+### Publishing
+
+Not published. Local commit b58747c ("Session 127") in `$HOME/fmd-push` sits on top of 242826e, but git push was refused with HTTP 403 (Cowork allows clone and fetch only). Live site still on the session 122 build of 26 November. To publish from a terminal on Jay's computer, copy FMD_Dashboard.html (also as index.html), master_data.csv, change_log.md, memory_update.md, the curated JSON files including the new rmis_dashboard.json, scripts/build_dashboard.py and scripts/dashboard_template.html into a clone of AgriSA1904/FMD-Dashboard, commit and push.
+
+
+## Session 127c. 2 December 2026. Scheduled update, Western Cape GIS, mailbox and news scan.
+
+Scheduled 08:00 run (fired about 06:00 UTC), started one minute after session 127 (at Jay's request) closed. Session 127 had already processed the inbox, so this run covered only what was outstanding: mailbox, Western Cape GIS, web, curated files and publishing. Labelled 127c because session 127 already used the backup suffix 127b.
+
+### Sources processed
+
+| Source | Result |
+|---|---|
+| Inbox | Nothing newer than session 127. |
+| Mailbox | Outlook searched from 25 Nov (FMD, foot and mouth) and from 30 Nov (vaccine, JOC, MPO, RMIS, SAPPO, bek-en-klouseer). "FMD STATS: 27 NOV 2026" (Gernie Botha, 1 Dec): same FS xlsx as the inbox file ingested in session 127; no action. "FMD Update" (Dr Dalene Louw, AgriCulture Gauteng, 2 Dec): relays the Gauteng state veterinarian's remarks of 26 Nov (no new outbreaks in November, more than 500,000 cattle vaccinated, about 239 outbreaks closed, Tshwane quarantines lifted, 10 in West Rand and Germiston being cleared). Approximate, second-hand figures that the sender says she cannot reconcile; not ingested as programme data, covered as a news item. "FW: Mediaverklaring: Rooivleisforum ..." (2 Dec): Red Meat Forum statement as a PDF attachment, not in inbox/; covered by a news item, no figures. No attachments outstanding that carry programme data. |
+| Western Cape GIS | Device shell curl exit 56; pulled through the built-in browser with ArcGIS REST statistics. Changed since 1 Dec. Raw aggregates in `archive/2026-12-02/wc_gis_pull_20261202.json`. |
+| Web | National, Minister, economic, Afrikaans (bek-en-klouseer), Gauteng and Namibian searches. Two items added. No new primary Ministry or Department statement, policy event, consignment or economic figure since 1 Dec. No new Namibian item since 27 Nov. Maroela Media pages could not be fetched. |
+
+### Master data (8 rows), WC-GIS, effective 2 December 2026
+
+Script `archive/2026-12-02/ingest_session127c_wcgis.py` (master backed up to `master_data.csv.bak_session127c`). Prepared 8, new 8, duplicates 0. Master now 4,877 rows.
+
+| Metric | Value | Change on 28 Nov |
+|---|---|---|
+| positive_cases | 56 | Unchanged (11 active, 45 resolved). |
+| outbreaks_open / outbreaks_closed | 11 / 45 | From 12 / 44. |
+| suspected_cases | 7 | Unchanged; 9 Data Issue records excluded. |
+| animals_vaccinated and doses_administered | 639,150 | Up 3,797; 3,683 records; latest 1 Dec. |
+| primary_vaccinations | 414,658 | Up 88 (beef). |
+| booster_vaccinations | 224,492 | Up 3,709 (dairy 3,153, beef 556). |
+
+Arithmetic asserted: primary plus booster equals the total; species sums agree with the species grouping (dairy 403,982, beef 229,702).
+
+### Conflicts and flags
+
+- WC dairy boosters: portal 162,264 against MPO Week 58 158,903 (27 Nov). Both held.
+- Gauteng: the state veterinarian's "about 239 outbreaks closed" is not comparable with the Department's 312 Gauteng outbreaks to date (1 Dec) or the 307 GP-GDARD figure; no rows added, query GDARD for a dated district statement (as AgriCulture Gauteng also requests).
+
+### News and curated files
+
+Script `archive/2026-12-02/update_curated_session127c.py`; changed files backed up as `.bak_session127c`.
+
+- `news_feed.json`: last_checked 2 Dec; 2 items added (The Citizen, 27 Nov, Gauteng outbreaks down 92 percent; Rosestad 100.6FM, 2 Dec, Red Meat Forum calls for a national control programme). 60 items kept.
+- `supply_pipeline.json`: last_reviewed 2 Dec; no status changes.
+- `namibia_data.json`, `sa_economic.json`, `policy_events.json`: unchanged (no new Namibian information since 27 Nov; no new primary Ministry, Department, Treasury or BFAP source).
+
+### Dashboard
+
+Pre-build copy `FMD_Dashboard.html.bak_session127c`. Rebuilt via importlib, validation passed (2,307,391 bytes). Snapshot 2 December 2026 (advanced by the WC-GIS rows), 119 weekly points. Checked in the payload: WC card as at 2 Dec (56 positive, 7 suspected, 639,150 vaccinated, dose 1 414,658, dose 2 224,492); national administered 10,683,529 (up 3,797), positive 2,878, suspected 831; news last_checked 2 Dec with both new items.
+
+### Action items
+
+- Ask GDARD for a dated district statement on active outbreaks, quarantines and booster coverage.
+- Carried from session 127: FS Dose 2 basis; RMIS 513-dose and dairy gaps; MPO Weeks 56 and 57; Mpumalanga Ehlanzeni North and administered gap; North West 1,682,491 basis.
+- Optional: save the Red Meat Forum statement PDF (email of 2 Dec) to inbox/ for the record.
+
+### Publishing
+
+Not published. Local commit 42ce5e9 ("Session 127c") in `$HOME/fmd-push` sits on top of remote 242826e, but git push was refused with HTTP 403 (Cowork allows clone and fetch only). Live site still on the session 122 build of 26 November. To publish from a terminal on Jay's computer, copy FMD_Dashboard.html (also as index.html), master_data.csv, change_log.md, memory_update.md, the curated JSON files (news_feed, namibia_data, sa_economic, policy_events, supply_pipeline, rmis_dashboard), scripts/build_dashboard.py and scripts/dashboard_template.html into a clone of AgriSA1904/FMD-Dashboard, commit and push. Status note: `AgriSA FMD Updates/update-status-20261202-FAILED.md`.
+
+
+## Session 127d. 2 December 2026. Eastern Cape slides and daily RMIS automation, at Jay's request.
+
+### Eastern Cape (6 rows, EC-DRDAR, held at 2 Dec)
+
+Four WhatsApp screenshots in inbox/Eastern Cape (saved 08:07), from a Teams meeting this morning; slides undated, so held at 2 Dec. Script `archive/2026-12-02/ingest_session127_ec.py` (backup `master_data.csv.bak_session127c`; this suffix was also used by the scheduled run 127c for its own pre-ingest copy, taken earlier). Master now 4,883 rows.
+
+| Metric | Value | Note |
+|---|---|---|
+| outbreaks_open | 501 | Previously reported 500 plus 1 new (Sarah Baartman). Up 2 from 499 (5 Nov). Districts: Alfred Nzo 49, Amathole 236, Chris Hani 74, Joe Gqabi 81, OR Tambo 16, Sarah Baartman 45. Held per the 8 Oct convention; the column may be cumulative. |
+| outbreaks_closed | 23 | Unchanged. |
+| suspected_cases | 234 | Unchanged; district cells still sum to 233. |
+| doses_received | 2,674,510 | Unchanged; allocation slide identical to 5 Nov. |
+| state_primary_vaccinations_national_allocation | 1,223,887 | New metric. Supplier slide for the national allocation (ARC-OVI 2,600; BVI 800; Biogenesis 659,760; Dunevax 980,350): communal 853,048, commercial 370,839 (rows sum 371,639, the 800 BVI row left out), commercial boosters 358. Undated and below the 5 Nov state district total of 1,249,574, so possibly older. |
+| wildlife_properties_fmd | 6 | New metric. Buffalo at Kwandwe Game Reserve, Addo Elephant Park and Buffalo Kloof. The Department's 1 Dec pack gave 3 EC wildlife outbreaks as at 30 Oct. |
+
+The EC card now shows as at 2 Dec with 234 suspected; vaccination stays at 1,892,961 (5 Nov) because this deck has no updated total. Rebuilt via importlib, validation passed (2,307,542 bytes); national positive 2,878, suspected 831, administered 10,683,529.
+
+### Concurrent run
+
+The scheduled 08:00 run (session 127c) ran between session 127 and this session and appended 8 WC-GIS rows and its own log entry. Checked: no writes were lost on either side.
+
+### Daily RMIS automation (in addition to the Western Cape GIS pull, not instead of it)
+
+- `scripts/rmis_scrape.js`: extractor run with the built-in browser's javascript_tool on the RMIS Shiny app. Returns the headline cards, all tables, the cumulative delivery series after the held date and only new outbreak log lines (about 8,000 characters), with a readiness guard. Tested live.
+- `scripts/ingest_rmis_dashboard.py`: detects "unchanged", asserts the cross-checks (exit code 2 and no writes on failure), appends RMIS rows with district-aware dedupe, refreshes `rmis_dashboard.json`; `--dry-run`, `--master` and `--dash` for testing. Tested: unchanged release writes nothing; a simulated release on copies added exactly one row and recognised the FS 250 collision rows as held; corrupted figures stopped with five named failures.
+- `HANDOVER.md` (backup `.bak_session127`): new section 5 step 3b and a curated-files row for `rmis_dashboard.json`. The current scheduled prompt tells every run to follow HANDOVER.md, so the next run should include RMIS.
+- Scheduled task prompt: update sent but not applied (the task runs on Jay's computer, so a prompt change needs his approval there). Paste-ready edits in `AgriSA FMD Updates/scheduled-task-prompt-RMIS-update-20261202.md`.
+
+### Action items
+
+- Approve or paste the RMIS prompt edits into the daily task in the Claude desktop app.
+- Confirm the EC deck date and whether the supplier slide is current; ask EC about the 233 against 234 suspected and the 166,390 line.
+- Publish sessions 123 to 127d from a terminal on Jay's computer; also copy `rmis_dashboard.json`, `scripts/rmis_scrape.js`, `scripts/ingest_rmis_dashboard.py` and `HANDOVER.md`.
+
+
+## Session 127e. 2 December 2026. RMIS tab rebuilt and a one-step publish script, at Jay's request.
+
+### RMIS tab (build and template backed up as `.bak_session127e`)
+
+- `build_dashboard.py`: new `_rmis_analysis()` adds `rmis.analysis`, computed only from rmis_dashboard.json and the master: allocation against distribution by manufacturer (Biogenesis 4,100,000 allocated, 3,244,668 distributed, 855,332 left, 79.1 percent used; Dollvet 800,000, 780,062, 19,938 left, 97.5 percent used); cumulative allocation steps; weekly distribution (Monday weeks, gaps filled); pace (145,827 in the four weeks to 18 Nov against 243,443 in the four before); province by sector grid; top districts (Sedibeng 25.9 percent, Thabo Mofutsanyane 15.3 percent); outbreaks per week by serotype (last SAT 2 report 15 May 2026); the Department's latest national outbreak count for comparison (2,944, 1 Dec).
+- `dashboard_template.html`: RMIS tab rewritten in this order: status strip with release and data dates; four headline cards (allocated, distributed with four-week pace, allocation remaining by manufacturer with a nearly-used-up flag, reach); allocation against distribution and weekly distribution charts; province by sector grid with manufacturer columns; state programme against industry by province (side by side, not added) with industry share and doses per 100 cattle; concentration; outbreaks per week by serotype and a reconciliation panel against the Department's count; traceability cards with a "not updated for N days" label (currently 69 days); allocation log, all districts and the outbreak log collapsed by default (log paged at 50 lines with province and serotype filters); data notes including the 513-dose and dairy gaps. The tab now renders only when first opened. Duplicate panels, the legacy hidden canvases and the feedlot order timeline were removed (feedlot order data stays in the build output). Tables have header scope and scroll containers; no lime on white.
+- Rebuilt via importlib, validation passed (2,323,677 bytes). Headless browser test (Chart.js served locally): no console errors; nothing rendered before the tab was opened; all four charts drawn; no horizontal page scroll at 390 pixels wide.
+
+### Publishing
+
+- New `scripts/publish_all_to_github.ps1` and `Publish FMD dashboard.cmd` (project root). Double-click the .cmd on Jay's computer: it publishes all dashboard files in one commit through the GitHub web API (no git needed, the route the 27 Nov publish used), refuses rather than overwrites if GitHub has moved on, and never shows the token. Read-only check from Cowork: the token is valid with publish permission; live commit still 242826e.
+
+### Action items
+
+- Jay: double-click `Publish FMD dashboard.cmd` to publish sessions 123 to 127e.
+- Jay: approve the RMIS edits to the daily task (see `AgriSA FMD Updates/scheduled-task-prompt-RMIS-update-20261202.md`).

@@ -522,6 +522,83 @@ def build_mpo(rows):
         "active_by_province":      active_by_province,
     }
 
+def _rmis_analysis(dash, rows):
+    """Derived views of the RMIS snapshot for the RMIS tab (session 127e).
+    Everything here is computed from rmis_dashboard.json and the master; nothing is typed in."""
+    import datetime as _dt
+    from collections import defaultdict
+    MON = {m: i for i, m in enumerate(["January","February","March","April","May","June","July","August",
+                                        "September","October","November","December"], 1)}
+    def mkey(name):
+        n = name.lower()
+        return "biogenesis" if "biogenesis" in n else "dollvet" if "dollvet" in n or "dolvet" in n else n
+    # 1. allocation against distribution, by manufacturer
+    alloc = defaultdict(int); alloc_steps = defaultdict(int)
+    for r in dash.get("allocation_log", []):
+        mo, yr = r["arrival"].split()
+        d = f"{yr}-{MON[mo]:02d}-01"
+        alloc[mkey(r["manufacturer"])] += r["doses"]; alloc_steps[d] += r["doses"]
+    dist = defaultdict(int)
+    for r in dash.get("by_province", []):
+        dist["biogenesis"] += r.get("biogenesis", 0); dist["dollvet"] += r.get("dollvet", 0)
+    mfr = []
+    for k, label in (("biogenesis", "Biogenesis Bagó (Argentina)"), ("dollvet", "Dollvet (Turkey)")):
+        a, d = alloc.get(k, 0), dist.get(k, 0)
+        mfr.append({"key": k, "label": label, "allocated": a, "distributed": d, "remaining": a - d,
+                    "pct_used": round(d / a * 100, 1) if a else None})
+    run = 0; alloc_cum = []
+    for d in sorted(alloc_steps):
+        run += alloc_steps[d]; alloc_cum.append({"date": d, "doses": run})
+    # 2. weekly distribution pace (weeks starting Monday) from the cumulative series
+    cum = sorted(dash.get("cumulative_doses", []), key=lambda x: x["date"])
+    weekly = defaultdict(int); prev = None
+    for x in cum:
+        if prev is not None and x["doses"] > prev:
+            dt = _dt.date.fromisoformat(x["date"]); wk = (dt - _dt.timedelta(days=dt.weekday())).isoformat()
+            weekly[wk] += x["doses"] - prev
+        prev = x["doses"]
+    def _weeks(keys):
+        if not keys: return []
+        w0, w1 = _dt.date.fromisoformat(min(keys)), _dt.date.fromisoformat(max(keys)); out = []
+        while w0 <= w1: out.append(w0.isoformat()); w0 += _dt.timedelta(days=7)
+        return out
+    weekly_list = [{"week": w, "doses": weekly.get(w, 0)} for w in _weeks(list(weekly))]
+    def at(date_iso):
+        v = 0
+        for x in cum:
+            if x["date"] <= date_iso: v = x["doses"]
+        return v
+    asat = dash.get("vaccine_as_at") or (cum[-1]["date"] if cum else "")
+    pace = None
+    if asat:
+        t = _dt.date.fromisoformat(asat)
+        d28, d56 = (t - _dt.timedelta(days=28)).isoformat(), (t - _dt.timedelta(days=56)).isoformat()
+        pace = {"last_28": at(asat) - at(d28), "prev_28": at(d28) - at(d56), "from": d28, "to": asat}
+    # 3. province by sector grid and concentration
+    grid = defaultdict(lambda: defaultdict(int)); dtot = defaultdict(int)
+    for r in dash.get("districts", []):
+        grid[r["province"]][r["sector"]] += r["doses"]; dtot[(r["province"], r["district"])] += r["doses"]
+    tot = sum(dtot.values()) or 1
+    top = sorted(dtot.items(), key=lambda kv: kv[1], reverse=True)[:5]
+    top_districts = [{"province": p, "district": d, "doses": v, "share": round(v / tot * 100, 1)} for (p, d), v in top]
+    # 4. outbreaks reported per week by serotype (WOAH, as shown by RMIS)
+    sero = defaultdict(lambda: defaultdict(int))
+    for r in dash.get("case_log", []):
+        dt = _dt.date.fromisoformat(r["date"]); wk = (dt - _dt.timedelta(days=dt.weekday())).isoformat()
+        sero[wk][r["serotype"]] += r["cases"]
+    sero_weeks = [{"week": w, **{k: sero[w].get(k, 0) if w in sero else 0 for k in ("SAT 1", "SAT 2", "SAT 3")}} for w in _weeks(list(sero))]
+    last_sat2 = max((r["date"] for r in dash.get("case_log", []) if r["serotype"] == "SAT 2"), default="")
+    # 5. reconciliation with the Department's outbreak count (latest Ministry national open plus closed)
+    def latest(metric):
+        rr = sorted([r for r in rows if r["metric"] == metric and r["province"] == "national"
+                     and r["source_org"] == "Ministry" and r["superseded_by"] == ""], key=lambda r: r["effective_date"])
+        return (int(num(rr[-1]["value"]) or 0), rr[-1]["effective_date"]) if rr else (None, None)
+    o, od = latest("woah_outbreaks_open"); c, cd = latest("woah_outbreaks_closed")
+    dept = {"total": o + c, "date": od} if (o is not None and c is not None and od == cd) else None
+    return {"manufacturers": mfr, "allocation_cumulative": alloc_cum, "weekly": weekly_list, "pace": pace,
+            "sector_grid": {p: dict(v) for p, v in grid.items()}, "top_districts": top_districts,
+            "serotype_weekly": sero_weeks, "last_sat2_report": last_sat2, "department_outbreaks": dept}
+
 def build_rmis(rows):
     """RMIS industry vaccine distribution tracking.
     Combines:
@@ -566,9 +643,11 @@ def build_rmis(rows):
                   if r["metric"] == "doses_allocated_industry"
                   and r["province"] == "national"]
     allocated = 0
+    allocated_date = ""
     if alloc_rows:
         alloc_rows.sort(key=lambda r: r["effective_date"])
         allocated = int(num(alloc_rows[-1]["value"]) or 0)
+        allocated_date = alloc_rows[-1]["effective_date"]
 
     # national total distributed (all, private)
     nat_dist = [r for r in dist_rows
@@ -627,14 +706,14 @@ def build_rmis(rows):
     sector_rows = [r for r in (latest_dist or dist_rows)
                    if r["province"] == "national"
                    and r["vaccine_type"] == "all"
-                   and r["vet_channel"] in ("stud", "commercial", "feedlot")]
+                   and r["vet_channel"] in ("stud", "commercial", "feedlot", "dairy", "pigs", "wool", "unspecified")]
     by_sector = {r["vet_channel"]: int(num(r["value"]) or 0) for r in sector_rows}
 
     # ── 6. Municipality breakdown (province x municipality x sector) ──────────
     munic_rows = [r for r in (latest_dist or dist_rows)
                   if r["province"] not in ("national", "NAT")
                   and r["vaccine_type"] == "all"
-                  and r["vet_channel"] in ("stud", "commercial", "feedlot")]
+                  and r["vet_channel"] in ("stud", "commercial", "feedlot", "dairy", "pigs", "wool", "unspecified")]
     munic_list = []
     for r in munic_rows:
         m = _re.search(r"Municipality: ([^.]+)", r.get("notes", ""))
@@ -671,7 +750,21 @@ def build_rmis(rows):
                      and r["province"] not in ("national", "NAT") and r["effective_date"] == gln_date]
     gln_by_province = {r["province"]: int(num(r["value"]) or 0) for r in gln_prov_rows}
 
+    # ── 9. RMIS public dashboard snapshot (session 127) ──────────────────────
+    # Curated file holding the allocation log, cumulative distribution series,
+    # sites by manufacturer and the WOAH case log shown on the RMIS dashboard.
+    dash = None
+    dash_path = os.path.join(ROOT, "rmis_dashboard.json")
+    if os.path.exists(dash_path):
+        with open(dash_path, "r", encoding="utf-8") as f:
+            dash = _json.load(f)
+
+    analysis = _rmis_analysis(dash, rows) if dash else None
+
     return {
+        "dashboard":          dash,
+        "analysis":           analysis,
+        "allocated_date":     allocated_date,
         # ── industry distribution (new) ──
         "allocated":          allocated,
         "distributed":        distributed,
