@@ -1196,8 +1196,8 @@
 
 <script>
 const DASHBOARD_DATA = {
-  "snapshot_date": "2026-12-02",
-  "build_date": "2026-12-02",
+  "snapshot_date": "2026-12-04",
+  "build_date": "2026-12-04",
   "provinces": [
     {
       "code": "EC",
@@ -1346,17 +1346,17 @@ const DASHBOARD_DATA = {
     {
       "code": "WC",
       "name": "Western Cape",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-04",
       "herd": 501875,
       "positive": 56,
       "suspected": 7,
       "negative": 0,
       "pending": 0,
       "received": 647080,
-      "vaccinated": 639150,
-      "dose1": 414658,
-      "dose2": 224492,
-      "dose2_asof": "2026-12-02",
+      "vaccinated": 645298,
+      "dose1": 416884,
+      "dose2": 228414,
+      "dose2_asof": "2026-12-04",
       "dose2_source": "WC-GIS",
       "dose1_derived": false,
       "dose2_partial": false
@@ -2314,6 +2314,14 @@ const DASHBOARD_DATA = {
       "positive": 2878,
       "suspected": 831,
       "pending": null
+    },
+    {
+      "date": "2026-12-04",
+      "received": 13020130,
+      "administered": 10689677,
+      "positive": 2878,
+      "suspected": 831,
+      "pending": null
     }
   ],
   "sources": {
@@ -2331,15 +2339,15 @@ const DASHBOARD_DATA = {
     "procured": 16000000,
     "distributed": 13020130,
     "received": 13020130,
-    "administered": 10683529,
+    "administered": 10689677,
     "herd_cattle": 15450142,
-    "balance": 2336601,
-    "dose2": 1041310,
-    "dose1": 9642219,
+    "balance": 2330453,
+    "dose2": 1045232,
+    "dose1": 9644445,
     "dose_split_note": "Dose 2 is the sum of the latest booster figures per province; several provinces report boosters for the dairy programme only, so dose 2 is a minimum and dose 1 a derived maximum.",
     "delta_received": 0,
     "delta_distributed": 0,
-    "delta_administered": 3797,
+    "delta_administered": 6148,
     "delta_positive": 0
   },
   "mpo": {
@@ -14109,11 +14117,11 @@ const DASHBOARD_DATA = {
     {
       "code": "WC",
       "name": "Western Cape",
-      "joc": 639150,
-      "joc_date": "2026-12-02",
+      "joc": 645298,
+      "joc_date": "2026-12-04",
       "ministerial": 265379,
       "ministerial_date": "2026-06-04",
-      "diff": 373771,
+      "diff": 379919,
       "flag": null
     }
   ],
@@ -16567,7 +16575,7 @@ const DASHBOARD_DATA = {
     },
     "WC": {
       "name": "Western Cape",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-04",
       "vaccine_types": [
         {
           "type": "dolvet",
@@ -16607,13 +16615,13 @@ const DASHBOARD_DATA = {
       "extra": {
         "primary_vaccinations": {
           "label": "Primary vaccinations",
-          "value": 414658,
-          "date": "2026-12-02"
+          "value": 416884,
+          "date": "2026-12-04"
         },
         "booster_vaccinations": {
           "label": "Booster vaccinations",
-          "value": 224492,
-          "date": "2026-12-02"
+          "value": 228414,
+          "date": "2026-12-04"
         },
         "vaccination_sites": {
           "label": "Vaccination sites",
@@ -16766,9 +16774,29 @@ const DASHBOARD_DATA = {
     }
   },
   "news": {
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "note": "Curated daily by the scheduled ingest. Items are media and public reporting, not programme data. Figures quoted here do not feed the dashboard headlines unless they are also ingested into master_data.csv from a programme source.",
     "items": [
+      {
+        "date": "2026-12-03",
+        "headline": "Department says cattle will be vaccinated every six months as Makhanda is placed under quarantine.",
+        "source": "GroundUp, via EBNewsDaily",
+        "url": "https://www.ebnewsdaily.co.za/2026/12/03/foot-and-mouth-disease-six-monthly-cattle-vaccinations-announced/",
+        "summary": "In written answers to GroundUp, the Department says all cattle will be revaccinated every six months until immunity is sufficient, but gives no date for the next round. A quarantine notice for Hlalani, Vukani and Joza in Makhanda was issued on 1 December after confirmed cases. The Department also says there is no national dashboard yet and that it aims to connect the national reporting system, a CSIR pilot and the Western Cape system.",
+        "category": "policy",
+        "province": "national",
+        "added": "2026-12-04"
+      },
+      {
+        "date": "2026-12-03",
+        "headline": "Namibian banks offer payment relief to farmers hit by the outbreak and drought.",
+        "source": "New Era",
+        "url": "https://neweralive.na/banks-step-up-support-for-farmers-hit-by-fmd-el-nino/",
+        "summary": "Bank Windhoek and FNB Namibia have announced payment holidays and relief loans under the Bank of Namibia's determination BID-42 of 26 October. FNB says it has committed N$2 million to the FMD Support Fund, which has deployed more than N$4.6 million in total, including laboratory and testing resources.",
+        "category": "other",
+        "province": "national",
+        "added": "2026-12-04"
+      },
       {
         "date": "2026-12-02",
         "headline": "Red Meat Forum calls on the Minister to finalise a national foot and mouth disease control programme.",
@@ -16778,6 +16806,36 @@ const DASHBOARD_DATA = {
         "category": "policy",
         "province": "national",
         "added": "2026-12-02"
+      },
+      {
+        "date": "2026-12-02",
+        "headline": "Eastern Cape says it has received 500,000 vaccine doses and tightens livestock movement controls.",
+        "source": "The Herald",
+        "url": "https://theherald.co.za/news/2026-12-02-eastern-cape-receives-500-000-foot-and-mouth-vaccine-doses/",
+        "summary": "The Eastern Cape provincial government says it has received 500,000 doses in two consignments of 250,000, worth about R25.9 million, and is enforcing movement permits with police support. Our master holds 2,674,510 doses received for the province (Eastern Cape Department of Agriculture slides, 2 December), which already includes a 250,000 dose Dollvet consignment of 21 October, so part of this may already be counted. We have not added it to the master until the province confirms the dates.",
+        "category": "vaccination",
+        "province": "EC",
+        "added": "2026-12-04"
+      },
+      {
+        "date": "2026-12-02",
+        "headline": "FMD Response SA warns of a fresh wave as vaccine protection wears off.",
+        "source": "Farmers Review Africa",
+        "url": "https://farmersreviewafrica.com/farmers-caution-against-potential-fmd-comeback-as-vaccine-immunity-wanes/",
+        "summary": "The farmer group says protection from this year's vaccination lasts about six months, yet government has not published dates for the next round, post-vaccination immunity results or regular counts of active outbreaks. It calls for public reporting of immunity testing, which it first requested in August.",
+        "category": "analysis",
+        "province": "national",
+        "added": "2026-12-04"
+      },
+      {
+        "date": "2026-12-01",
+        "headline": "The United Kingdom allows nine certified Namibian beef consignments.",
+        "source": "New Era",
+        "url": "https://neweralive.na/more-restrictions-to-fall-as-vaccination-proves-successful/",
+        "summary": "New Era reports that the United Kingdom has authorised nine certified Namibian beef consignments after risk assessments, a partial reopening rather than a lifting of its ban. Namibia's minister says the outbreak remains on 18 establishments in the Karasburg district, and Namibia and Botswana are to set up a joint veterinary committee within two weeks.",
+        "category": "trade",
+        "province": "national",
+        "added": "2026-12-04"
       },
       {
         "date": "2026-11-27",
@@ -17318,56 +17376,6 @@ const DASHBOARD_DATA = {
         "category": "trade",
         "province": "national",
         "added": "2026-10-23"
-      },
-      {
-        "date": "2026-10-20",
-        "headline": "Namibia's chief veterinary officer confirms 131 cases on 18 farms as surveillance is stepped up.",
-        "source": "New Era",
-        "url": "https://neweralive.na/namibia-intensifies-fmd-surveillance-livestock-controls/",
-        "summary": "Dr Kennedy Shoombe says the ||Kharas outbreak still stands at 131 cases on 18 farms, unchanged since 14 October, with movement controls in the Karasburg veterinary district to be tightened under Public Veterinary Notice No. 20 of 2026. The Namibia Chamber of Commerce and Industry gave N$1.5 million to the national FMD support fund.",
-        "category": "cases",
-        "province": "national",
-        "added": "2026-10-22"
-      },
-      {
-        "date": "2026-10-20",
-        "headline": "Namibia revisits plans for its own foot and mouth vaccine plant.",
-        "source": "New Era",
-        "url": "https://neweralive.na/namibia-to-establish-fmd-vaccine-plant-botswana-remains-largest-supplier/",
-        "summary": "Namibia imports most of its FMD vaccine from the Botswana Vaccine Institute under a fixed three-year supply agreement. A 2015 plan for a vaccine plant at Eenhana never became a working facility, and the outbreak has renewed calls for local production.",
-        "category": "vaccination",
-        "province": "national",
-        "added": "2026-10-22"
-      },
-      {
-        "date": "2026-10-20",
-        "headline": "South African and Namibian industry bodies set out positions on future livestock trade protocols.",
-        "source": "Food For Mzansi",
-        "url": "https://www.foodformzansi.co.za/sa-and-namibia-reevaluate-livestock-trade-after-fmd-outbreak/",
-        "summary": "Following the industry talks between the RMIS, RPO and AgriSA and Namibian producer bodies, RMIS calls for separate protocols for sheep and cattle, with no shortcuts for cattle, which would need to come from below the ||Kharas red zone, be vaccinated and spend at least two weeks in a feedlot. RMIS stresses that the veterinary authorities of the two countries must set the final protocols; between 80 and 90 percent of Namibian sheep are destined for our market.",
-        "category": "trade",
-        "province": "national",
-        "added": "2026-10-20"
-      },
-      {
-        "date": "2026-10-19",
-        "headline": "Namibian economists warn the outbreak threatens the expected livestock recovery and export earnings.",
-        "source": "The Brief",
-        "url": "https://thebrief.com.na/2026/10/fmd-outbreak-threatens-namibias-livestock-recovery-and-export-earnings-warns-ean/",
-        "summary": "The Economic Association of Namibia says the outbreak puts at risk livestock growth the central bank had forecast at 2.2 percent for 2026 and 4.6 percent for 2027. It cites 131 positive animals on 18 farms after inspection of 63,011 animals as at 14 October, and calls for trade negotiations and financial relief.",
-        "category": "analysis",
-        "province": "national",
-        "added": "2026-10-26"
-      },
-      {
-        "date": "2026-10-18",
-        "headline": "Zambezi households lose income as auctions and slaughter stay suspended.",
-        "source": "The Namibian",
-        "url": "https://www.namibian.com.na/zula-to-survive-3/",
-        "summary": "The Namibian reports the human cost of the Zambezi restrictions, where auctions, movement and slaughter are suspended after 12 cattle samples tested positive at Kalala Island. Namibia's ministry says the two outbreaks are not linked and that it will vaccinate rather than cull; the Namibia Agricultural Union notes the region has long been classed as FMD-infected.",
-        "category": "other",
-        "province": "national",
-        "added": "2026-10-20"
       }
     ]
   },
@@ -17402,9 +17410,9 @@ const DASHBOARD_DATA = {
     ]
   },
   "namibia": {
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-04",
     "note": "Regional context compiled from Namibian Government statements as reported in the media, the European Union delegation in Namibia and South African and Namibian media. These figures are not South African programme data and never feed the headline figures on the other tabs. Where reports differ, we show each figure with its source.",
-    "summary": "On 23 September 2026 Namibia confirmed foot and mouth disease on a commercial farm in the Karasburg state veterinary district of the ||Kharas region, inside its WOAH-recognised zone free without vaccination and its first outbreak in that zone in about 60 years. By 14 October the SAT1 outbreak had reached 18 farms, with 131 animals positive out of 63,011 inspected (unchanged on 20 October, when the chief veterinary officer confirmed it remained confined to the Karasburg district), and compulsory vaccination in three rounds over three months began that day. A second outbreak was confirmed on Kalala Island in the Zambezi region in early October; officials say it has no epidemiological link to ||Kharas, and 42,286 cattle there had been vaccinated by 21 October, when 1,296 cattle on 25 Karasburg farms had also been vaccinated. Namibia has suspended exports of cloven-hoofed animals and their raw products, the European Union and the United States have restricted imports, and live exports of weaners and slaughter sheep to South Africa have stopped. Roadblocks around Karasburg could stay until 23 December, and industry bodies on both sides are setting out positions on the protocols that would let trade with South Africa resume. Namibia's mid-year budget proposes N$179 million for containment, and our feedlot association has said it will not support cattle and beef imports from Namibia and Botswana for now. On 26 October officials confirmed the whole ||Kharas region is a control area, to be split into smaller containment zones, while farmers there warn of job losses. By 27 October more than 50,000 cattle had been vaccinated in Zambezi, where more than 1,300 cattle are reported affected, and Meatco ran a two-day slaughter of its own feedlot cattle for the domestic market only. On 28 October the ministry reported no new cases in either region and more than 61,000 cattle vaccinated: 7,402 on 81 farms in ||Kharas and 53,913 in Zambezi. On 31 October the Savanna Beef export abattoir reported about 240 jobs at risk, and the Beef Value Chain Forum approved N$500,000 for an international expert to help restore Namibia's veterinary status. From 1 November Meatco is paying producers about 20 percent less per kilogram while slaughter stays limited to the domestic market. On 30 October the chief veterinary officer said Namibia will build a double fence around the infected farms in ||Kharas and apply to WOAH for a two-year containment zone, and the Bank of Namibia issued a directive allowing banks to give affected farmers repayment holidays of up to 24 months. By 4 November no case had been found outside the two outbreak areas and the chief veterinary officer said restrictions could be reviewed before the festive season. Beef bound for the United Kingdom after its ban must be returned, talks with Mauritius have been concluded, and the industry support fund has raised about N$16.2 million. A ministry update reported on 6 November puts ||Kharas vaccinations at 8,267 cattle on 90 farms. On 11 November the ministry reported the first ||Kharas vaccination round complete with no new cases, and no new case outside the Kalala Island area for three weeks; the same day Meatco suspended slaughter, while Namibian bodies are pressing for a trade arrangement with South Africa. Meatco says local sales cannot replace its export income, and official data show September beef export earnings down N$125 million to N$249 million. Informal meat traders say the bank loan relief does not reach them. On 16 November the ministry partially lifted Zambezi restrictions after confirming the outbreak stayed in one herd on Kalala Island, with 53,479 of 56,269 target cattle vaccinated over two rounds, and the Prime Minister ordered an investigation into conditions for ||Kharas field teams. On 16 November a second compulsory vaccination round began in the Karasburg district, running to 28 November, with cases still at 131 on 18 farms and the ministry estimating about N$190.2 million is needed to contain the southern outbreak. On 20 November the chief veterinary officer gave notice of a further fence from Stahlpan to the Fish River Canyon, and the second Zambezi vaccination round, begun on 9 November, is expected to end in January 2027. On 24 November the ministry confirmed no new cases outside the affected areas and eased slaughter rules in designated areas, while the European Union said on 16 November that it had no formal details of the southern fence. On 26 November the minister told the National Assembly that the outbreak remains on 18 establishments in the Karasburg district, that 152,537 animals on 133 surrounding establishments showed no further infection, that the second ||Kharas round had reached 7,034 cattle, and that the preferred recovery route is six months of vaccination followed by slaughter of susceptible animals on infected farms.",
+    "summary": "On 23 September 2026 Namibia confirmed foot and mouth disease on a commercial farm in the Karasburg state veterinary district of the ||Kharas region, inside its WOAH-recognised zone free without vaccination and its first outbreak in that zone in about 60 years. By 14 October the SAT1 outbreak had reached 18 farms, with 131 animals positive out of 63,011 inspected (unchanged on 20 October, when the chief veterinary officer confirmed it remained confined to the Karasburg district), and compulsory vaccination in three rounds over three months began that day. A second outbreak was confirmed on Kalala Island in the Zambezi region in early October; officials say it has no epidemiological link to ||Kharas, and 42,286 cattle there had been vaccinated by 21 October, when 1,296 cattle on 25 Karasburg farms had also been vaccinated. Namibia has suspended exports of cloven-hoofed animals and their raw products, the European Union and the United States have restricted imports, and live exports of weaners and slaughter sheep to South Africa have stopped. Roadblocks around Karasburg could stay until 23 December, and industry bodies on both sides are setting out positions on the protocols that would let trade with South Africa resume. Namibia's mid-year budget proposes N$179 million for containment, and our feedlot association has said it will not support cattle and beef imports from Namibia and Botswana for now. On 26 October officials confirmed the whole ||Kharas region is a control area, to be split into smaller containment zones, while farmers there warn of job losses. By 27 October more than 50,000 cattle had been vaccinated in Zambezi, where more than 1,300 cattle are reported affected, and Meatco ran a two-day slaughter of its own feedlot cattle for the domestic market only. On 28 October the ministry reported no new cases in either region and more than 61,000 cattle vaccinated: 7,402 on 81 farms in ||Kharas and 53,913 in Zambezi. On 31 October the Savanna Beef export abattoir reported about 240 jobs at risk, and the Beef Value Chain Forum approved N$500,000 for an international expert to help restore Namibia's veterinary status. From 1 November Meatco is paying producers about 20 percent less per kilogram while slaughter stays limited to the domestic market. On 30 October the chief veterinary officer said Namibia will build a double fence around the infected farms in ||Kharas and apply to WOAH for a two-year containment zone, and the Bank of Namibia issued a directive allowing banks to give affected farmers repayment holidays of up to 24 months. By 4 November no case had been found outside the two outbreak areas and the chief veterinary officer said restrictions could be reviewed before the festive season. Beef bound for the United Kingdom after its ban must be returned, talks with Mauritius have been concluded, and the industry support fund has raised about N$16.2 million. A ministry update reported on 6 November puts ||Kharas vaccinations at 8,267 cattle on 90 farms. On 11 November the ministry reported the first ||Kharas vaccination round complete with no new cases, and no new case outside the Kalala Island area for three weeks; the same day Meatco suspended slaughter, while Namibian bodies are pressing for a trade arrangement with South Africa. Meatco says local sales cannot replace its export income, and official data show September beef export earnings down N$125 million to N$249 million. Informal meat traders say the bank loan relief does not reach them. On 16 November the ministry partially lifted Zambezi restrictions after confirming the outbreak stayed in one herd on Kalala Island, with 53,479 of 56,269 target cattle vaccinated over two rounds, and the Prime Minister ordered an investigation into conditions for ||Kharas field teams. On 16 November a second compulsory vaccination round began in the Karasburg district, running to 28 November, with cases still at 131 on 18 farms and the ministry estimating about N$190.2 million is needed to contain the southern outbreak. On 20 November the chief veterinary officer gave notice of a further fence from Stahlpan to the Fish River Canyon, and the second Zambezi vaccination round, begun on 9 November, is expected to end in January 2027. On 24 November the ministry confirmed no new cases outside the affected areas and eased slaughter rules in designated areas, while the European Union said on 16 November that it had no formal details of the southern fence. On 26 November the minister told the National Assembly that the outbreak remains on 18 establishments in the Karasburg district, that 152,537 animals on 133 surrounding establishments showed no further infection, that the second ||Kharas round had reached 7,034 cattle, and that the preferred recovery route is six months of vaccination followed by slaughter of susceptible animals on infected farms. On 1 December New Era reported that the United Kingdom has authorised nine certified Namibian beef consignments, a partial reopening, and that Namibia and Botswana will set up a joint veterinary committee.",
     "kpis": [
       {
         "label": "Farms confirmed infected, ||Kharas",
@@ -17934,6 +17942,18 @@ const DASHBOARD_DATA = {
         "event": "Minister Inge Zaamwani tells the National Assembly the preferred recovery route is six months of vaccination in a containment area followed by slaughter of susceptible animals on infected farms, with a 12-month fallback; communal-area surveillance to run over the next two weeks.",
         "source": "The Namibian, 27 November 2026",
         "url": "https://www.namibian.com.na/animal-culling-on-cards-to-fight-fmd/"
+      },
+      {
+        "date": "2026-12-01",
+        "event": "New Era reports that the United Kingdom has authorised nine certified Namibian beef consignments after risk assessments, and that Namibia and Botswana will set up a joint veterinary committee within two weeks; communal-area surveillance is due to start within two weeks.",
+        "source": "New Era, 1 December 2026",
+        "url": "https://neweralive.na/more-restrictions-to-fall-as-vaccination-proves-successful/"
+      },
+      {
+        "date": "2026-12-03",
+        "event": "Bank Windhoek and FNB Namibia announce payment relief and relief loans for farmers under Bank of Namibia determination BID-42; FNB says the FMD Support Fund has deployed more than N$4.6 million.",
+        "source": "New Era, 3 December 2026",
+        "url": "https://neweralive.na/banks-step-up-support-for-farmers-hit-by-fmd-el-nino/"
       }
     ],
     "trade": [
@@ -17955,10 +17975,10 @@ const DASHBOARD_DATA = {
       },
       {
         "market": "United Kingdom",
-        "measure": "Imports of fresh beef, sheep and goat meat and certain animal products, including untreated wool and sausage casings, banned from September until further notice.",
+        "measure": "Imports of fresh beef, sheep and goat meat and certain animal products, including untreated wool and sausage casings, banned from September; nine certified beef consignments authorised after risk assessments (reported 1 December), a partial reopening.",
         "detail": "Product had to enter the United Kingdom before 25 September; containers still in transit must be returned or redirected. The United Kingdom, the Netherlands and Botswana together took 17.8 percent of Namibia's lamb exports in the first nine months of 2026. Namibia has concluded market talks with Mauritius and opened talks with Tunisia, Morocco and Nigeria.",
-        "date": "2026-11-02",
-        "source": "The Namibian; New Era",
+        "date": "2026-12-01",
+        "source": "The Namibian; New Era, 1 December 2026",
         "url": "https://www.namibian.com.na/uk-returns-beef-shipments-to-namibia/"
       },
       {
@@ -18168,6 +18188,7 @@ const DASHBOARD_DATA = {
     "WC GIS FMD Public FeatureServer (live ArcGIS REST API), pulled via built-in browser REST statistics queries 25 Nov 2026; raw aggregates archive/2026-11-25/wc_gis_pull_20261125.json",
     "WC GIS FMD Public FeatureServer (live ArcGIS REST API), pulled via built-in browser REST statistics queries 26 Nov 2026; raw aggregates archive/2026-11-26/wc_gis_pull_20261126.json",
     "WC GIS FMD Public FeatureServer (live ArcGIS REST API), pulled via built-in browser REST statistics queries 27 Nov 2026; raw aggregates archive/2026-11-27/wc_gis_pull_20261127.json",
+    "WC GIS FMD Public FeatureServer (live ArcGIS REST API), pulled via built-in browser REST statistics queries 4 Dec 2026; raw aggregates archive/2026-12-04/wc_gis_pull_20261204.json",
     "WC GIS FMD Public FeatureServer (live ArcGIS REST API), pulled via cloud container REST statistics queries 28 Nov 2026; raw aggregates archive/2026-11-28/wc_gis_pull_20261128.json",
     "WC GIS FMD Public FeatureServer (live ArcGIS REST API), pulled via direct REST query 21 Nov 2026; raw aggregates archive/2026-11-21/wc_gis_pull_20261121.json",
     "WC GIS portal (gis.westerncape.gov.za)",
@@ -18238,6 +18259,7 @@ const DASHBOARD_DATA = {
     "inbox/Gauteng/Fw_Draft Minutes and FMD outbreak status update.zip -> GDARD JOC update Meeting 31_07_2026.pdf",
     "inbox/Gauteng/WhatsApp Image 2026-05-04 at 14.29.29.jpeg",
     "inbox/ICC Reports/09-18-2026_FMD ICC Update.pdf",
+    "inbox/ICC Reports/11-27-2026_FMD ICC Update.pdf",
     "inbox/JOC - FMD OUTBREAK april.docx",
     "inbox/KZN/DARDKZN 11 06 2026.docx",
     "inbox/Limpopo/FMD PCM 21 MAY 2026.zip/FMD PCM SAKELYS 20260521 REV0.pdf",
