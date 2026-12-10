@@ -157,6 +157,10 @@ find inbox -type f -newermt "YYYY-MM-DD HH:MM" -printf "%TY-%Tm-%Td %TH:%TM  %s 
 
 Check every provincial subfolder, plus `ICC Reports/`, `Ministerial Updates/`, `Portfolio Committee Presentations/`, `MPO/`, `RMIS/`, `SAPPO/`, `AgriSA Summary and Outcomes - FMD Weekly Engagement/`, and any new `DD MMM YYYY/` folder in the root.
 
+### Step 2b. Read email attachments directly (added session 127h).
+
+The Microsoft 365 connector can read attachments, so do not wait for Jay to save emailed documents into `inbox/`. For each FMD email found in the mailbox scan, call `read_resource` on the message, then on each non-inline attachment URI it lists. PDF, Word, PowerPoint and Excel attachments come back as text (tested on 2 Dec with the Mpumalanga VWG deck: all 23 slides, identical to the file). Ingest from that text with `source_file` set to `email: <subject> (<received date>) -> <attachment name>`, and save the extracted text to `archive/<YYYY-MM-DD>/email_<short name>.txt` so the source is kept. If the same file is already in `inbox/`, use the inbox copy instead and do not ingest twice. Image attachments (WhatsApp photos, screenshots) and image-only PDF pages do not come through as text: list those in the summary for Jay to save. Documents that never reach the mailbox (WhatsApp groups, Teams) still need Jay to drop them into `inbox/` or forward them to his own mailbox.
+
 ### Step 3. Extract the data.
 
 Process in this priority order.

@@ -1,7 +1,97 @@
 {
-  "last_checked": "2026-12-02",
+  "last_checked": "2026-12-10",
   "note": "Curated daily by the scheduled ingest. Items are media and public reporting, not programme data. Figures quoted here do not feed the dashboard headlines unless they are also ingested into master_data.csv from a programme source.",
   "items": [
+    {
+      "date": "2026-12-08",
+      "headline": "Omaheke street food vendors struggle as Namibian movement rules cut meat supply.",
+      "source": "New Era",
+      "url": "https://neweralive.na/fmd-leaves-omaheke-kapana-vendors-struggling/",
+      "summary": "Informal meat vendors in Otjinene and Gobabis say movement and slaughter restrictions have left butcheries short of meat, forcing them to buy at retail prices with little or no profit. The report restates the official ||Kharas position of 131 cases on 18 farms, with the last infected farm reported on 14 October, and says the Zambezi outbreak remains confined to one herd. These figures match what we already show on the Namibia tab.",
+      "category": "other",
+      "province": "national",
+      "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Bank of Namibia expects the outbreak to weigh on farm output into 2027.",
+      "source": "New Era",
+      "url": "https://neweralive.na/global-turmoil-and-fmd-threaten-domestic-economic-recovery/",
+      "summary": "The Bank of Namibia's December economic outlook projects growth of 2.6 percent in 2026 and 2 percent in 2027, and says foot and mouth disease and dry weather will hold back agricultural output in the last quarter of 2026 and the 2027 season. The outlook gives no case figures.",
+      "category": "analysis",
+      "province": "national",
+      "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Agbiz expects strong farm growth in 2026 but warns 2027 could be weaker.",
+      "source": "Farmer's Weekly",
+      "url": "https://www.farmersweekly.co.za/agri-news/south-africa/agbiz-cautions-that-agriculture-could-underperform-in-2027/",
+      "summary": "At its media day on 4 December, Agbiz projected about 6 percent growth in agricultural value added for 2026 and a record maize crop, but warned that heatwaves could reduce output in 2027. Agbiz named the revised FMD control measures, which let vaccinated animals return to market sooner, as a major gain for the year. No new outbreak cost figure was given.",
+      "category": "analysis",
+      "province": "national",
+      "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "Free State reports no new foot and mouth disease cases in the week to 4 December.",
+      "source": "Wisevoter, citing Bloemfontein Courant",
+      "url": "https://wisevoter.com/world/za/fs/2026/12/07/free-state-no-new-foot-and-mouth-cases",
+      "summary": "The provincial department reports no new cases in the week to 4 December and a cumulative 806 confirmed cases across 19 local municipalities, with Kroonstad (128) and Heilbron (99) the most affected. The total matches the 806 we hold from the 27 November provincial pack; the report's split of 802 resolved and 3 active sums to 805, so we have not ingested it. Farmers must submit vaccination records within 14 days and report suspected cases the same day.",
+      "category": "cases",
+      "province": "FS",
+      "added": "2026-12-08"
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "Namibian cattle marketing and beef exports collapse in October.",
+      "source": "New Era",
+      "url": "https://neweralive.na/livestock-industry-urged-to-prepare-for-recovery/",
+      "summary": "Namibia's Livestock and Livestock Products Board reports 2,762 cattle marketed in October against 21,387 in September, and beef exports of 140,016 kilograms against about 1.6 million kilograms. Industry leaders urge producers to prepare for markets reopening gradually. These are Namibian figures and do not feed our programme data.",
+      "category": "trade",
+      "province": "national",
+      "added": "2026-12-08"
+    },
+    {
+      "date": "2026-12-06",
+      "headline": "KwaZulu-Natal reopens livestock auctions to help farmers recover.",
+      "source": "African Farming",
+      "url": "https://www.africanfarming.com/2026/12/06/livestock-auctions-bring-relief-to-kzn-farmers-el-nino-warning-sell-while-there-is-demand/",
+      "summary": "The KwaZulu-Natal MEC for Agriculture and Rural Development says auctions are running again in several districts after months in which farmers could not sell or move animals, with Nguni cattle and sheep sold at the Makhathini Research Station in Jozini. She urges farmers to sell while demand holds, ahead of an expected El Niño season. The article repeats older vaccination and outbreak figures (July and September); they are not newer than the provincial figures we hold, so the master is unchanged.",
+      "category": "policy",
+      "province": "KZN",
+      "added": "2026-12-07"
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Department says cattle will be vaccinated every six months as Makhanda is placed under quarantine.",
+      "source": "GroundUp, via EBNewsDaily",
+      "url": "https://www.ebnewsdaily.co.za/2026/12/03/foot-and-mouth-disease-six-monthly-cattle-vaccinations-announced/",
+      "summary": "In written answers to GroundUp, the Department says all cattle will be revaccinated every six months until immunity is sufficient, but gives no date for the next round. A quarantine notice for Hlalani, Vukani and Joza in Makhanda was issued on 1 December after confirmed cases. The Department also says there is no national dashboard yet and that it aims to connect the national reporting system, a CSIR pilot and the Western Cape system.",
+      "category": "policy",
+      "province": "national",
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Namibian banks offer payment relief to farmers hit by the outbreak and drought.",
+      "source": "New Era",
+      "url": "https://neweralive.na/banks-step-up-support-for-farmers-hit-by-fmd-el-nino/",
+      "summary": "Bank Windhoek and FNB Namibia have announced payment holidays and relief loans under the Bank of Namibia's determination BID-42 of 26 October. FNB says it has committed N$2 million to the FMD Support Fund, which has deployed more than N$4.6 million in total, including laboratory and testing resources.",
+      "category": "other",
+      "province": "national",
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Outbreak restrictions close a supermarket in Keetmanshoop until about January.",
+      "source": "New Era",
+      "url": "https://neweralive.na/fmd-restrictions-shut-supermarkets-doors-in-keetmanshoop/",
+      "summary": "A Keetmanshoop supermarket has closed temporarily, reporting monthly losses of about N$50,000 under the ||Kharas movement restrictions. Staff are being moved to other branches or paid a living allowance, and the owner expects to reopen towards the end of January 2027.",
+      "category": "other",
+      "province": "national",
+      "added": "2026-12-08"
+    },
     {
       "date": "2026-12-02",
       "headline": "Red Meat Forum calls on the Minister to finalise a national foot and mouth disease control programme.",
@@ -11,6 +101,76 @@
       "category": "policy",
       "province": "national",
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Eastern Cape says it has received 500,000 vaccine doses and tightens livestock movement controls.",
+      "source": "The Herald",
+      "url": "https://theherald.co.za/news/2026-12-02-eastern-cape-receives-500-000-foot-and-mouth-vaccine-doses/",
+      "summary": "The Eastern Cape provincial government says it has received 500,000 doses in two consignments of 250,000, worth about R25.9 million, and is enforcing movement permits with police support. Our master holds 2,674,510 doses received for the province (Eastern Cape Department of Agriculture slides, 2 December), which already includes a 250,000 dose Dollvet consignment of 21 October, so part of this may already be counted. We have not added it to the master until the province confirms the dates.",
+      "category": "vaccination",
+      "province": "EC",
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "FMD Response SA warns of a fresh wave as vaccine protection wears off.",
+      "source": "Farmers Review Africa",
+      "url": "https://farmersreviewafrica.com/farmers-caution-against-potential-fmd-comeback-as-vaccine-immunity-wanes/",
+      "summary": "The farmer group says protection from this year's vaccination lasts about six months, yet government has not published dates for the next round, post-vaccination immunity results or regular counts of active outbreaks. It calls for public reporting of immunity testing, which it first requested in August.",
+      "category": "analysis",
+      "province": "national",
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "The United Kingdom allows nine certified Namibian beef consignments.",
+      "source": "New Era",
+      "url": "https://neweralive.na/more-restrictions-to-fall-as-vaccination-proves-successful/",
+      "summary": "New Era reports that the United Kingdom has authorised nine certified Namibian beef consignments after risk assessments, a partial reopening rather than a lifting of its ban. Namibia's minister says the outbreak remains on 18 establishments in the Karasburg district, and Namibia and Botswana are to set up a joint veterinary committee within two weeks.",
+      "category": "trade",
+      "province": "national",
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Department tells Parliament it needs R1.3 billion a year for vaccines and that a disaster decision goes to Cabinet early in 2027.",
+      "source": "Parliamentary Monitoring Group, Portfolio Committee on Agriculture minutes",
+      "url": "https://pmg.org.za/committee-meeting/44159/",
+      "summary": "The Director-General told the Committee that nearly 11 million cattle were vaccinated through provinces and about 4 million privately, that funds are depleted and that the Department seeks a recurring R1.3 billion a year from National Treasury. The national disaster classification is expected on Cabinet's first agenda of 2027, cattle branding for FMD vaccination has been discontinued, and MPs questioned figures that do not reconcile with provincial data. The 2,944 outbreaks and procurement figures match the slide pack we already hold.",
+      "category": "policy",
+      "province": "national",
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Namibia weighs a six-month route back to FMD-free status.",
+      "source": "New Era (Nampa)",
+      "url": "https://neweralive.na/namibia-explores-recovery-plan-to-restore-fmd-free-status/",
+      "summary": "Namibia's agriculture minister told the National Assembly that the preferred recovery route is six months of vaccination in the containment area followed by slaughter of susceptible animals on infected farms, with a 12-month route as the fallback. She said 2,803 cattle, 1,340 sheep and 1,247 goats have been exported to Mauritius to date, and that the ministry is talking to South Africa, Botswana and the European Union about resuming trade.",
+      "category": "trade",
+      "province": "national",
+      "added": "2026-12-07"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Zambezi abattoir restarts as officials say the outbreak there is under control.",
+      "source": "New Era",
+      "url": "https://neweralive.na/elephant-damaged-fence-threatens-zamcos-comeback-zambezis-fmd-under-control/",
+      "summary": "The Zambezi Meat Corporation has resumed full operations and has bought 320 cattle for N$3.5 million since its export permit in September, but elephants have damaged the fence at the Kopano quarantine facility and intake there has stopped. State veterinarians report 53,479 cattle vaccinated, above 95 percent of the target, which matches the figure we already show on the Namibia tab.",
+      "category": "trade",
+      "province": "national",
+      "added": "2026-12-08"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Zambezi farmers near Kalala Island say movement controls stop them selling cattle.",
+      "source": "New Era",
+      "url": "https://neweralive.na/fmd-restrictions-squeeze-farmers-at-market/",
+      "summary": "Farmers in Kabbe South say they cannot sell, move or work their cattle while controls stay in place around Kalala Island, where the Zambezi outbreak was found in October. The ministry has partly lifted restrictions elsewhere in the region, and the chief veterinary officer credits early reporting and immediate vaccination for containing the outbreak; two vaccination sessions have been held.",
+      "category": "other",
+      "province": "national",
+      "added": "2026-12-09"
     },
     {
       "date": "2026-11-27",
@@ -441,166 +601,6 @@
       "category": "trade",
       "province": "national",
       "added": "2026-10-29"
-    },
-    {
-      "date": "2026-10-27",
-      "headline": "Namibia's livestock board expects a weaker final quarter after the outbreak disrupted September marketing.",
-      "source": "New Era",
-      "url": "https://neweralive.na/livestock-sector-records-growth-despite-fmd-disruptions/",
-      "summary": "The Livestock and Livestock Products Board reports year-to-date cattle marketing up 30.9 percent to 217,007 head, but September marketing fell 27.2 percent as movement controls took hold. South Africa took 46.9 percent of Namibia's lamb and mutton exports and 78,746 live goats went to our feedlots, flows now halted. Some pork figures in the article are internally inconsistent.",
-      "category": "analysis",
-      "province": "national",
-      "added": "2026-10-29"
-    },
-    {
-      "date": "2026-10-26",
-      "headline": "Namibia declares the whole ||Kharas region a foot and mouth disease control area as farmers warn of job losses.",
-      "source": "The Namibian (via allAfrica)",
-      "url": "https://allafrica.com/stories/202610270104.html",
-      "summary": "At an information session in Keetmanshoop, veterinary officials said all movement of live cloven-hoofed animals into, out of and within ||Kharas is suspended, and that the region will be split into smaller containment zones using game fences. Farmers and the Namibia Agricultural Union are asking for supervised movement from unaffected farms and bio-secure transit routes; officials could not say when these might be approved.",
-      "category": "policy",
-      "province": "national",
-      "added": "2026-10-27"
-    },
-    {
-      "date": "2026-10-26",
-      "headline": "A Namibian legal analysis sets out the trade and compliance implications of the outbreak for farmers.",
-      "source": "The Namibian",
-      "url": "https://www.namibian.com.na/the-legal-trade-and-compliance-implications-of-namibias-fmd-outbreak/",
-      "summary": "A Cliffe Dekker Hofmeyr partner notes that exports to South Africa, the European Union, China and the United States have stopped, and that government estimates N$190.2 million for containment, including about N$47 million for 290 kilometres of control fencing. He urges farmers to report suspected cases, keep traceability records and document their losses. This is an opinion piece; our Namibia headline figures use the N$179 million in the mid-year budget.",
-      "category": "analysis",
-      "province": "national",
-      "added": "2026-10-27"
-    },
-    {
-      "date": "2026-10-25",
-      "headline": "Four men are arrested in Namibia for allegedly breaking foot and mouth disease rules.",
-      "source": "Republikein",
-      "url": "https://republikein.com.na/polisie-en-misdaad/boere-met-rou-vleis-vasgetrek-nmh020711-3-25350",
-      "summary": "Republikein reports that four men, including a farmer, were arrested over the weekend for allegedly transporting raw meat in breach of the movement regulations. Enforcement of the controls around the outbreak area continues.",
-      "category": "policy",
-      "province": "national",
-      "added": "2026-10-26"
-    },
-    {
-      "date": "2026-10-24",
-      "headline": "Farmer's Weekly says the budget offers farmers some relief, including R183 million carried forward for vaccines.",
-      "source": "Farmer's Weekly",
-      "url": "https://farmersweekly.co.za/agri-news/south-africa/budget-offers-farmers-relief-but-implementation-is-key",
-      "summary": "Farmer's Weekly reports that the Adjusted Estimates of National Expenditure carry forward R183 million for foot and mouth disease vaccine procurement, which our CEO Johann Kotze welcomed while calling for a sustained, properly funded vaccination and biosecurity programme. TLU SA noted that the budget statement made no new specific allocation for disease control. This is a media report; our state spending box is unchanged until we see the Treasury document.",
-      "category": "policy",
-      "province": "national",
-      "added": "2026-10-26"
-    },
-    {
-      "date": "2026-10-23",
-      "headline": "Media report the medium-term budget sets aside R606 million for foot and mouth disease.",
-      "source": "IOL (Cape Argus)",
-      "url": "https://iol.co.za/capeargus/news/2026-10-23-hiv-foot-and-mouth-disease-receive-funding--but-raf-gets-none/",
-      "summary": "IOL reports that the Medium-Term Budget Policy Statement of 21 October gives the Department of Agriculture R606 million to contain the disease: R423.4 million reprioritised within the Department in 2026/27 and R183 million rolled over for vaccines. This compares with the R1.3 billion the Department asked for in September. We have not yet seen the Treasury document, so our economic impact box is unchanged.",
-      "category": "policy",
-      "province": "national",
-      "added": "2026-10-23"
-    },
-    {
-      "date": "2026-10-23",
-      "headline": "Namibia's mid-year budget proposes N$179 million to contain foot and mouth disease.",
-      "source": "Republikein",
-      "url": "https://republikein.com.na/landbou/n179-miljoen-vir-inperking-van-bks-nmh020626-3-25249",
-      "summary": "Namibia's mid-year budget review proposes N$179 million for containing the outbreak, close to the N$190 million the agriculture ministry estimated in early October. No compensation scheme was announced for farmers' losses from delayed sales and movement restrictions.",
-      "category": "policy",
-      "province": "national",
-      "added": "2026-10-23"
-    },
-    {
-      "date": "2026-10-22",
-      "headline": "Daily Maverick says foot and mouth disease at Addo may affect up to a tenth of the park's kudu.",
-      "source": "Daily Maverick",
-      "url": "https://www.dailymaverick.co.za/article/2026-10-22-angry-neighbours-game-sales-in-jeopardy-as-addos-foot-and-mouth-disease-crisis-deepens/",
-      "summary": "The SANParks veterinarian estimates that 5 to 10 percent of the kudu in Addo Elephant National Park are probably infected, and red hartebeest and eland have also shown clinical signs. The park may have to stay out of the annual Kirkwood game auction, where its buffalo bulls earned R1.28 million last year. These wildlife cases are not in our programme figures.",
-      "category": "cases",
-      "province": "EC",
-      "added": "2026-10-26"
-    },
-    {
-      "date": "2026-10-22",
-      "headline": "Concern grows over foot and mouth disease in kudu at Addo Elephant National Park.",
-      "source": "Farmer's Weekly",
-      "url": "https://www.farmersweekly.co.za/agri-news/south-africa/fmd-concerns-deepen-at-addo-elephant-national-park/",
-      "summary": "Two kudu sampled on 1 September tested positive and SANParks confirmed the infection on 13 October; between 5 and 10 percent of the park's kudu show lameness, and red hartebeest and eland show signs that are not yet confirmed. The park is under quarantine and SANParks says transmission to its buffalo cannot be ruled out. The Eastern Cape reports 418,176 animals vaccinated in Sarah Baartman and Nelson Mandela Bay.",
-      "category": "cases",
-      "province": "EC",
-      "added": "2026-10-23"
-    },
-    {
-      "date": "2026-10-22",
-      "headline": "Namibia vaccinates 1,296 cattle in Karasburg and more than 42,000 in Zambezi.",
-      "source": "New Era",
-      "url": "https://neweralive.na/more-than-1-296-cattle-vaccinated-for-fmd",
-      "summary": "In its weekly update the Namibian agriculture ministry said compulsory vaccination in the Karasburg veterinary district had reached 1,296 cattle on 25 farms by 21 October, out of about 13,000 targeted in the first round, with 19 teams deployed. In the Zambezi region 42,286 cattle have been vaccinated at 34 crush pens and no new cases have been found outside the disease management area.",
-      "category": "vaccination",
-      "province": "national",
-      "added": "2026-10-23"
-    },
-    {
-      "date": "2026-10-21",
-      "headline": "South African feedlots will not support cattle and beef imports from Namibia and Botswana for now.",
-      "source": "The Namibian",
-      "url": "https://www.namibian.com.na/sa-feedlots-reject-namibian-cattle-beef-imports/",
-      "summary": "The South African Feedlot Association's executive committee unanimously decided not to support imports of live cattle and beef from Namibia and Botswana while foot and mouth disease remains a concern, to protect our export markets. It acknowledges the local calf shortage and says it will review the position later.",
-      "category": "trade",
-      "province": "national",
-      "added": "2026-10-23"
-    },
-    {
-      "date": "2026-10-20",
-      "headline": "Namibia's chief veterinary officer confirms 131 cases on 18 farms as surveillance is stepped up.",
-      "source": "New Era",
-      "url": "https://neweralive.na/namibia-intensifies-fmd-surveillance-livestock-controls/",
-      "summary": "Dr Kennedy Shoombe says the ||Kharas outbreak still stands at 131 cases on 18 farms, unchanged since 14 October, with movement controls in the Karasburg veterinary district to be tightened under Public Veterinary Notice No. 20 of 2026. The Namibia Chamber of Commerce and Industry gave N$1.5 million to the national FMD support fund.",
-      "category": "cases",
-      "province": "national",
-      "added": "2026-10-22"
-    },
-    {
-      "date": "2026-10-20",
-      "headline": "Namibia revisits plans for its own foot and mouth vaccine plant.",
-      "source": "New Era",
-      "url": "https://neweralive.na/namibia-to-establish-fmd-vaccine-plant-botswana-remains-largest-supplier/",
-      "summary": "Namibia imports most of its FMD vaccine from the Botswana Vaccine Institute under a fixed three-year supply agreement. A 2015 plan for a vaccine plant at Eenhana never became a working facility, and the outbreak has renewed calls for local production.",
-      "category": "vaccination",
-      "province": "national",
-      "added": "2026-10-22"
-    },
-    {
-      "date": "2026-10-20",
-      "headline": "South African and Namibian industry bodies set out positions on future livestock trade protocols.",
-      "source": "Food For Mzansi",
-      "url": "https://www.foodformzansi.co.za/sa-and-namibia-reevaluate-livestock-trade-after-fmd-outbreak/",
-      "summary": "Following the industry talks between the RMIS, RPO and AgriSA and Namibian producer bodies, RMIS calls for separate protocols for sheep and cattle, with no shortcuts for cattle, which would need to come from below the ||Kharas red zone, be vaccinated and spend at least two weeks in a feedlot. RMIS stresses that the veterinary authorities of the two countries must set the final protocols; between 80 and 90 percent of Namibian sheep are destined for our market.",
-      "category": "trade",
-      "province": "national",
-      "added": "2026-10-20"
-    },
-    {
-      "date": "2026-10-19",
-      "headline": "Namibian economists warn the outbreak threatens the expected livestock recovery and export earnings.",
-      "source": "The Brief",
-      "url": "https://thebrief.com.na/2026/10/fmd-outbreak-threatens-namibias-livestock-recovery-and-export-earnings-warns-ean/",
-      "summary": "The Economic Association of Namibia says the outbreak puts at risk livestock growth the central bank had forecast at 2.2 percent for 2026 and 4.6 percent for 2027. It cites 131 positive animals on 18 farms after inspection of 63,011 animals as at 14 October, and calls for trade negotiations and financial relief.",
-      "category": "analysis",
-      "province": "national",
-      "added": "2026-10-26"
-    },
-    {
-      "date": "2026-10-18",
-      "headline": "Zambezi households lose income as auctions and slaughter stay suspended.",
-      "source": "The Namibian",
-      "url": "https://www.namibian.com.na/zula-to-survive-3/",
-      "summary": "The Namibian reports the human cost of the Zambezi restrictions, where auctions, movement and slaughter are suspended after 12 cattle samples tested positive at Kalala Island. Namibia's ministry says the two outbreaks are not linked and that it will vaccinate rather than cull; the Namibia Agricultural Union notes the region has long been classed as FMD-infected.",
-      "category": "other",
-      "province": "national",
-      "added": "2026-10-20"
     }
   ]
 }
