@@ -1196,8 +1196,8 @@
 
 <script>
 const DASHBOARD_DATA = {
-  "snapshot_date": "2026-12-10",
-  "build_date": "2026-12-10",
+  "snapshot_date": "2026-12-11",
+  "build_date": "2026-12-11",
   "provinces": [
     {
       "code": "EC",
@@ -1346,17 +1346,17 @@ const DASHBOARD_DATA = {
     {
       "code": "WC",
       "name": "Western Cape",
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "herd": 501875,
       "positive": 56,
       "suspected": 6,
       "negative": 0,
       "pending": 0,
       "received": 647080,
-      "vaccinated": 659774,
-      "dose1": 417030,
-      "dose2": 242744,
-      "dose2_asof": "2026-12-10",
+      "vaccinated": 668894,
+      "dose1": 417046,
+      "dose2": 251848,
+      "dose2_asof": "2026-12-11",
       "dose2_source": "WC-GIS",
       "dose1_derived": false,
       "dose2_partial": false
@@ -2346,6 +2346,14 @@ const DASHBOARD_DATA = {
       "positive": 2878,
       "suspected": 830,
       "pending": null
+    },
+    {
+      "date": "2026-12-11",
+      "received": 13020130,
+      "administered": 10713273,
+      "positive": 2878,
+      "suspected": 830,
+      "pending": null
     }
   ],
   "sources": {
@@ -2363,15 +2371,15 @@ const DASHBOARD_DATA = {
     "procured": 16000000,
     "distributed": 13020130,
     "received": 13020130,
-    "administered": 10704153,
+    "administered": 10713273,
     "herd_cattle": 15450142,
-    "balance": 2315977,
-    "dose2": 1059562,
-    "dose1": 9644591,
+    "balance": 2306857,
+    "dose2": 1068666,
+    "dose1": 9644607,
     "dose_split_note": "Dose 2 is the sum of the latest booster figures per province; several provinces report boosters for the dairy programme only, so dose 2 is a minimum and dose 1 a derived maximum.",
     "delta_received": 0,
     "delta_distributed": 0,
-    "delta_administered": 10334,
+    "delta_administered": 9120,
     "delta_positive": 0
   },
   "mpo": {
@@ -14141,11 +14149,11 @@ const DASHBOARD_DATA = {
     {
       "code": "WC",
       "name": "Western Cape",
-      "joc": 659774,
-      "joc_date": "2026-12-10",
+      "joc": 668894,
+      "joc_date": "2026-12-11",
       "ministerial": 265379,
       "ministerial_date": "2026-06-04",
-      "diff": 394395,
+      "diff": 403515,
       "flag": null
     }
   ],
@@ -14154,7 +14162,7 @@ const DASHBOARD_DATA = {
       "severity": "critical",
       "province": "WC",
       "title": "Western Cape: Animals vaccinated exceeds doses received",
-      "detail": "JOC reports 659,774 animals vaccinated but only 647,080 doses received in province. Likely a cumulative vs period reporting mismatch, or draw on pre-rollout stock.",
+      "detail": "JOC reports 668,894 animals vaccinated but only 647,080 doses received in province. Likely a cumulative vs period reporting mismatch, or draw on pre-rollout stock.",
       "action": "Confirm whether provincial figures are cumulative from rollout start or period-only. Request reconciliation of receipt and administration logs.",
       "owner": "Western Cape AgriSA affiliate / JOC"
     },
@@ -16607,7 +16615,7 @@ const DASHBOARD_DATA = {
     },
     "WC": {
       "name": "Western Cape",
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "vaccine_types": [
         {
           "type": "dolvet",
@@ -16647,13 +16655,13 @@ const DASHBOARD_DATA = {
       "extra": {
         "primary_vaccinations": {
           "label": "Primary vaccinations",
-          "value": 417030,
-          "date": "2026-12-10"
+          "value": 417046,
+          "date": "2026-12-11"
         },
         "booster_vaccinations": {
           "label": "Booster vaccinations",
-          "value": 242744,
-          "date": "2026-12-10"
+          "value": 251848,
+          "date": "2026-12-11"
         },
         "vaccination_sites": {
           "label": "Vaccination sites",
@@ -16806,7 +16814,7 @@ const DASHBOARD_DATA = {
     }
   },
   "news": {
-    "last_checked": "2026-12-10",
+    "last_checked": "2026-12-11",
     "note": "Curated daily by the scheduled ingest. Items are media and public reporting, not programme data. Figures quoted here do not feed the dashboard headlines unless they are also ingested into master_data.csv from a programme source.",
     "items": [
       {
@@ -18248,6 +18256,7 @@ const DASHBOARD_DATA = {
     "WC GIS FMD Public FeatureServer (live ArcGIS REST API), pulled via browser 6 Nov 2026; raw aggregates archive/2026-11-06/wc_gis_pull_20261106.json",
     "WC GIS FMD Public FeatureServer (live ArcGIS REST API), pulled via browser 9 Nov 2026; raw aggregates archive/2026-11-09/wc_gis_pull_20261109.json",
     "WC GIS FMD Public FeatureServer (live ArcGIS REST API), pulled via built-in browser REST statistics queries 10 Dec 2026; raw aggregates archive/2026-12-10/wc_gis_pull_20261210.json",
+    "WC GIS FMD Public FeatureServer (live ArcGIS REST API), pulled via built-in browser REST statistics queries 11 Dec 2026; raw aggregates archive/2026-12-11/wc_gis_pull_20261211.json",
     "WC GIS FMD Public FeatureServer (live ArcGIS REST API), pulled via built-in browser REST statistics queries 2 Dec 2026; raw aggregates archive/2026-12-02/wc_gis_pull_20261202.json",
     "WC GIS FMD Public FeatureServer (live ArcGIS REST API), pulled via built-in browser REST statistics queries 24 Nov 2026; raw aggregates archive/2026-11-24/wc_gis_pull_20261124.json",
     "WC GIS FMD Public FeatureServer (live ArcGIS REST API), pulled via built-in browser REST statistics queries 25 Nov 2026; raw aggregates archive/2026-11-25/wc_gis_pull_20261125.json",
